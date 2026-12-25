@@ -1,0 +1,11 @@
+rank,plan_id,provider,plan,annual,next_annual,energy_and_base_dollars,rise_to_lose_rank_pct
+1,39763,TRUE POWER,True Value 12,1557.03,1564.07,632.23,1.114
+2,34902,Energy Texas,No Bull 12,1564.07,1564.07,699.28,0.0
+3,35059,RHYTHM,Digital Choice 12,1564.07,1566.89,699.28,0.403
+4,26302,Octopus Energy,Octo Simple 12,1566.89,1570.63,702.08,0.533
+5,34369,Budget Power,No Gimmicks 12,1570.63,1570.63,645.83,0.0
+6,34389,Budget Power,No Gimmicks 18,1570.63,1574.43,645.83,0.588
+7,21212,Express Energy,Speedy 12,1574.43,1574.43,649.62,0.0
+8,36630,Veteran Energy,Basic 12,1574.43,1576.26,649.62,0.282
+9,35724,Octopus Energy,Octo Simple 14,1576.26,1581.68,711.49,0.762
+10,29296,SOUTHERN FEDERAL POWER LLC,SoFed Digital Saver Plus - 12,1581.68,1584.76,656.87,0.469

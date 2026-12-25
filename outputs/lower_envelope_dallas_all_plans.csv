@@ -1,0 +1,4 @@
+from_annual_kwh,to_annual_kwh,plan_id,provider,plan,fixed_per_year,dollars_per_kwh
+3600,4594.2,38323,RHYTHM,Digital Choice 6,-11.28,0.110433
+4594.2,8770.2,37960,Companion Energy,Companion Pro + Perks 3,48.72,0.097373
+8770.2,36000,17283,JUST ENERGY,Sustainable Living Bundle - 3,98.71,0.091673

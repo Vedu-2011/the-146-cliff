@@ -1,0 +1,7 @@
+shape,peak_to_trough,gap,pick_rank,best_id,best_cost,regret_of_base_choice
+houston_ercot_mix,2.594,372.08,69,17287,1331.16,0.0
+houston_low_winter,3.021,372.16,69,17287,1331.27,0.0
+houston_high_winter,2.079,247.17,38,17287,1331.26,0.0
+dallas_ercot_mix,2.27,497.34,111,17287,1331.44,0.0
+texas_eia861m,2.047,372.16,69,17287,1331.27,0.0
+flat,1.0,0.0,1,36372,953.4,377.88

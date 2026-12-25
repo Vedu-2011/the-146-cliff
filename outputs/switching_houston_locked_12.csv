@@ -1,0 +1,96 @@
+plan_id,provider,plan,yearly_saving,etf_dollars,etf_per_month,breakeven_months_left,months_left_that_pay,not_monotone,pays_with_1_left,pays_with_2_left,pays_with_3_left,pays_with_4_left,pays_with_5_left,pays_with_6_left,pays_with_7_left,pays_with_8_left,pays_with_9_left,pays_with_10_left,pays_with_11_left,pays_with_12_left
+40043,Abundance Energy,Confident Renter 12,146.5,200,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+40045,Abundance Energy,Straight Forward 12,153.72,200,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+40047,Abundance Energy,Straight Forward 24,215.75,200,False,11,11 12,False,False,False,False,False,False,False,False,False,False,False,True,True
+40049,Abundance Energy,Straight Forward 36,264.58,200,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+34634,AE TEXAS,Smart Secure 36,329.97,20,True,5,5 6 7 8 9 10 11 12,False,False,False,False,False,True,True,True,True,True,True,True,True
+33362,AP GAS & ELECTRIC (TX) LLC,SimpleSaver 12,155.33,150,False,3,3 4 5 12,True,False,False,True,True,True,False,False,False,False,False,False,True
+33464,AP GAS & ELECTRIC (TX) LLC,True Classic 14,139.8,175,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+33198,AP GAS & ELECTRIC (TX) LLC,TrueClassic 12,139.8,125,False,11,11 12,False,False,False,False,False,False,False,False,False,False,False,True,True
+33348,AP GAS & ELECTRIC (TX) LLC,TrueClassic 24,218.97,175,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+36184,Atlantex Power,Luminous 36,593.95,20,True,1,1 2 3 4 5 6 7 8 9 10 11 12,False,True,True,True,True,True,True,True,True,True,True,True,True
+29410,BKV Energy,Daisy 12,205.51,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34684,BKV Energy,Daisy 13,205.36,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34782,BKV Energy,Daisy 18,188.2,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+29431,BKV Energy,Daisy 24,231.38,20,True,8,8 9 10,True,False,False,False,False,False,False,False,True,True,True,False,False
+34369,Budget Power,No Gimmicks 12,13.6,75,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34389,Budget Power,No Gimmicks 18,13.6,75,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34387,Budget Power,No Gimmicks 24,92.8,125,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34388,Budget Power,No Gimmicks 36,145.59,150,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+36372,Budget Power,Prime 12,146.21,75,False,2,2 3 4 5 6 7 8 9 11 12,True,False,True,True,True,True,True,True,True,True,False,True,True
+16509,CHAMPION ENERGY SERVICES LLC,Champ Saver-12,291.71,150,False,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+16511,CHAMPION ENERGY SERVICES LLC,Champ Saver-24,410.48,250,False,8,8 9 10 11 12,False,False,False,False,False,False,False,False,True,True,True,True,True
+10615,CHAMPION ENERGY SERVICES LLC,Free Weekends-24,430.29,250,False,8,8 9 10 11 12,False,False,False,False,False,False,False,False,True,True,True,True,True
+34725,CHARIOT ENERGY,Bright Nights 12,52.56,15,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34735,CHARIOT ENERGY,Bright Nights 24,131.49,15,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34749,CHARIOT ENERGY,Bright Nights 36,184.67,15,True,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+36117,CHARIOT ENERGY,GridPlus 12,253.14,15,True,1,1 2 3 4 5 6 7 8 9 11 12,True,True,True,True,True,True,True,True,True,True,False,True,True
+11680,CIRRO ENERGY,Smart Simple 12,152.29,150,False,12,12,False,False,False,False,False,False,False,False,False,False,False,False,True
+39422,CIRRO ENERGY,Smart Simple 13,152.29,150,False,12,12,False,False,False,False,False,False,False,False,False,False,False,False,True
+17379,CIRRO ENERGY,Smart Simple 18,152.29,180,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+18368,CIRRO ENERGY,Smart Simple 24,191.91,295,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+27821,CleanSky Energy,Embrace Green 12 - New Customer Special,182.43,75,False,6,6 7 8 9 10 11 12,False,False,False,False,False,False,True,True,True,True,True,True,True
+27823,CleanSky Energy,Embrace Green 24 - New Customer Special,208.84,150,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+35777,Companion Energy,Companion + Perks 12,79.21,150,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+18423,CONSTELLATION NEWENERGY INC,12 Month A/C Protect Plus for 2 Units,720.52,150,False,3,3 4 5 6 7 8 9 10 11 12,False,False,False,True,True,True,True,True,True,True,True,True,True
+35104,CONSTELLATION NEWENERGY INC,14 Month Usage Bill Credit,245.36,150,False,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+36171,CONSTELLATION NEWENERGY INC,36 Month Usage Bill Credit,469.75,150,False,4,4 5 6 7 8 9 10 11 12,False,False,False,False,True,True,True,True,True,True,True,True,True
+27785,DIRECT ENERGY,Autopay Texas 12,205.41,150,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+38504,DIRECT ENERGY,Autopay Texas 13,205.41,150,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+26029,DIRECT ENERGY,Autopay Texas 18,205.41,180,False,11,11 12,False,False,False,False,False,False,False,False,False,False,False,True,True
+26872,DIRECT ENERGY,Autopay Texas 24,245.02,295,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+16205,Discount Power,Saver 12,152.29,150,False,12,12,False,False,False,False,False,False,False,False,False,False,False,False,True
+39468,Discount Power,Saver 13,152.29,150,False,12,12,False,False,False,False,False,False,False,False,False,False,False,False,True
+26355,Discount Power,Saver 18,152.29,180,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+21784,Discount Power,Saver 24,191.91,295,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34902,Energy Texas,No Bull 12,7.04,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34912,Energy Texas,No Bull 24,205.03,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34922,Energy Texas,No Bull 36,312.61,20,True,6,6 7 8 9 10 11 12,False,False,False,False,False,False,True,True,True,True,True,True,True
+36619,Express Energy,Flash Value 12,260.9,20,True,1,1 2 3 4 5 6 7 8 9 12,True,True,True,True,True,True,True,True,True,True,False,False,True
+39531,Express Energy,Flash Value 18,260.9,20,True,1,1 2 3 4 5 6 7 8 9 12,True,True,True,True,True,True,True,True,True,True,False,False,True
+21212,Express Energy,Speedy 12,17.4,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+38979,Express Energy,Speedy 13,53.31,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+35884,FRONTIER UTILITIES,Frontier Power Saver 12,79.21,150,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+39912,GEXA ENERGY,Gexa Choice Plus 12,173.93,150,False,3,3 4 5 6 12,True,False,False,True,True,True,True,False,False,False,False,False,True
+31716,GEXA ENERGY,Gexa Eco Choice 12,79.21,150,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+33933,INFUSE ENERGY,Essential Infusion 12,177.11,200,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34024,INFUSE ENERGY,Essential Infusion 24,240.34,300,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+34107,INFUSE ENERGY,Essential Infusion 36,281.8,375,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+33608,JUST ENERGY,Basics PTC - 24,476.48,175,False,6,6 7 8 9 10 11 12,False,False,False,False,False,False,True,True,True,True,True,True,True
+26302,Octopus Energy,Octo Simple 12,9.86,150,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+35724,Octopus Energy,Octo Simple 14,19.23,200,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+35736,Octopus Energy,Octo Simple 18,224.11,200,False,10,10 11 12,False,False,False,False,False,False,False,False,False,False,True,True,True
+31818,PAYLESS POWER,PTC 12 Month - Postpaid,384.1,199,False,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+29255,Ranchero Power,Ranchero Fixed Prime - 48,490.49,0,False,1,1 2 3 4 5 6 7 8 9 10 11 12,False,True,True,True,True,True,True,True,True,True,True,True,True
+29278,Ranchero Power,Ranchero Smart & Fixed - 12,58.29,179,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+29283,Ranchero Power,Smart & Fixed - 36,340.73,179,False,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+25236,RELIANT,Reliant Power On 12 Plan,205.68,150,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+38516,RELIANT,Reliant Power On 13,205.68,150,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+28112,RELIANT,Reliant Power On 18,205.68,180,False,11,11 12,False,False,False,False,False,False,False,False,False,False,False,True,True
+24816,RELIANT,Reliant Power On 24 Plan,245.3,295,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+30389,REVOLUTION ENERGY LLC,Stars and Stripes 12,174.71,200,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+30429,REVOLUTION ENERGY LLC,Stars and Stripes 18,208.88,250,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+30506,REVOLUTION ENERGY LLC,Stars and Stripes 24,237.94,300,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+30598,REVOLUTION ENERGY LLC,Stars and Stripes 36,279.38,375,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+35059,RHYTHM,Digital Choice 12,7.04,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+35813,RHYTHM,Digital Choice 24,205.03,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+35818,RHYTHM,Digital Choice 36,312.61,20,True,6,6 7 8 9 10 11 12,False,False,False,False,False,False,True,True,True,True,True,True,True
+36341,SMARTENERGY HOLDINGS LLC,SmartGreen 12 $200 Bill Credit,258.7,20,True,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+36342,SMARTENERGY HOLDINGS LLC,SmartGreen 24 $200 Bill Credit,298.29,20,True,5,5 6 7 8 9 10 11 12,False,False,False,False,False,True,True,True,True,True,True,True,True
+29306,SOUTHERN FEDERAL POWER LLC,SoFed Better Rate - 18,144.02,249,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+29342,SOUTHERN FEDERAL POWER LLC,SoFed Better Rate - 36,340.73,249,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+29296,SOUTHERN FEDERAL POWER LLC,SoFed Digital Saver Plus - 12,24.65,99,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+26309,SPARK ENERGY LLC,Choose 12,145.21,100,False,8,8 9 10 11 12,False,False,False,False,False,False,False,False,True,True,True,True,True
+26323,SPARK ENERGY LLC,Choose 15,197.98,100,False,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+37300,SPARK ENERGY LLC,Sure Saver 12,244.74,100,False,3,3 4 5 6 7 8 9 10 11 12,False,False,False,True,True,True,True,True,True,True,True,True,True
+35956,Texans Choice Power LLC,Choose 12,131.99,100,False,9,9 10 11 12,False,False,False,False,False,False,False,False,False,True,True,True,True
+35975,Texans Choice Power LLC,Texas Instant 12,435.93,200,False,6,6 7 8 9 10 11 12,False,False,False,False,False,False,True,True,True,True,True,True,True
+34473,Think Energy,Think Clean 12,316.77,200,False,8,8 9 10 11 12,False,False,False,False,False,False,False,False,True,True,True,True,True
+34489,Think Energy,Think Clean 24,398.62,200,False,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+31495,TRIEAGLE ENERGY LP,Simple Savings 12,310.64,20,True,5,5 6 7 8 9 10 11 12,False,False,False,False,False,True,True,True,True,True,True,True,True
+40085,TRUE POWER,True Value 24,72.59,300,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+40087,TRUE POWER,True Value 36,122.75,300,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+36599,TXU ENERGY,Simple Value 12,265.9,150,False,7,7 8 9 10 11 12,False,False,False,False,False,False,False,True,True,True,True,True,True
+35928,VARSITY ENERGY LLC,TOUCHDOWN 12,27.73,150,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+38015,VARSITY ENERGY LLC,TOUCHDOWN 24,93.72,150,False,,,False,False,False,False,False,False,False,False,False,False,False,False,False
+36630,Veteran Energy,Basic 12,17.4,20,True,,,False,False,False,False,False,False,False,False,False,False,False,False,False

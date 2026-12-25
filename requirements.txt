@@ -1,0 +1,4 @@
+matplotlib>=3.7
+nbconvert>=7.0
+nbclient>=0.7
+ipykernel>=6.0

@@ -1,0 +1,10 @@
+input,low,high,swing
+"Average use 825 / 1,375 kWh (±25%)",293.92,0.0,293.92
+Season shape: flat label month / real year,0.0,253.85,253.85
+Season swing ×0.5 / ×1.5,0.0,253.81,253.81
+Every plan's energy price −10% / +10%,165.98,341.75,175.77
+Home type: ERCOT low-winter / high-winter profile,128.72,3.86,124.86
+Delivery ¢/kWh −10% / +10%,253.85,253.86,0.01
+Delivery $/month −10% / +10%,253.85,253.86,0.01
+Autopay credits not counted / counted,253.85,253.85,0.0
+Delivery normalized to one tariff / as printed,253.85,253.85,0.0

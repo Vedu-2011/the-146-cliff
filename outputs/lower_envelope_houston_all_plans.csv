@@ -1,0 +1,4 @@
+from_annual_kwh,to_annual_kwh,plan_id,provider,plan,fixed_per_year,dollars_per_kwh
+3600,10159.2,35859,Octopus Energy,Octo Simple 3,-1.2,0.103417
+10159.2,10202.0,37962,Companion Energy,Companion Pro + Perks 3,58.8,0.097511
+10202.0,36000,17287,JUST ENERGY,Sustainable Living Bundle - 3,108.79,0.092611

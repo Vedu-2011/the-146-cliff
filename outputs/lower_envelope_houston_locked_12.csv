@@ -1,0 +1,4 @@
+from_annual_kwh,to_annual_kwh,plan_id,provider,plan,fixed_per_year,dollars_per_kwh
+3600,11811.0,34902,Energy Texas,No Bull 12,-1.2,0.118591
+11811.0,23573.5,39763,TRUE POWER,True Value 12,58.8,0.113511
+23573.5,36000,34725,CHARIOT ENERGY,Bright Nights 12,178.2,0.108446

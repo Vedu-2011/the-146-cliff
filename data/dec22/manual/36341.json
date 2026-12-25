@@ -1,0 +1,37 @@
+{
+ "id": "36341",
+ "plan": "SMARTENERGY HOLDINGS LLC — SmartGreen 12 $200 Bill Credit",
+ "textSha256": "149bc14f8467bc3f56e5fdfa5c829cb57b542e5e1450a6289ecef7f531fdd66f",
+ "readBy": "hand-read by Claude Code, Nov 15 2026",
+ "why": "The two $100 rebates are one-time and must be claimed; the label's averages leave them out, so they are not monthly credits.",
+ "pricing": {
+  "baseChargeDollars": 4.95,
+  "energyTiers": [
+   {
+    "fromKwh": 0,
+    "cents": 6
+   }
+  ],
+  "tduCentsPerKwh": 6.5333,
+  "tduMonthlyDollars": 4.9,
+  "credits": [],
+  "usageFees": [],
+  "amortizedFees": [],
+  "touPeriods": [],
+  "termMonths": 12,
+  "earlyTerminationFee": {
+   "dollars": 20,
+   "perMonthRemaining": true
+  },
+  "labelAvg": {
+   "k500": 14.5,
+   "k1000": 13.5,
+   "k2000": 13
+  },
+  "notes": [
+   "Two $100 one-time rebates you must claim; not in the averages.",
+   "Rebates are lost if you leave early or switch plans.",
+   "$20 per month left if you cancel early."
+  ]
+ }
+}

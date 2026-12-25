@@ -1,0 +1,82 @@
+TX_TE_BALANCEDDAYSBUNDLE_EFL_ENG_V1.1_JUL_01_26
+Electricity Facts Label (EFL)
+Tara Energy - Balanced Days Bundle - 3
+For Service Area: Oncor
+Date: 12/22/2026
+Electricity
+Price
+(Residential)
+Average monthly use: 500 kWh 1000 kWh 2000 kWh
+Average price per kilowatt-
+hour:
+10.9¢ 10.1¢ 9.7¢
+This price disclosure is based on the average usage levels above with an estimated 33%
+consumption during Day Hours. For example, we have assumed at the 1000 kWh average
+price calculation above that 330 kWh of usage (33% of the total 1000 kWh in the month)
+are consumed during the Day Hours.
+Day Hours = 9:00 AM – 4:00 PM. Your bill will contain a credit for Energy Charges
+resulting from energy consumed during Day Hours.
+• Energy Charge: 3.6¢/kWh.
+• One-time GoodBundle set up and carbon offset purchase: $49.99. For purposes of this
+EFL, 1/12 of this set up cost is included in the average prices above.
+• Pass-Through TDSP Distribution Charge: 6.8673¢/kWh.
+• Pass-Through TDSP Customer Charge: $4.06 per month.
+Your average price for electric service will vary according to your monthly usage.
+The average price per kWh does not include a JustGreen charge.
+The one-time GoodBundle setup and carbon offset purchase is required to enroll on this
+product. This is a one-time GoodBundle setup fee which includes 2,000 lbs. of carbon
+credits. If you are interested in GoodBundle subscription products, please visit https://
+goodbundle.com.
+The price does not include federal, state, or local sales taxes or fees, reimbursement for
+the state miscellaneous gross receipts tax, other government charges, or all other non-
+recurring fees. Some locations may be subject to a TDSP Underground Facilities and Cost
+Recovery Charge authorized by their city that is not included in the total average price
+shown. For more details, see the TDSP service tariff for a listing of cities and authorized
+charges.
+The credit for energy consumed during Day Hours is determined using interval
+usage data from your advanced meter, also provided by the TDSP. You may not
+receive credits for usage during Day Hours on some days of the term if your interval
+usage data is not available to us from the utility at the time your bill is generated or if
+you are not billed for that usage.
+Other Key
+Terms and
+Questions
+See Terms of Service statement for a full listing of fees, deposit policy, and other terms.
+Disclosure
+Chart
+Type of Product Fixed Rate Product
+Contract Term 3 Months
+Do I have a termination fee associated with
+terminating service?
+Yes. The Exit Fee is $175 per ESI ID.
+Can my price change during the contract
+period?
+Yes, but only in the limited circumstances
+described below.
+If my price can change, how will it change
+and by how much?
+Your price can change to reflect changes in
+TDU/TDSP charges, changes to the ERCOT
+or Texas Regional Entity administrative fees
+charged to loads or changes resulting from
+federal, state, or local laws that impose new
+or modified fees or costs on Tara Energy that
+are beyond our control.
+What other fees may I be charged? Please see the “Special Service Fees” and
+“JustGreen” sections of the Terms of Service
+for more details.
+Is this a pre-pay or pay in advance product? No
+Does the REP purchase excess distributed
+renewable generation?
+Yes
+Renewable Content 22%
+The statewide average for renewable content
+is:
+37.2%
+TX_TE_BALANCEDDAYSBUNDLE_EFL_ENG_V1.1_JUL_01_26
+Tara Energy, LLC
+P.O. BOX 3607, Houston, TX 77253
+www.TaraEnergy.com | PUCT License # 10051
+CustomerSupport@TaraEnergy.com
+Monday – Friday: 8AM – 7PM CST, Saturday: 9AM – 6PM CST
+Phone: 1-866-438-8272 | Fax: 1-888-548-7690

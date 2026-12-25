@@ -1,0 +1,4432 @@
+{
+ "validation": {
+  "wattch_agreement_V0": {
+   "avg_cents": {
+    "n": 948,
+    "exact_to_the_cent": 948,
+    "max_abs_diff": 0.0
+   },
+   "annual": {
+    "n": 3348,
+    "exact_to_the_cent": 3348,
+    "max_abs_diff": 0.0
+   },
+   "gap": {
+    "n": 24,
+    "exact_to_the_cent": 24,
+    "max_abs_diff": 0.0
+   },
+   "best": {
+    "n": 24,
+    "exact_to_the_cent": 24,
+    "max_abs_diff": 0.0
+   },
+   "headline_gap": {
+    "n": 2,
+    "exact_to_the_cent": 2,
+    "max_abs_diff": 0.0
+   }
+  },
+  "houston": {
+   "residuals": {
+    "all_read": {
+     "V1_vs_label_ai_read": {
+      "n": 477,
+      "mean_error": 0.002021,
+      "mae": 0.03861,
+      "rmse": 0.129113,
+      "median_abs": 0.031,
+      "p95_abs": 0.05,
+      "max_abs": 1.8,
+      "share_within_half_step": 0.962264,
+      "share_within_tolerance": 0.989518
+     },
+     "V2_vs_label_regex": {
+      "n": 420,
+      "mean_error": 0.00329,
+      "mae": 0.031469,
+      "rmse": 0.088935,
+      "median_abs": 0.032,
+      "p95_abs": 0.05,
+      "max_abs": 1.7,
+      "share_within_half_step": 0.985714,
+      "share_within_tolerance": 0.997619
+     },
+     "V3_vs_state_list": {
+      "n": 477,
+      "mean_error": -0.010285,
+      "mae": 0.047914,
+      "rmse": 0.191302,
+      "median_abs": 0.032,
+      "p95_abs": 0.054,
+      "max_abs": 2.9,
+      "share_within_half_step": 0.9413,
+      "share_within_tolerance": 0.972746
+     },
+     "reader_vs_regex": {
+      "n": 420,
+      "mean_error": -0.001905,
+      "mae": 0.01,
+      "rmse": 0.123635,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "max_abs": 1.7,
+      "share_within_half_step": 0.992857,
+      "share_within_tolerance": 0.992857
+     },
+     "plans": 159,
+     "plans_with_regex": 140
+    },
+    "verified": {
+     "V1_vs_label_ai_read": {
+      "n": 471,
+      "mean_error": 0.007843,
+      "mae": 0.027488,
+      "rmse": 0.032477,
+      "median_abs": 0.03,
+      "p95_abs": 0.05,
+      "max_abs": 0.077,
+      "share_within_half_step": 0.972399,
+      "share_within_tolerance": 1.0
+     },
+     "V2_vs_label_regex": {
+      "n": 417,
+      "mean_error": 0.007391,
+      "mae": 0.027619,
+      "rmse": 0.032186,
+      "median_abs": 0.032,
+      "p95_abs": 0.05,
+      "max_abs": 0.054,
+      "share_within_half_step": 0.98801,
+      "share_within_tolerance": 1.0
+     },
+     "V3_vs_state_list": {
+      "n": 471,
+      "mean_error": 0.004021,
+      "mae": 0.03069,
+      "rmse": 0.042145,
+      "median_abs": 0.031,
+      "p95_abs": 0.05,
+      "max_abs": 0.34,
+      "share_within_half_step": 0.951168,
+      "share_within_tolerance": 0.983015
+     },
+     "reader_vs_regex": {
+      "n": 417,
+      "mean_error": 0.0,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "max_abs": 0.0,
+      "share_within_half_step": 1.0,
+      "share_within_tolerance": 1.0
+     },
+     "plans": 157,
+     "plans_with_regex": 139
+    },
+    "not_verified": {
+     "V1_vs_label_ai_read": {
+      "n": 6,
+      "mean_error": -0.455,
+      "mae": 0.911667,
+      "rmse": 1.114667,
+      "median_abs": 0.7,
+      "p95_abs": 1.8,
+      "max_abs": 1.8,
+      "share_within_half_step": 0.166667,
+      "share_within_tolerance": 0.166667
+     },
+     "V2_vs_label_regex": {
+      "n": 3,
+      "mean_error": -0.566667,
+      "mae": 0.566667,
+      "rmse": 0.981495,
+      "median_abs": 0.0,
+      "p95_abs": 1.7,
+      "max_abs": 1.7,
+      "share_within_half_step": 0.666667,
+      "share_within_tolerance": 0.666667
+     },
+     "V3_vs_state_list": {
+      "n": 6,
+      "mean_error": -1.133333,
+      "mae": 1.4,
+      "rmse": 1.664332,
+      "median_abs": 1.45,
+      "p95_abs": 2.9,
+      "max_abs": 2.9,
+      "share_within_half_step": 0.166667,
+      "share_within_tolerance": 0.166667
+     },
+     "reader_vs_regex": {
+      "n": 3,
+      "mean_error": -0.266667,
+      "mae": 1.4,
+      "rmse": 1.462874,
+      "median_abs": 1.7,
+      "p95_abs": 1.7,
+      "max_abs": 1.7,
+      "share_within_half_step": 0.0,
+      "share_within_tolerance": 0.0
+     },
+     "plans": 2,
+     "plans_with_regex": 1
+    }
+   },
+   "dollars_per_month_error_verified": {
+    "n": 471,
+    "mean_error": 0.066858,
+    "mae": 0.325541,
+    "rmse": 0.44945,
+    "median_abs": 0.2,
+    "p95_abs": 1.0,
+    "max_abs": 1.5,
+    "share_within_half_step": 0.127389,
+    "share_within_tolerance": 0.314225
+   },
+   "curvature_label_regex": {
+    "source": "label_regex",
+    "kappa_bound": 0.303,
+    "proved_and_ai_structure": 10,
+    "proved_but_ai_simple": 0,
+    "ai_structure_not_provable": 5,
+    "both_simple": 124,
+    "skipped_unreadable": 18,
+    "disagreements": []
+   },
+   "curvature_state_list": {
+    "source": "state_list",
+    "kappa_bound": 0.303,
+    "proved_and_ai_structure": 12,
+    "proved_but_ai_simple": 1,
+    "ai_structure_not_provable": 5,
+    "both_simple": 139,
+    "skipped_unreadable": 0,
+    "disagreements": [
+     "36760"
+    ]
+   },
+   "credit_threshold_text": {
+    "credits_checked": 14,
+    "same_as_model": 10,
+    "model_one_kwh_early": [
+     "36372",
+     "36619",
+     "39531",
+     "37300"
+    ],
+    "unclear_or_not_found": [],
+    "modeled_months_exactly_on_those_thresholds": {
+     "999": 0,
+     "1000": 12
+    },
+    "base_year_months_on_a_threshold": 0,
+    "usage_sweep_points_that_change_under_strict_reading": {
+     "all_plans": [
+      {
+       "avg_kwh": 1000,
+       "flat_median_cost": [
+        1544.46,
+        1548.0
+       ]
+      }
+     ],
+     "every_kwh_all_plans": {
+      "levels_that_change": [
+       908,
+       1004,
+       1280,
+       1281
+      ],
+      "first_plan_regret_min_strict": {
+       "dollars": 271.03,
+       "avg_kwh": 1005
+      },
+      "first_plan_regret_max_strict": {
+       "dollars": 565.15,
+       "avg_kwh": 1281
+      },
+      "chosen_at_1100_regret_max_strict": 3.01
+     },
+     "locked_12": [
+      {
+       "avg_kwh": 1000,
+       "flat_median_cost": [
+        1593.72,
+        1595.4
+       ]
+      }
+     ],
+     "every_kwh_locked_12": {
+      "levels_that_change": [
+       908,
+       1004,
+       1005,
+       1280,
+       1281
+      ],
+      "first_plan_regret_min_strict": {
+       "dollars": 68.95,
+       "avg_kwh": 1005
+      },
+      "first_plan_regret_max_strict": {
+       "dollars": 293.83,
+       "avg_kwh": 1281
+      },
+      "chosen_at_1100_regret_max_strict": 9.72
+     }
+    }
+   }
+  },
+  "dallas": {
+   "residuals": {
+    "all_read": {
+     "V1_vs_label_ai_read": {
+      "n": 471,
+      "mean_error": -0.028121,
+      "mae": 0.077225,
+      "rmse": 0.358939,
+      "median_abs": 0.0295,
+      "p95_abs": 0.05,
+      "max_abs": 3.4435,
+      "share_within_half_step": 0.972399,
+      "share_within_tolerance": 0.972399
+     },
+     "V2_vs_label_regex": {
+      "n": 414,
+      "mean_error": -0.035551,
+      "mae": 0.083589,
+      "rmse": 0.385446,
+      "median_abs": 0.03,
+      "p95_abs": 0.05,
+      "max_abs": 3.4435,
+      "share_within_half_step": 0.971014,
+      "share_within_tolerance": 0.971014
+     },
+     "V3_vs_state_list": {
+      "n": 471,
+      "mean_error": -0.034066,
+      "mae": 0.096032,
+      "rmse": 0.380394,
+      "median_abs": 0.0295,
+      "p95_abs": 0.237,
+      "max_abs": 3.4435,
+      "share_within_half_step": 0.929936,
+      "share_within_tolerance": 0.932059
+     },
+     "reader_vs_regex": {
+      "n": 414,
+      "mean_error": 0.001377,
+      "mae": 0.010072,
+      "rmse": 0.133848,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "max_abs": 2.37,
+      "share_within_half_step": 0.992754,
+      "share_within_tolerance": 0.992754
+     },
+     "plans": 157,
+     "plans_with_regex": 138
+    },
+    "verified": {
+     "V1_vs_label_ai_read": {
+      "n": 456,
+      "mean_error": 0.001974,
+      "mae": 0.026991,
+      "rmse": 0.031692,
+      "median_abs": 0.028,
+      "p95_abs": 0.05,
+      "max_abs": 0.05,
+      "share_within_half_step": 1.0,
+      "share_within_tolerance": 1.0
+     },
+     "V2_vs_label_regex": {
+      "n": 405,
+      "mean_error": 0.00277,
+      "mae": 0.038114,
+      "rmse": 0.137689,
+      "median_abs": 0.0295,
+      "p95_abs": 0.05,
+      "max_abs": 2.34,
+      "share_within_half_step": 0.992593,
+      "share_within_tolerance": 0.992593
+     },
+     "V3_vs_state_list": {
+      "n": 456,
+      "mean_error": -0.007237,
+      "mae": 0.043785,
+      "rmse": 0.121489,
+      "median_abs": 0.0295,
+      "p95_abs": 0.05,
+      "max_abs": 1.23,
+      "share_within_half_step": 0.960526,
+      "share_within_tolerance": 0.960526
+     },
+     "reader_vs_regex": {
+      "n": 405,
+      "mean_error": 0.001407,
+      "mae": 0.010296,
+      "rmse": 0.135327,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "max_abs": 2.37,
+      "share_within_half_step": 0.992593,
+      "share_within_tolerance": 0.992593
+     },
+     "plans": 152,
+     "plans_with_regex": 135
+    },
+    "not_verified": {
+     "V1_vs_label_ai_read": {
+      "n": 15,
+      "mean_error": -0.943,
+      "mae": 1.604333,
+      "rmse": 2.003733,
+      "median_abs": 1.385,
+      "p95_abs": 3.4435,
+      "max_abs": 3.4435,
+      "share_within_half_step": 0.133333,
+      "share_within_tolerance": 0.133333
+     },
+     "V2_vs_label_regex": {
+      "n": 9,
+      "mean_error": -1.76,
+      "mae": 2.13,
+      "rmse": 2.445618,
+      "median_abs": 2.41,
+      "p95_abs": 3.4435,
+      "max_abs": 3.4435,
+      "share_within_half_step": 0.0,
+      "share_within_tolerance": 0.0
+     },
+     "V3_vs_state_list": {
+      "n": 15,
+      "mean_error": -0.849667,
+      "mae": 1.684333,
+      "rmse": 2.02358,
+      "median_abs": 1.485,
+      "p95_abs": 3.4435,
+      "max_abs": 3.4435,
+      "share_within_half_step": 0.0,
+      "share_within_tolerance": 0.066667
+     },
+     "reader_vs_regex": {
+      "n": 9,
+      "mean_error": 0.0,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "median_abs": 0.0,
+      "p95_abs": 0.0,
+      "max_abs": 0.0,
+      "share_within_half_step": 1.0,
+      "share_within_tolerance": 1.0
+     },
+     "plans": 5,
+     "plans_with_regex": 3
+    }
+   },
+   "dollars_per_month_error_verified": {
+    "n": 456,
+    "mean_error": 0.040132,
+    "mae": 0.324386,
+    "rmse": 0.435186,
+    "median_abs": 0.25,
+    "p95_abs": 0.99,
+    "max_abs": 1.0,
+    "share_within_half_step": 0.190789,
+    "share_within_tolerance": 0.291667
+   },
+   "curvature_label_regex": {
+    "source": "label_regex",
+    "kappa_bound": 0.303,
+    "proved_and_ai_structure": 9,
+    "proved_but_ai_simple": 1,
+    "ai_structure_not_provable": 5,
+    "both_simple": 120,
+    "skipped_unreadable": 17,
+    "disagreements": [
+     "36329"
+    ]
+   },
+   "curvature_state_list": {
+    "source": "state_list",
+    "kappa_bound": 0.303,
+    "proved_and_ai_structure": 11,
+    "proved_but_ai_simple": 0,
+    "ai_structure_not_provable": 5,
+    "both_simple": 136,
+    "skipped_unreadable": 0,
+    "disagreements": []
+   },
+   "credit_threshold_text": {
+    "credits_checked": 12,
+    "same_as_model": 10,
+    "model_one_kwh_early": [
+     "36373",
+     "37305"
+    ],
+    "unclear_or_not_found": [],
+    "modeled_months_exactly_on_those_thresholds": {
+     "999": 2,
+     "1000": 13
+    },
+    "base_year_months_on_a_threshold": 0,
+    "usage_sweep_points_that_change_under_strict_reading": {
+     "all_plans": [
+      {
+       "avg_kwh": 1000,
+       "flat_median_cost": [
+        1555.56,
+        1556.76
+       ]
+      }
+     ],
+     "every_kwh_all_plans": {
+      "levels_that_change": [
+       891,
+       892,
+       1137
+      ],
+      "first_plan_regret_min_strict": {
+       "dollars": 110.89,
+       "avg_kwh": 1174
+      },
+      "first_plan_regret_max_strict": {
+       "dollars": 552.58,
+       "avg_kwh": 1121
+      },
+      "chosen_at_1100_regret_max_strict": 0.0
+     },
+     "locked_12": [
+      {
+       "avg_kwh": 1000,
+       "flat_median_cost": [
+        1603.56,
+        1614.36
+       ]
+      },
+      {
+       "avg_kwh": 1475,
+       "seasonal_gap": [
+        118.75,
+        0.0
+       ],
+       "seasonal_best_id": [
+        "36373",
+        "33364"
+       ],
+       "seasonal_best_cost": [
+        1918.06,
+        2036.81
+       ]
+      }
+     ],
+     "every_kwh_locked_12": {
+      "levels_that_change": [
+       891,
+       892,
+       1121,
+       1122,
+       1171,
+       1173
+      ],
+      "first_plan_regret_min_strict": {
+       "dollars": 0.0,
+       "avg_kwh": 1172
+      },
+      "first_plan_regret_max_strict": {
+       "dollars": 322.74,
+       "avg_kwh": 864
+      },
+      "chosen_at_1100_regret_max_strict": 187.09
+     }
+    }
+   }
+  },
+  "pooled_verified_V1": {
+   "n": 927,
+   "mean_error": 0.004956,
+   "mae": 0.027244,
+   "rmse": 0.032093,
+   "median_abs": 0.0295,
+   "p95_abs": 0.05,
+   "max_abs": 0.077,
+   "share_within_half_step": 0.985976,
+   "share_within_tolerance": 1.0
+  },
+  "pooled_verified_V2": {
+   "n": 822,
+   "mean_error": 0.005114,
+   "mae": 0.03279,
+   "rmse": 0.099329,
+   "median_abs": 0.03,
+   "p95_abs": 0.05,
+   "max_abs": 2.34,
+   "share_within_half_step": 0.990268,
+   "share_within_tolerance": 0.99635
+  }
+ },
+ "model": {
+  "houston": {
+   "all_plans": {
+    "plans": 142,
+    "affine_plans": 125,
+    "pick": {
+     "id": "36372",
+     "name": "Budget Power — Prime 12",
+     "cost": 1703.24,
+     "rank": 69,
+     "credit_threshold_kwh": 999
+    },
+    "best": {
+     "id": "17287",
+     "name": "JUST ENERGY — Sustainable Living Bundle - 3",
+     "cost": 1331.16,
+     "term_months": 3
+    },
+    "gap_model": 372.08,
+    "median_cost": 1709.32,
+    "median_minus_first_plan": 6.08,
+    "home_mix": {
+     "homes": {
+      "RESLOWR_COAST": 1868817,
+      "RESHIWR_COAST": 650559
+     },
+     "total": 2519376,
+     "shares": {
+      "RESLOWR_COAST": 0.741778,
+      "RESHIWR_COAST": 0.258222
+     }
+    },
+    "annual_kwh": 13199,
+    "lower_envelope": [
+     {
+      "from_annual_kwh": 3600,
+      "to_annual_kwh": 10159.2,
+      "plan_id": "35859",
+      "provider": "Octopus Energy",
+      "plan": "Octo Simple 3",
+      "fixed_per_year": -1.2,
+      "dollars_per_kwh": 0.103417
+     },
+     {
+      "from_annual_kwh": 10159.2,
+      "to_annual_kwh": 10202.0,
+      "plan_id": "37962",
+      "provider": "Companion Energy",
+      "plan": "Companion Pro + Perks 3",
+      "fixed_per_year": 58.8,
+      "dollars_per_kwh": 0.097511
+     },
+     {
+      "from_annual_kwh": 10202.0,
+      "to_annual_kwh": 36000,
+      "plan_id": "17287",
+      "provider": "JUST ENERGY",
+      "plan": "Sustainable Living Bundle - 3",
+      "fixed_per_year": 108.79,
+      "dollars_per_kwh": 0.092611
+     }
+    ],
+    "first_place_ties": [
+     {
+      "id": "36372",
+      "name": "Budget Power — Prime 12",
+      "k1000": 6.1,
+      "k500": 19.1,
+      "term_months": 12,
+      "gap_if_it_were_the_first_plan": 372.08
+     }
+    ],
+    "ercot_average_home": {
+     "avg_kwh": 1334.9083,
+     "annual_kwh": 16019,
+     "months": [
+      945,
+      837,
+      896,
+      1041,
+      1469,
+      1832,
+      1997,
+      2170,
+      1718,
+      1328,
+      917,
+      869
+     ],
+     "months_under_threshold": 5,
+     "pick_id": "36372",
+     "pick_rank": 80,
+     "best_id": "17287",
+     "gap": 497.49
+    },
+    "weather_years": {
+     "rows": [
+      {
+       "weather_year": "2023",
+       "months": [
+        714,
+        693,
+        768,
+        761,
+        1122,
+        1519,
+        1768,
+        1951,
+        1564,
+        990,
+        667,
+        684
+       ],
+       "annual_kwh": 13201,
+       "months_under_threshold": 7,
+       "gap": 497.25,
+       "pick_rank": 111,
+       "best_id": "17287"
+      },
+      {
+       "weather_year": "2024",
+       "months": [
+        793,
+        655,
+        705,
+        867,
+        1277,
+        1537,
+        1530,
+        1791,
+        1357,
+        1158,
+        824,
+        706
+       ],
+       "annual_kwh": 13200,
+       "months_under_threshold": 6,
+       "gap": 372.14,
+       "pick_rank": 69,
+       "best_id": "17287"
+      },
+      {
+       "weather_year": "2025",
+       "months": [
+        829,
+        720,
+        741,
+        946,
+        1233,
+        1472,
+        1640,
+        1622,
+        1327,
+        1135,
+        776,
+        760
+       ],
+       "annual_kwh": 13201,
+       "months_under_threshold": 6,
+       "gap": 372.24,
+       "pick_rank": 69,
+       "best_id": "17287"
+      },
+      {
+       "weather_year": "mean 2023-25 (the paper)",
+       "months": [
+        779,
+        689,
+        738,
+        858,
+        1211,
+        1509,
+        1646,
+        1788,
+        1416,
+        1094,
+        755,
+        716
+       ],
+       "annual_kwh": 13199,
+       "months_under_threshold": 6,
+       "gap": 372.08,
+       "pick_rank": 69,
+       "best_id": "17287"
+      }
+     ],
+     "gap_min": 372.14,
+     "gap_max": 497.25,
+     "stored_shape_vs_mean_of_years_max_abs_diff": 5.1e-05
+    },
+    "home_types": {
+     "profiles": {
+      "RESLOWR_COAST": {
+       "share": 0.741778,
+       "level_kwh": 1117.68,
+       "gap_at_1100": 372.16,
+       "months_under_at_1100": 6,
+       "gap_at_own_level": 390.89,
+       "months_under_at_own_level": 6,
+       "gap_at_900": 283.87,
+       "first_kwh_from_1100_where_first_plan_is_cheapest": null
+      },
+      "RESHIWR_COAST": {
+       "share": 0.258222,
+       "level_kwh": 1049.21,
+       "gap_at_1100": 247.17,
+       "months_under_at_1100": 5,
+       "gap_at_own_level": 318.11,
+       "months_under_at_own_level": 6,
+       "gap_at_900": 409.05,
+       "first_kwh_from_1100_where_first_plan_is_cheapest": null
+      }
+     },
+     "gap_weighted_by_homes_at_own_levels": 372.1
+    },
+    "closed_form": {
+     "months_under_threshold": 6,
+     "gap_closed_form": 372.0812,
+     "gap_by_months_under": [
+      {
+       "N": 0,
+       "extra_cost": -377.92
+      },
+      {
+       "N": 1,
+       "extra_cost": -252.92
+      },
+      {
+       "N": 2,
+       "extra_cost": -127.92
+      },
+      {
+       "N": 3,
+       "extra_cost": -2.92
+      },
+      {
+       "N": 4,
+       "extra_cost": 122.08
+      },
+      {
+       "N": 5,
+       "extra_cost": 247.08
+      },
+      {
+       "N": 6,
+       "extra_cost": 372.08
+      },
+      {
+       "N": 7,
+       "extra_cost": 497.08
+      },
+      {
+       "N": 8,
+       "extra_cost": 622.08
+      },
+      {
+       "N": 9,
+       "extra_cost": 747.08
+      },
+      {
+       "N": 10,
+       "extra_cost": 872.08
+      },
+      {
+       "N": 11,
+       "extra_cost": 997.08
+      },
+      {
+       "N": 12,
+       "extra_cost": 1122.08
+      }
+     ],
+     "crossing_amplitudes": [
+      {
+       "month": 2,
+       "amplitude": 0.246
+      },
+      {
+       "month": 12,
+       "amplitude": 0.2633
+      },
+      {
+       "month": 3,
+       "amplitude": 0.2791
+      },
+      {
+       "month": 11,
+       "amplitude": 0.2931
+      },
+      {
+       "month": 1,
+       "amplitude": 0.3142
+      },
+      {
+       "month": 4,
+       "amplitude": 0.4175
+      },
+      {
+       "month": 10,
+       "amplitude": 17.6573
+      }
+     ],
+     "gap_formula": {
+      "constant": -1549.99,
+      "per_kwh": 0.0888,
+      "per_month_under": 125,
+      "threshold_kwh": 999,
+      "text": "gap = -1549.99 + 0.088800 x U + 125 x N; first plan costs no more iff N <= (1549.99 - 0.088800 x U) / 125",
+      "cutoff_by_yearly_kwh": [
+       {
+        "annual_kwh": 8000,
+        "first_plan_wins_if_N_at_most": 6
+       },
+       {
+        "annual_kwh": 9000,
+        "first_plan_wins_if_N_at_most": 6
+       },
+       {
+        "annual_kwh": 10000,
+        "first_plan_wins_if_N_at_most": 5
+       },
+       {
+        "annual_kwh": 11000,
+        "first_plan_wins_if_N_at_most": 4
+       },
+       {
+        "annual_kwh": 12000,
+        "first_plan_wins_if_N_at_most": 3
+       },
+       {
+        "annual_kwh": 13000,
+        "first_plan_wins_if_N_at_most": 3
+       },
+       {
+        "annual_kwh": 14000,
+        "first_plan_wins_if_N_at_most": 2
+       },
+       {
+        "annual_kwh": 15000,
+        "first_plan_wins_if_N_at_most": 1
+       },
+       {
+        "annual_kwh": 16000,
+        "first_plan_wins_if_N_at_most": 1
+       },
+       {
+        "annual_kwh": 17000,
+        "first_plan_wins_if_N_at_most": 0
+       },
+       {
+        "annual_kwh": 18000,
+        "first_plan_wins_if_N_at_most": -1
+       },
+       {
+        "annual_kwh": 19000,
+        "first_plan_wins_if_N_at_most": -2
+       },
+       {
+        "annual_kwh": 20000,
+        "first_plan_wins_if_N_at_most": -2
+       },
+       {
+        "annual_kwh": 21000,
+        "first_plan_wins_if_N_at_most": -3
+       },
+       {
+        "annual_kwh": 22000,
+        "first_plan_wins_if_N_at_most": -4
+       }
+      ]
+     },
+     "check_vs_full_model": {
+      "points": 31,
+      "max_abs_diff_dollars": 0.05,
+      "rows": [
+       {
+        "amplitude": 0.0,
+        "N": 0,
+        "full_model": -377.88,
+        "closed_form": -377.83,
+        "diff": -0.05
+       },
+       {
+        "amplitude": 0.05,
+        "N": 0,
+        "full_model": -377.83,
+        "closed_form": -377.83,
+        "diff": -0.0
+       },
+       {
+        "amplitude": 0.1,
+        "N": 0,
+        "full_model": -377.65,
+        "closed_form": -377.6524,
+        "diff": 0.0024
+       },
+       {
+        "amplitude": 0.15,
+        "N": 0,
+        "full_model": -377.92,
+        "closed_form": -377.9188,
+        "diff": -0.0012
+       },
+       {
+        "amplitude": 0.2,
+        "N": 0,
+        "full_model": -377.75,
+        "closed_form": -377.7412,
+        "diff": -0.0088
+       },
+       {
+        "amplitude": 0.25,
+        "N": 1,
+        "full_model": -252.73,
+        "closed_form": -252.7412,
+        "diff": 0.0112
+       },
+       {
+        "amplitude": 0.3,
+        "N": 4,
+        "full_model": 122.17,
+        "closed_form": 122.17,
+        "diff": 0.0
+       },
+       {
+        "amplitude": 0.35,
+        "N": 5,
+        "full_model": 247.14,
+        "closed_form": 247.17,
+        "diff": -0.03
+       },
+       {
+        "amplitude": 0.4,
+        "N": 5,
+        "full_model": 247.08,
+        "closed_form": 247.0812,
+        "diff": -0.0012
+       },
+       {
+        "amplitude": 0.45,
+        "N": 6,
+        "full_model": 372.08,
+        "closed_form": 372.0812,
+        "diff": -0.0012
+       },
+       {
+        "amplitude": 0.5,
+        "N": 6,
+        "full_model": 372.17,
+        "closed_form": 372.17,
+        "diff": 0.0
+       },
+       {
+        "amplitude": 0.55,
+        "N": 6,
+        "full_model": 372.07,
+        "closed_form": 372.0812,
+        "diff": -0.0112
+       },
+       {
+        "amplitude": 0.6,
+        "N": 6,
+        "full_model": 372.35,
+        "closed_form": 372.3476,
+        "diff": 0.0024
+       },
+       {
+        "amplitude": 0.65,
+        "N": 6,
+        "full_model": 372.18,
+        "closed_form": 372.17,
+        "diff": 0.01
+       },
+       {
+        "amplitude": 0.7,
+        "N": 6,
+        "full_model": 372.32,
+        "closed_form": 372.3476,
+        "diff": -0.0276
+       },
+       {
+        "amplitude": 0.75,
+        "N": 6,
+        "full_model": 372.27,
+        "closed_form": 372.2588,
+        "diff": 0.0112
+       },
+       {
+        "amplitude": 0.8,
+        "N": 6,
+        "full_model": 371.91,
+        "closed_form": 371.9036,
+        "diff": 0.0064
+       },
+       {
+        "amplitude": 0.85,
+        "N": 6,
+        "full_model": 372.17,
+        "closed_form": 372.17,
+        "diff": 0.0
+       },
+       {
+        "amplitude": 0.9,
+        "N": 6,
+        "full_model": 371.98,
+        "closed_form": 371.9924,
+        "diff": -0.0124
+       },
+       {
+        "amplitude": 0.95,
+        "N": 6,
+        "full_model": 372.36,
+        "closed_form": 372.3476,
+        "diff": 0.0124
+       },
+       {
+        "amplitude": 1.0,
+        "N": 6,
+        "full_model": 372.08,
+        "closed_form": 372.0812,
+        "diff": -0.0012
+       },
+       {
+        "amplitude": 1.05,
+        "N": 6,
+        "full_model": 372.18,
+        "closed_form": 372.17,
+        "diff": 0.01
+       },
+       {
+        "amplitude": 1.1,
+        "N": 6,
+        "full_model": 372.25,
+        "closed_form": 372.2588,
+        "diff": -0.0088
+       },
+       {
+        "amplitude": 1.15,
+        "N": 6,
+        "full_model": 372.17,
+        "closed_form": 372.17,
+        "diff": 0.0
+       },
+       {
+        "amplitude": 1.2,
+        "N": 6,
+        "full_model": 372.17,
+        "closed_form": 372.17,
+        "diff": 0.0
+       },
+       {
+        "amplitude": 1.25,
+        "N": 6,
+        "full_model": 372.25,
+        "closed_form": 372.2588,
+        "diff": -0.0088
+       },
+       {
+        "amplitude": 1.3,
+        "N": 6,
+        "full_model": 372.25,
+        "closed_form": 372.2588,
+        "diff": -0.0088
+       },
+       {
+        "amplitude": 1.35,
+        "N": 6,
+        "full_model": 372.08,
+        "closed_form": 372.0812,
+        "diff": -0.0012
+       },
+       {
+        "amplitude": 1.4,
+        "N": 6,
+        "full_model": 372.09,
+        "closed_form": 372.0812,
+        "diff": 0.0088
+       },
+       {
+        "amplitude": 1.45,
+        "N": 6,
+        "full_model": 372.17,
+        "closed_form": 372.17,
+        "diff": 0.0
+       },
+       {
+        "amplitude": 1.5,
+        "N": 6,
+        "full_model": 372.17,
+        "closed_form": 372.17,
+        "diff": 0.0
+       }
+      ]
+     },
+     "first_plan_wins_if_N_at_most": 3
+    },
+    "sensitivity": {
+     "usage_bands_where_first_plan_costs_nothing_extra": [],
+     "usage_bands_where_first_plan_costs_nothing_extra_every_kwh": [],
+     "flat_year_gap_at_1100": 0.0,
+     "regret": {
+      "rows": [
+       {
+        "usage_change": -0.5,
+        "avg_kwh": 550.0,
+        "best_cost": 681.35,
+        "regret_chosen_at_1100": 38.67,
+        "regret_first_plan": 574.77,
+        "regret_median_plan": 202.76,
+        "regret_minimax_plan": 38.67
+       },
+       {
+        "usage_change": -0.25,
+        "avg_kwh": 825.0,
+        "best_cost": 1022.74,
+        "regret_chosen_at_1100": 3.01,
+        "regret_first_plan": 332.21,
+        "regret_median_plan": 274.17,
+        "regret_minimax_plan": 3.01
+       },
+       {
+        "usage_change": -0.1,
+        "avg_kwh": 990.0,
+        "best_cost": 1208.82,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 379.79,
+        "regret_median_plan": 335.31,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.0,
+        "avg_kwh": 1100.0,
+        "best_cost": 1331.16,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 372.08,
+        "regret_median_plan": 378.16,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.1,
+        "avg_kwh": 1210.0,
+        "best_cost": 1453.58,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 489.5,
+        "regret_median_plan": 421.07,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.25,
+        "avg_kwh": 1375.0,
+        "best_cost": 1636.99,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 540.25,
+        "regret_median_plan": 485.25,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.5,
+        "avg_kwh": 1650.0,
+        "best_cost": 1942.5,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 208.24,
+        "regret_median_plan": 592.28,
+        "regret_minimax_plan": 0.0
+       }
+      ],
+      "chosen_id": "17287",
+      "chosen_name": "JUST ENERGY — Sustainable Living Bundle - 3",
+      "pick_id": "36372",
+      "pick_name": "Budget Power — Prime 12",
+      "median_id": "17379",
+      "minimax_id": "17287",
+      "minimax_name": "JUST ENERGY — Sustainable Living Bundle - 3",
+      "minimax_worst_regret": 38.67,
+      "chosen_worst_regret": 38.67,
+      "pick_worst_regret": 574.77
+     },
+     "tornado": {
+      "base_gap": 372.08,
+      "rows": [
+       {
+        "input": "Season shape: flat label month / real year",
+        "low": 0.0,
+        "high": 372.08,
+        "swing": 372.08
+       },
+       {
+        "input": "Every plan's energy price −10% / +10%",
+        "low": 254.87,
+        "high": 489.27,
+        "swing": 234.4
+       },
+       {
+        "input": "Only prices locked 12+ months / all",
+        "low": 146.21,
+        "high": 372.08,
+        "swing": 225.87
+       },
+       {
+        "input": "Average use 825 / 1,375 kWh (±25%)",
+        "low": 332.21,
+        "high": 540.25,
+        "swing": 208.04
+       },
+       {
+        "input": "Home type: ERCOT low-winter / high-winter profile",
+        "low": 372.16,
+        "high": 247.17,
+        "swing": 124.99
+       },
+       {
+        "input": "Delivery ¢/kWh −10% / +10%",
+        "low": 372.09,
+        "high": 372.07,
+        "swing": 0.02
+       },
+       {
+        "input": "Season swing ×0.5 / ×1.5",
+        "low": 372.17,
+        "high": 372.17,
+        "swing": 0.0
+       },
+       {
+        "input": "Delivery $/month −10% / +10%",
+        "low": 372.08,
+        "high": 372.08,
+        "swing": 0.0
+       },
+       {
+        "input": "Autopay credits not counted / counted",
+        "low": 372.08,
+        "high": 372.08,
+        "swing": 0.0
+       },
+       {
+        "input": "Delivery normalized to one tariff / as printed",
+        "low": 372.08,
+        "high": 372.08,
+        "swing": 0.0
+       }
+      ]
+     },
+     "shapes": [
+      {
+       "shape": "houston_ercot_mix",
+       "peak_to_trough": 2.594,
+       "gap": 372.08,
+       "pick_rank": 69,
+       "best_id": "17287",
+       "best_cost": 1331.16,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "houston_low_winter",
+       "peak_to_trough": 3.021,
+       "gap": 372.16,
+       "pick_rank": 69,
+       "best_id": "17287",
+       "best_cost": 1331.27,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "houston_high_winter",
+       "peak_to_trough": 2.079,
+       "gap": 247.17,
+       "pick_rank": 38,
+       "best_id": "17287",
+       "best_cost": 1331.26,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "dallas_ercot_mix",
+       "peak_to_trough": 2.27,
+       "gap": 497.34,
+       "pick_rank": 111,
+       "best_id": "17287",
+       "best_cost": 1331.44,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "texas_eia861m",
+       "peak_to_trough": 2.047,
+       "gap": 372.16,
+       "pick_rank": 69,
+       "best_id": "17287",
+       "best_cost": 1331.27,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "flat",
+       "peak_to_trough": 1.0,
+       "gap": 0.0,
+       "pick_rank": 1,
+       "best_id": "36372",
+       "best_cost": 953.4,
+       "regret_of_base_choice": 377.88
+      }
+     ],
+     "plans_with_flat_month_error": 142,
+     "largest_flat_month_error": {
+      "plan_id": "36117",
+      "provider": "CHARIOT ENERGY",
+      "plan": "GridPlus 12",
+      "annual_seasonal": 1810.17,
+      "annual_flat": 1060.32,
+      "flat_shortcut_error": 749.85
+     },
+     "first_plan_flat_month_error": {
+      "plan_id": "36372",
+      "provider": "Budget Power",
+      "plan": "Prime 12",
+      "annual_seasonal": 1703.24,
+      "annual_flat": 953.4,
+      "flat_shortcut_error": 749.84
+     },
+     "regret_every_kwh_within_25pct": {
+      "band": 0.25,
+      "levels": 551,
+      "first_plan_regret_min": {
+       "dollars": 269.86,
+       "avg_kwh": 1004
+      },
+      "first_plan_regret_max": {
+       "dollars": 562.92,
+       "avg_kwh": 1279
+      },
+      "chosen_at_1100_regret_max": 3.01,
+      "chosen_at_1100_regret_max_kwh": 825
+     },
+     "switching": {
+      "share_pays_with_1_left": 0.1773,
+      "share_pays_with_2_left": 0.1915,
+      "share_pays_with_3_left": 0.234,
+      "share_pays_with_4_left": 0.2695,
+      "share_pays_with_5_left": 0.3617,
+      "share_pays_with_6_left": 0.5461,
+      "share_pays_with_7_left": 0.695,
+      "share_pays_with_8_left": 0.7872,
+      "share_pays_with_9_left": 0.844,
+      "share_pays_with_10_left": 0.8511,
+      "share_pays_with_11_left": 0.8511,
+      "share_pays_with_12_left": 0.8369,
+      "plans": 141,
+      "best_id": "17287",
+      "never_pays_within_12": 21,
+      "plans_not_monotone": 2,
+      "median_first_paying_month_flat_fee": 6,
+      "start_month": 1
+     },
+     "switching_first_plan_by_start_month": {
+      "1": "2 3 4 5 6 7 8 9 10 11 12",
+      "2": "2 3 4 5 6 7 8 9 10 11 12",
+      "3": "2 3 4 5 6 7 8 9 10 11 12",
+      "4": "5 6 8 9 10 11 12",
+      "5": "8 9 10 11 12",
+      "6": "6 7 8 9 10 11 12",
+      "7": "6 7 8 9 10 11 12",
+      "8": "5 6 7 8 9 10 11 12",
+      "9": "4 5 6 7 8 9 10 11 12",
+      "10": "3 4 5 6 7 8 9 10 11 12",
+      "11": "2 3 4 5 6 7 8 9 10 11 12",
+      "12": "2 3 4 5 6 7 8 9 10 11 12"
+     },
+     "energy_margin_top5": [
+      {
+       "rank": 1,
+       "plan_id": "17287",
+       "provider": "JUST ENERGY",
+       "plan": "Sustainable Living Bundle - 3",
+       "annual": 1331.16,
+       "next_annual": 1337.38,
+       "energy_and_base_dollars": 356.37,
+       "rise_to_lose_rank_pct": 1.745
+      },
+      {
+       "rank": 2,
+       "plan_id": "24638",
+       "provider": "JUST ENERGY",
+       "plan": "Sustainable Days Bundle - 3",
+       "annual": 1337.38,
+       "next_annual": 1337.94,
+       "energy_and_base_dollars": 362.58,
+       "rise_to_lose_rank_pct": 0.154
+      },
+      {
+       "rank": 3,
+       "plan_id": "37797",
+       "provider": "SMARTENERGY HOLDINGS LLC",
+       "plan": "SmartGreen 3",
+       "annual": 1337.94,
+       "next_annual": 1344.35,
+       "energy_and_base_dollars": 413.13,
+       "rise_to_lose_rank_pct": 1.552
+      },
+      {
+       "rank": 4,
+       "plan_id": "22143",
+       "provider": "AMIGO ENERGY",
+       "plan": "Sustainable Lifestyle - 3",
+       "annual": 1344.35,
+       "next_annual": 1344.35,
+       "energy_and_base_dollars": 369.57,
+       "rise_to_lose_rank_pct": 0.0
+      },
+      {
+       "rank": 5,
+       "plan_id": "22161",
+       "provider": "TARA ENERGY",
+       "plan": "Sustainable Home Bundle - 3",
+       "annual": 1344.35,
+       "next_annual": 1345.85,
+       "energy_and_base_dollars": 369.57,
+       "rise_to_lose_rank_pct": 0.406
+      }
+     ],
+     "tdu": {
+      "uniform_shift_keeps_order": true,
+      "shift_spread_dollars": 0.05,
+      "inversions_beyond_rounding": 0,
+      "modal_tdu": [
+       6.5611,
+       4.9
+      ],
+      "plans_on_other_tdu": 3,
+      "positions_changed_by_normalising": 4,
+      "best_unchanged": true,
+      "gap_label_tdu": 372.08,
+      "gap_normalised_tdu": 372.08
+     },
+     "snapshot_drift": {
+      "plans_in_both": 117,
+      "plans_price_changed": 105,
+      "plans_own_price_changed": 93,
+      "only_nov16": 26,
+      "only_dec22": 25,
+      "nov16_best_id": "37797",
+      "nov16_best_name": "SMARTENERGY HOLDINGS LLC — SmartGreen 3",
+      "nov16_best_rank_on_dec22": 3,
+      "regret_of_nov16_choice_on_dec22": 6.78,
+      "gap_nov16": 378.11,
+      "gap_dec22": 372.08,
+      "pick_nov16": "33633",
+      "pick_dec22": "36372"
+     }
+    }
+   },
+   "locked_12": {
+    "plans": 96,
+    "affine_plans": 82,
+    "pick": {
+     "id": "36372",
+     "name": "Budget Power — Prime 12",
+     "cost": 1703.24,
+     "rank": 29,
+     "credit_threshold_kwh": 999
+    },
+    "best": {
+     "id": "39763",
+     "name": "TRUE POWER — True Value 12",
+     "cost": 1557.03,
+     "term_months": 12
+    },
+    "gap_model": 146.21,
+    "median_cost": 1762.06,
+    "median_minus_first_plan": 58.82,
+    "home_mix": {
+     "homes": {
+      "RESLOWR_COAST": 1868817,
+      "RESHIWR_COAST": 650559
+     },
+     "total": 2519376,
+     "shares": {
+      "RESLOWR_COAST": 0.741778,
+      "RESHIWR_COAST": 0.258222
+     }
+    },
+    "annual_kwh": 13199,
+    "lower_envelope": [
+     {
+      "from_annual_kwh": 3600,
+      "to_annual_kwh": 11811.0,
+      "plan_id": "34902",
+      "provider": "Energy Texas",
+      "plan": "No Bull 12",
+      "fixed_per_year": -1.2,
+      "dollars_per_kwh": 0.118591
+     },
+     {
+      "from_annual_kwh": 11811.0,
+      "to_annual_kwh": 23573.5,
+      "plan_id": "39763",
+      "provider": "TRUE POWER",
+      "plan": "True Value 12",
+      "fixed_per_year": 58.8,
+      "dollars_per_kwh": 0.113511
+     },
+     {
+      "from_annual_kwh": 23573.5,
+      "to_annual_kwh": 36000,
+      "plan_id": "34725",
+      "provider": "CHARIOT ENERGY",
+      "plan": "Bright Nights 12",
+      "fixed_per_year": 178.2,
+      "dollars_per_kwh": 0.108446
+     }
+    ],
+    "first_place_ties": [
+     {
+      "id": "36372",
+      "name": "Budget Power — Prime 12",
+      "k1000": 6.1,
+      "k500": 19.1,
+      "term_months": 12,
+      "gap_if_it_were_the_first_plan": 146.21
+     }
+    ],
+    "ercot_average_home": {
+     "avg_kwh": 1334.9083,
+     "annual_kwh": 16019,
+     "months": [
+      945,
+      837,
+      896,
+      1041,
+      1469,
+      1832,
+      1997,
+      2170,
+      1718,
+      1328,
+      917,
+      869
+     ],
+     "months_under_threshold": 5,
+     "pick_id": "36372",
+     "pick_rank": 40,
+     "best_id": "39763",
+     "gap": 212.67
+    },
+    "weather_years": {
+     "rows": [
+      {
+       "weather_year": "2023",
+       "months": [
+        714,
+        693,
+        768,
+        761,
+        1122,
+        1519,
+        1768,
+        1951,
+        1564,
+        990,
+        667,
+        684
+       ],
+       "annual_kwh": 13201,
+       "months_under_threshold": 7,
+       "gap": 271.34,
+       "pick_rank": 68,
+       "best_id": "39763"
+      },
+      {
+       "weather_year": "2024",
+       "months": [
+        793,
+        655,
+        705,
+        867,
+        1277,
+        1537,
+        1530,
+        1791,
+        1357,
+        1158,
+        824,
+        706
+       ],
+       "annual_kwh": 13200,
+       "months_under_threshold": 6,
+       "gap": 146.27,
+       "pick_rank": 29,
+       "best_id": "39763"
+      },
+      {
+       "weather_year": "2025",
+       "months": [
+        829,
+        720,
+        741,
+        946,
+        1233,
+        1472,
+        1640,
+        1622,
+        1327,
+        1135,
+        776,
+        760
+       ],
+       "annual_kwh": 13201,
+       "months_under_threshold": 6,
+       "gap": 146.35,
+       "pick_rank": 29,
+       "best_id": "39763"
+      },
+      {
+       "weather_year": "mean 2023-25 (the paper)",
+       "months": [
+        779,
+        689,
+        738,
+        858,
+        1211,
+        1509,
+        1646,
+        1788,
+        1416,
+        1094,
+        755,
+        716
+       ],
+       "annual_kwh": 13199,
+       "months_under_threshold": 6,
+       "gap": 146.21,
+       "pick_rank": 29,
+       "best_id": "39763"
+      }
+     ],
+     "gap_min": 146.27,
+     "gap_max": 271.34,
+     "stored_shape_vs_mean_of_years_max_abs_diff": 5.1e-05
+    },
+    "home_types": {
+     "profiles": {
+      "RESLOWR_COAST": {
+       "share": 0.741778,
+       "level_kwh": 1117.68,
+       "gap_at_1100": 146.3,
+       "months_under_at_1100": 6,
+       "gap_at_own_level": 160.6,
+       "months_under_at_own_level": 6,
+       "gap_at_900": 113.31,
+       "first_kwh_from_1100_where_first_plan_is_cheapest": null
+      },
+      "RESHIWR_COAST": {
+       "share": 0.258222,
+       "level_kwh": 1049.21,
+       "gap_at_1100": 21.29,
+       "months_under_at_1100": 5,
+       "gap_at_own_level": 104.93,
+       "months_under_at_own_level": 6,
+       "gap_at_900": 238.47,
+       "first_kwh_from_1100_where_first_plan_is_cheapest": 1146
+      }
+     },
+     "gap_weighted_by_homes_at_own_levels": 146.22
+    },
+    "closed_form": {
+     "months_under_threshold": 6,
+     "gap_closed_form": 146.2121,
+     "gap_by_months_under": [
+      {
+       "N": 0,
+       "extra_cost": -603.79
+      },
+      {
+       "N": 1,
+       "extra_cost": -478.79
+      },
+      {
+       "N": 2,
+       "extra_cost": -353.79
+      },
+      {
+       "N": 3,
+       "extra_cost": -228.79
+      },
+      {
+       "N": 4,
+       "extra_cost": -103.79
+      },
+      {
+       "N": 5,
+       "extra_cost": 21.21
+      },
+      {
+       "N": 6,
+       "extra_cost": 146.21
+      },
+      {
+       "N": 7,
+       "extra_cost": 271.21
+      },
+      {
+       "N": 8,
+       "extra_cost": 396.21
+      },
+      {
+       "N": 9,
+       "extra_cost": 521.21
+      },
+      {
+       "N": 10,
+       "extra_cost": 646.21
+      },
+      {
+       "N": 11,
+       "extra_cost": 771.21
+      },
+      {
+       "N": 12,
+       "extra_cost": 896.21
+      }
+     ],
+     "crossing_amplitudes": [
+      {
+       "month": 2,
+       "amplitude": 0.246
+      },
+      {
+       "month": 12,
+       "amplitude": 0.2633
+      },
+      {
+       "month": 3,
+       "amplitude": 0.2791
+      },
+      {
+       "month": 11,
+       "amplitude": 0.2931
+      },
+      {
+       "month": 1,
+       "amplitude": 0.3142
+      },
+      {
+       "month": 4,
+       "amplitude": 0.4175
+      },
+      {
+       "month": 10,
+       "amplitude": 17.6573
+      }
+     ],
+     "gap_formula": {
+      "constant": -1500.0,
+      "per_kwh": 0.0679,
+      "per_month_under": 125,
+      "threshold_kwh": 999,
+      "text": "gap = -1500.00 + 0.067900 x U + 125 x N; first plan costs no more iff N <= (1500.00 - 0.067900 x U) / 125",
+      "cutoff_by_yearly_kwh": [
+       {
+        "annual_kwh": 8000,
+        "first_plan_wins_if_N_at_most": 7
+       },
+       {
+        "annual_kwh": 9000,
+        "first_plan_wins_if_N_at_most": 7
+       },
+       {
+        "annual_kwh": 10000,
+        "first_plan_wins_if_N_at_most": 6
+       },
+       {
+        "annual_kwh": 11000,
+        "first_plan_wins_if_N_at_most": 6
+       },
+       {
+        "annual_kwh": 12000,
+        "first_plan_wins_if_N_at_most": 5
+       },
+       {
+        "annual_kwh": 13000,
+        "first_plan_wins_if_N_at_most": 4
+       },
+       {
+        "annual_kwh": 14000,
+        "first_plan_wins_if_N_at_most": 4
+       },
+       {
+        "annual_kwh": 15000,
+        "first_plan_wins_if_N_at_most": 3
+       },
+       {
+        "annual_kwh": 16000,
+        "first_plan_wins_if_N_at_most": 3
+       },
+       {
+        "annual_kwh": 17000,
+        "first_plan_wins_if_N_at_most": 2
+       },
+       {
+        "annual_kwh": 18000,
+        "first_plan_wins_if_N_at_most": 2
+       },
+       {
+        "annual_kwh": 19000,
+        "first_plan_wins_if_N_at_most": 1
+       },
+       {
+        "annual_kwh": 20000,
+        "first_plan_wins_if_N_at_most": 1
+       },
+       {
+        "annual_kwh": 21000,
+        "first_plan_wins_if_N_at_most": 0
+       },
+       {
+        "annual_kwh": 22000,
+        "first_plan_wins_if_N_at_most": 0
+       }
+      ]
+     },
+     "check_vs_full_model": {
+      "points": 31,
+      "max_abs_diff_dollars": 0.0242,
+      "rows": [
+       {
+        "amplitude": 0.0,
+        "N": 0,
+        "full_model": -603.72,
+        "closed_form": -603.72,
+        "diff": -0.0
+       },
+       {
+        "amplitude": 0.05,
+        "N": 0,
+        "full_model": -603.72,
+        "closed_form": -603.72,
+        "diff": -0.0
+       },
+       {
+        "amplitude": 0.1,
+        "N": 0,
+        "full_model": -603.59,
+        "closed_form": -603.5842,
+        "diff": -0.0058
+       },
+       {
+        "amplitude": 0.15,
+        "N": 0,
+        "full_model": -603.78,
+        "closed_form": -603.7879,
+        "diff": 0.0079
+       },
+       {
+        "amplitude": 0.2,
+        "N": 0,
+        "full_model": -603.65,
+        "closed_form": -603.6521,
+        "diff": 0.0021
+       },
+       {
+        "amplitude": 0.25,
+        "N": 1,
+        "full_model": -478.66,
+        "closed_form": -478.6521,
+        "diff": -0.0079
+       },
+       {
+        "amplitude": 0.3,
+        "N": 4,
+        "full_model": -103.73,
+        "closed_form": -103.72,
+        "diff": -0.01
+       },
+       {
+        "amplitude": 0.35,
+        "N": 5,
+        "full_model": 21.26,
+        "closed_form": 21.28,
+        "diff": -0.02
+       },
+       {
+        "amplitude": 0.4,
+        "N": 5,
+        "full_model": 21.21,
+        "closed_form": 21.2121,
+        "diff": -0.0021
+       },
+       {
+        "amplitude": 0.45,
+        "N": 6,
+        "full_model": 146.21,
+        "closed_form": 146.2121,
+        "diff": -0.0021
+       },
+       {
+        "amplitude": 0.5,
+        "N": 6,
+        "full_model": 146.27,
+        "closed_form": 146.28,
+        "diff": -0.01
+       },
+       {
+        "amplitude": 0.55,
+        "N": 6,
+        "full_model": 146.2,
+        "closed_form": 146.2121,
+        "diff": -0.0121
+       },
+       {
+        "amplitude": 0.6,
+        "N": 6,
+        "full_model": 146.43,
+        "closed_form": 146.4158,
+        "diff": 0.0142
+       },
+       {
+        "amplitude": 0.65,
+        "N": 6,
+        "full_model": 146.28,
+        "closed_form": 146.28,
+        "diff": -0.0
+       },
+       {
+        "amplitude": 0.7,
+        "N": 6,
+        "full_model": 146.42,
+        "closed_form": 146.4158,
+        "diff": 0.0042
+       },
+       {
+        "amplitude": 0.75,
+        "N": 6,
+        "full_model": 146.37,
+        "closed_form": 146.3479,
+        "diff": 0.0221
+       },
+       {
+        "amplitude": 0.8,
+        "N": 6,
+        "full_model": 146.1,
+        "closed_form": 146.0763,
+        "diff": 0.0237
+       },
+       {
+        "amplitude": 0.85,
+        "N": 6,
+        "full_model": 146.29,
+        "closed_form": 146.28,
+        "diff": 0.01
+       },
+       {
+        "amplitude": 0.9,
+        "N": 6,
+        "full_model": 146.13,
+        "closed_form": 146.1442,
+        "diff": -0.0142
+       },
+       {
+        "amplitude": 0.95,
+        "N": 6,
+        "full_model": 146.44,
+        "closed_form": 146.4158,
+        "diff": 0.0242
+       },
+       {
+        "amplitude": 1.0,
+        "N": 6,
+        "full_model": 146.21,
+        "closed_form": 146.2121,
+        "diff": -0.0021
+       },
+       {
+        "amplitude": 1.05,
+        "N": 6,
+        "full_model": 146.27,
+        "closed_form": 146.28,
+        "diff": -0.01
+       },
+       {
+        "amplitude": 1.1,
+        "N": 6,
+        "full_model": 146.35,
+        "closed_form": 146.3479,
+        "diff": 0.0021
+       },
+       {
+        "amplitude": 1.15,
+        "N": 6,
+        "full_model": 146.28,
+        "closed_form": 146.28,
+        "diff": -0.0
+       },
+       {
+        "amplitude": 1.2,
+        "N": 6,
+        "full_model": 146.28,
+        "closed_form": 146.28,
+        "diff": -0.0
+       },
+       {
+        "amplitude": 1.25,
+        "N": 6,
+        "full_model": 146.33,
+        "closed_form": 146.3479,
+        "diff": -0.0179
+       },
+       {
+        "amplitude": 1.3,
+        "N": 6,
+        "full_model": 146.34,
+        "closed_form": 146.3479,
+        "diff": -0.0079
+       },
+       {
+        "amplitude": 1.35,
+        "N": 6,
+        "full_model": 146.2,
+        "closed_form": 146.2121,
+        "diff": -0.0121
+       },
+       {
+        "amplitude": 1.4,
+        "N": 6,
+        "full_model": 146.23,
+        "closed_form": 146.2121,
+        "diff": 0.0179
+       },
+       {
+        "amplitude": 1.45,
+        "N": 6,
+        "full_model": 146.29,
+        "closed_form": 146.28,
+        "diff": 0.01
+       },
+       {
+        "amplitude": 1.5,
+        "N": 6,
+        "full_model": 146.27,
+        "closed_form": 146.28,
+        "diff": -0.01
+       }
+      ]
+     },
+     "first_plan_wins_if_N_at_most": 4
+    },
+    "sensitivity": {
+     "usage_bands_where_first_plan_costs_nothing_extra": [
+      {
+       "from_kwh": 1500,
+       "to_kwh": 1825
+      }
+     ],
+     "usage_bands_where_first_plan_costs_nothing_extra_every_kwh": [
+      {
+       "from_kwh": 1489,
+       "to_kwh": 1840
+      }
+     ],
+     "flat_year_gap_at_1100": 0.0,
+     "regret": {
+      "rows": [
+       {
+        "usage_change": -0.5,
+        "avg_kwh": 550.0,
+        "best_cost": 781.51,
+        "regret_chosen_at_1100": 26.48,
+        "regret_first_plan": 474.61,
+        "regret_median_plan": 99.0,
+        "regret_minimax_plan": 26.48
+       },
+       {
+        "usage_change": -0.25,
+        "avg_kwh": 825.0,
+        "best_cost": 1172.96,
+        "regret_chosen_at_1100": 9.72,
+        "regret_first_plan": 181.99,
+        "regret_median_plan": 148.54,
+        "regret_minimax_plan": 9.72
+       },
+       {
+        "usage_change": -0.1,
+        "avg_kwh": 990.0,
+        "best_cost": 1407.08,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 181.53,
+        "regret_median_plan": 178.52,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.0,
+        "avg_kwh": 1100.0,
+        "best_cost": 1557.03,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 146.21,
+        "regret_median_plan": 205.03,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.1,
+        "avg_kwh": 1210.0,
+        "best_cost": 1707.11,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 235.97,
+        "regret_median_plan": 231.54,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.25,
+        "avg_kwh": 1375.0,
+        "best_cost": 1931.85,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 245.39,
+        "regret_median_plan": 271.34,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.5,
+        "avg_kwh": 1650.0,
+        "best_cost": 2150.74,
+        "regret_chosen_at_1100": 155.59,
+        "regret_first_plan": 0.0,
+        "regret_median_plan": 493.16,
+        "regret_minimax_plan": 155.59
+       }
+      ],
+      "chosen_id": "39763",
+      "chosen_name": "TRUE POWER — True Value 12",
+      "pick_id": "36372",
+      "pick_name": "Budget Power — Prime 12",
+      "median_id": "35813",
+      "minimax_id": "39763",
+      "minimax_name": "TRUE POWER — True Value 12",
+      "minimax_worst_regret": 155.59,
+      "chosen_worst_regret": 155.59,
+      "pick_worst_regret": 474.61
+     },
+     "tornado": {
+      "base_gap": 146.21,
+      "rows": [
+       {
+        "input": "Every plan's energy price −10% / +10%",
+        "low": 56.61,
+        "high": 235.84,
+        "swing": 179.23
+       },
+       {
+        "input": "Season shape: flat label month / real year",
+        "low": 0.0,
+        "high": 146.21,
+        "swing": 146.21
+       },
+       {
+        "input": "Home type: ERCOT low-winter / high-winter profile",
+        "low": 146.3,
+        "high": 21.29,
+        "swing": 125.01
+       },
+       {
+        "input": "Average use 825 / 1,375 kWh (±25%)",
+        "low": 181.99,
+        "high": 245.39,
+        "swing": 63.4
+       },
+       {
+        "input": "Season swing ×0.5 / ×1.5",
+        "low": 146.27,
+        "high": 146.27,
+        "swing": 0.0
+       },
+       {
+        "input": "Delivery ¢/kWh −10% / +10%",
+        "low": 146.2,
+        "high": 146.2,
+        "swing": 0.0
+       },
+       {
+        "input": "Delivery $/month −10% / +10%",
+        "low": 146.21,
+        "high": 146.21,
+        "swing": 0.0
+       },
+       {
+        "input": "Autopay credits not counted / counted",
+        "low": 146.21,
+        "high": 146.21,
+        "swing": 0.0
+       },
+       {
+        "input": "Delivery normalized to one tariff / as printed",
+        "low": 146.21,
+        "high": 146.21,
+        "swing": 0.0
+       }
+      ]
+     },
+     "shapes": [
+      {
+       "shape": "houston_ercot_mix",
+       "peak_to_trough": 2.594,
+       "gap": 146.21,
+       "pick_rank": 29,
+       "best_id": "39763",
+       "best_cost": 1557.03,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "houston_low_winter",
+       "peak_to_trough": 3.021,
+       "gap": 146.3,
+       "pick_rank": 29,
+       "best_id": "39763",
+       "best_cost": 1557.13,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "houston_high_winter",
+       "peak_to_trough": 2.079,
+       "gap": 21.29,
+       "pick_rank": 10,
+       "best_id": "39763",
+       "best_cost": 1557.14,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "dallas_ercot_mix",
+       "peak_to_trough": 2.27,
+       "gap": 271.39,
+       "pick_rank": 68,
+       "best_id": "39763",
+       "best_cost": 1557.39,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "texas_eia861m",
+       "peak_to_trough": 2.047,
+       "gap": 146.29,
+       "pick_rank": 29,
+       "best_id": "39763",
+       "best_cost": 1557.14,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "flat",
+       "peak_to_trough": 1.0,
+       "gap": 0.0,
+       "pick_rank": 1,
+       "best_id": "36372",
+       "best_cost": 953.4,
+       "regret_of_base_choice": 603.72
+      }
+     ],
+     "plans_with_flat_month_error": 96,
+     "largest_flat_month_error": {
+      "plan_id": "36117",
+      "provider": "CHARIOT ENERGY",
+      "plan": "GridPlus 12",
+      "annual_seasonal": 1810.17,
+      "annual_flat": 1060.32,
+      "flat_shortcut_error": 749.85
+     },
+     "first_plan_flat_month_error": {
+      "plan_id": "36372",
+      "provider": "Budget Power",
+      "plan": "Prime 12",
+      "annual_seasonal": 1703.24,
+      "annual_flat": 953.4,
+      "flat_shortcut_error": 749.84
+     },
+     "regret_every_kwh_within_25pct": {
+      "band": 0.25,
+      "levels": 551,
+      "first_plan_regret_min": {
+       "dollars": 68.02,
+       "avg_kwh": 1004
+      },
+      "first_plan_regret_max": {
+       "dollars": 292.14,
+       "avg_kwh": 1279
+      },
+      "chosen_at_1100_regret_max": 9.72,
+      "chosen_at_1100_regret_max_kwh": 825
+     },
+     "switching": {
+      "share_pays_with_1_left": 0.0526,
+      "share_pays_with_2_left": 0.0632,
+      "share_pays_with_3_left": 0.1053,
+      "share_pays_with_4_left": 0.1158,
+      "share_pays_with_5_left": 0.1474,
+      "share_pays_with_6_left": 0.1895,
+      "share_pays_with_7_left": 0.2737,
+      "share_pays_with_8_left": 0.3263,
+      "share_pays_with_9_left": 0.4211,
+      "share_pays_with_10_left": 0.3895,
+      "share_pays_with_11_left": 0.4421,
+      "share_pays_with_12_left": 0.5263,
+      "plans": 95,
+      "best_id": "39763",
+      "never_pays_within_12": 44,
+      "plans_not_monotone": 7,
+      "median_first_paying_month_flat_fee": 8,
+      "start_month": 1
+     },
+     "switching_first_plan_by_start_month": {
+      "1": "2 3 4 5 6 7 8 9 11 12",
+      "2": "2 3 4 5 6 11 12",
+      "3": "2 11 12",
+      "4": "11 12",
+      "5": "11 12",
+      "6": "9 10 11 12",
+      "7": "8 9 10 11 12",
+      "8": "7 8 9 10 11 12",
+      "9": "6 7 8 9 10 11 12",
+      "10": "4 5 6 7 8 9 10 11 12",
+      "11": "2 3 4 5 6 7 8 9 10 11 12",
+      "12": "2 3 4 5 6 7 8 9 10 11 12"
+     },
+     "energy_margin_top5": [
+      {
+       "rank": 1,
+       "plan_id": "39763",
+       "provider": "TRUE POWER",
+       "plan": "True Value 12",
+       "annual": 1557.03,
+       "next_annual": 1564.07,
+       "energy_and_base_dollars": 632.23,
+       "rise_to_lose_rank_pct": 1.114
+      },
+      {
+       "rank": 2,
+       "plan_id": "34902",
+       "provider": "Energy Texas",
+       "plan": "No Bull 12",
+       "annual": 1564.07,
+       "next_annual": 1564.07,
+       "energy_and_base_dollars": 699.28,
+       "rise_to_lose_rank_pct": 0.0
+      },
+      {
+       "rank": 3,
+       "plan_id": "35059",
+       "provider": "RHYTHM",
+       "plan": "Digital Choice 12",
+       "annual": 1564.07,
+       "next_annual": 1566.89,
+       "energy_and_base_dollars": 699.28,
+       "rise_to_lose_rank_pct": 0.403
+      },
+      {
+       "rank": 4,
+       "plan_id": "26302",
+       "provider": "Octopus Energy",
+       "plan": "Octo Simple 12",
+       "annual": 1566.89,
+       "next_annual": 1570.63,
+       "energy_and_base_dollars": 702.08,
+       "rise_to_lose_rank_pct": 0.533
+      },
+      {
+       "rank": 5,
+       "plan_id": "34369",
+       "provider": "Budget Power",
+       "plan": "No Gimmicks 12",
+       "annual": 1570.63,
+       "next_annual": 1570.63,
+       "energy_and_base_dollars": 645.83,
+       "rise_to_lose_rank_pct": 0.0
+      }
+     ],
+     "tdu": {
+      "uniform_shift_keeps_order": true,
+      "shift_spread_dollars": 0.05,
+      "inversions_beyond_rounding": 0,
+      "modal_tdu": [
+       6.5611,
+       4.9
+      ],
+      "plans_on_other_tdu": 2,
+      "positions_changed_by_normalising": 4,
+      "best_unchanged": true,
+      "gap_label_tdu": 146.21,
+      "gap_normalised_tdu": 146.21
+     },
+     "snapshot_drift": {
+      "plans_in_both": 78,
+      "plans_price_changed": 71,
+      "plans_own_price_changed": 62,
+      "only_nov16": 17,
+      "only_dec22": 18,
+      "nov16_best_id": "39240",
+      "nov16_best_name": "TRUE POWER — True Value 12",
+      "nov16_best_rank_on_dec22": null,
+      "regret_of_nov16_choice_on_dec22": null,
+      "gap_nov16": 207.82,
+      "gap_dec22": 146.21,
+      "pick_nov16": "33362",
+      "pick_dec22": "36372"
+     }
+    }
+   }
+  },
+  "dallas": {
+   "all_plans": {
+    "plans": 137,
+    "affine_plans": 121,
+    "pick": {
+     "id": "33364",
+     "name": "AP GAS & ELECTRIC (TX) LLC — SimpleSaver 12",
+     "cost": 1838.92,
+     "rank": 105,
+     "credit_threshold_kwh": 1000
+    },
+    "best": {
+     "id": "17283",
+     "name": "JUST ENERGY — Sustainable Living Bundle - 3",
+     "cost": 1308.99,
+     "term_months": 3
+    },
+    "gap_model": 529.93,
+    "median_cost": 1719.04,
+    "median_minus_first_plan": -119.88,
+    "home_mix": {
+     "homes": {
+      "RESLOWR_NCENT": 947346,
+      "RESHIWR_NCENT": 1745928
+     },
+     "total": 2693274,
+     "shares": {
+      "RESLOWR_NCENT": 0.351745,
+      "RESHIWR_NCENT": 0.648255
+     }
+    },
+    "annual_kwh": 13202,
+    "lower_envelope": [
+     {
+      "from_annual_kwh": 3600,
+      "to_annual_kwh": 4594.2,
+      "plan_id": "38323",
+      "provider": "RHYTHM",
+      "plan": "Digital Choice 6",
+      "fixed_per_year": -11.28,
+      "dollars_per_kwh": 0.110433
+     },
+     {
+      "from_annual_kwh": 4594.2,
+      "to_annual_kwh": 8770.2,
+      "plan_id": "37960",
+      "provider": "Companion Energy",
+      "plan": "Companion Pro + Perks 3",
+      "fixed_per_year": 48.72,
+      "dollars_per_kwh": 0.097373
+     },
+     {
+      "from_annual_kwh": 8770.2,
+      "to_annual_kwh": 36000,
+      "plan_id": "17283",
+      "provider": "JUST ENERGY",
+      "plan": "Sustainable Living Bundle - 3",
+      "fixed_per_year": 98.71,
+      "dollars_per_kwh": 0.091673
+     }
+    ],
+    "first_place_ties": [
+     {
+      "id": "33364",
+      "name": "AP GAS & ELECTRIC (TX) LLC — SimpleSaver 12",
+      "k1000": 6.2,
+      "k500": 19.1,
+      "term_months": 12,
+      "gap_if_it_were_the_first_plan": 529.93
+     },
+     {
+      "id": "33631",
+      "name": "AP GAS & ELECTRIC (TX) LLC — Simple Saver 3",
+      "k1000": 6.2,
+      "k500": 19.1,
+      "term_months": 3,
+      "gap_if_it_were_the_first_plan": 529.93
+     },
+     {
+      "id": "36373",
+      "name": "Budget Power — Prime 12",
+      "k1000": 6.2,
+      "k500": 19.1,
+      "term_months": 12,
+      "gap_if_it_were_the_first_plan": 534.61
+     }
+    ],
+    "ercot_average_home": {
+     "avg_kwh": 1356.3583,
+     "annual_kwh": 16276,
+     "months": [
+      1521,
+      1157,
+      913,
+      918,
+      1209,
+      1705,
+      1923,
+      2073,
+      1569,
+      1155,
+      940,
+      1193
+     ],
+     "months_under_threshold": 3,
+     "pick_id": "33364",
+     "pick_rank": 23,
+     "best_id": "17283",
+     "gap": 310.55
+    },
+    "weather_years": {
+     "rows": [
+      {
+       "weather_year": "2023",
+       "months": [
+        1003,
+        945,
+        761,
+        683,
+        933,
+        1377,
+        1688,
+        1821,
+        1384,
+        874,
+        787,
+        942
+       ],
+       "annual_kwh": 13198,
+       "months_under_threshold": 7,
+       "gap": 529.59,
+       "pick_rank": 105,
+       "best_id": "17283"
+      },
+      {
+       "weather_year": "2024",
+       "months": [
+        1364,
+        825,
+        743,
+        752,
+        1051,
+        1429,
+        1506,
+        1695,
+        1191,
+        988,
+        728,
+        927
+       ],
+       "annual_kwh": 13199,
+       "months_under_threshold": 6,
+       "gap": 404.68,
+       "pick_rank": 66,
+       "best_id": "17283"
+      },
+      {
+       "weather_year": "2025",
+       "months": [
+        1334,
+        1045,
+        718,
+        799,
+        957,
+        1342,
+        1486,
+        1526,
+        1241,
+        947,
+        771,
+        1034
+       ],
+       "annual_kwh": 13200,
+       "months_under_threshold": 5,
+       "gap": 279.77,
+       "pick_rank": 28,
+       "best_id": "17283"
+      },
+      {
+       "weather_year": "mean 2023-25 (the paper)",
+       "months": [
+        1234,
+        939,
+        741,
+        745,
+        980,
+        1383,
+        1560,
+        1681,
+        1272,
+        937,
+        762,
+        968
+       ],
+       "annual_kwh": 13202,
+       "months_under_threshold": 7,
+       "gap": 529.93,
+       "pick_rank": 105,
+       "best_id": "17283"
+      }
+     ],
+     "gap_min": 279.77,
+     "gap_max": 529.59,
+     "stored_shape_vs_mean_of_years_max_abs_diff": 5.3e-05
+    },
+    "home_types": {
+     "profiles": {
+      "RESLOWR_NCENT": {
+       "share": 0.351745,
+       "level_kwh": 1104.05,
+       "gap_at_1100": 404.78,
+       "months_under_at_1100": 6,
+       "gap_at_own_level": 409.17,
+       "months_under_at_own_level": 6,
+       "gap_at_900": 435.54,
+       "first_kwh_from_1100_where_first_plan_is_cheapest": null
+      },
+      "RESHIWR_NCENT": {
+       "share": 0.648255,
+       "level_kwh": 1097.8,
+       "gap_at_1100": 279.96,
+       "months_under_at_1100": 5,
+       "gap_at_own_level": 277.4,
+       "months_under_at_own_level": 5,
+       "gap_at_900": 435.75,
+       "first_kwh_from_1100_where_first_plan_is_cheapest": null
+      }
+     },
+     "gap_weighted_by_homes_at_own_levels": 323.75
+    },
+    "closed_form": {
+     "months_under_threshold": 7,
+     "gap_closed_form": 529.9565,
+     "gap_by_months_under": [
+      {
+       "N": 0,
+       "extra_cost": -345.04
+      },
+      {
+       "N": 1,
+       "extra_cost": -220.04
+      },
+      {
+       "N": 2,
+       "extra_cost": -95.04
+      },
+      {
+       "N": 3,
+       "extra_cost": 29.96
+      },
+      {
+       "N": 4,
+       "extra_cost": 154.96
+      },
+      {
+       "N": 5,
+       "extra_cost": 279.96
+      },
+      {
+       "N": 6,
+       "extra_cost": 404.96
+      },
+      {
+       "N": 7,
+       "extra_cost": 529.96
+      },
+      {
+       "N": 8,
+       "extra_cost": 654.96
+      },
+      {
+       "N": 9,
+       "extra_cost": 779.96
+      },
+      {
+       "N": 10,
+       "extra_cost": 904.96
+      },
+      {
+       "N": 11,
+       "extra_cost": 1029.96
+      },
+      {
+       "N": 12,
+       "extra_cost": 1154.96
+      }
+     ],
+     "crossing_amplitudes": [
+      {
+       "month": 3,
+       "amplitude": 0.2782
+      },
+      {
+       "month": 4,
+       "amplitude": 0.2815
+      },
+      {
+       "month": 11,
+       "amplitude": 0.296
+      },
+      {
+       "month": 10,
+       "amplitude": 0.6118
+      },
+      {
+       "month": 2,
+       "amplitude": 0.6193
+      },
+      {
+       "month": 12,
+       "amplitude": 0.7563
+      },
+      {
+       "month": 5,
+       "amplitude": 0.8363
+      }
+     ],
+     "gap_formula": {
+      "constant": -1549.99,
+      "per_kwh": 0.09127,
+      "per_month_under": 125,
+      "threshold_kwh": 1000,
+      "text": "gap = -1549.99 + 0.091270 x U + 125 x N; first plan costs no more iff N <= (1549.99 - 0.091270 x U) / 125",
+      "cutoff_by_yearly_kwh": [
+       {
+        "annual_kwh": 8000,
+        "first_plan_wins_if_N_at_most": 6
+       },
+       {
+        "annual_kwh": 9000,
+        "first_plan_wins_if_N_at_most": 5
+       },
+       {
+        "annual_kwh": 10000,
+        "first_plan_wins_if_N_at_most": 5
+       },
+       {
+        "annual_kwh": 11000,
+        "first_plan_wins_if_N_at_most": 4
+       },
+       {
+        "annual_kwh": 12000,
+        "first_plan_wins_if_N_at_most": 3
+       },
+       {
+        "annual_kwh": 13000,
+        "first_plan_wins_if_N_at_most": 2
+       },
+       {
+        "annual_kwh": 14000,
+        "first_plan_wins_if_N_at_most": 2
+       },
+       {
+        "annual_kwh": 15000,
+        "first_plan_wins_if_N_at_most": 1
+       },
+       {
+        "annual_kwh": 16000,
+        "first_plan_wins_if_N_at_most": 0
+       },
+       {
+        "annual_kwh": 17000,
+        "first_plan_wins_if_N_at_most": -1
+       },
+       {
+        "annual_kwh": 18000,
+        "first_plan_wins_if_N_at_most": -1
+       },
+       {
+        "annual_kwh": 19000,
+        "first_plan_wins_if_N_at_most": -2
+       },
+       {
+        "annual_kwh": 20000,
+        "first_plan_wins_if_N_at_most": -3
+       },
+       {
+        "annual_kwh": 21000,
+        "first_plan_wins_if_N_at_most": -3
+       },
+       {
+        "annual_kwh": 22000,
+        "first_plan_wins_if_N_at_most": -4
+       }
+      ]
+     },
+     "check_vs_full_model": {
+      "points": 31,
+      "max_abs_diff_dollars": 0.0265,
+      "rows": [
+       {
+        "amplitude": 0.0,
+        "N": 0,
+        "full_model": -345.24,
+        "closed_form": -345.226,
+        "diff": -0.014
+       },
+       {
+        "amplitude": 0.05,
+        "N": 0,
+        "full_model": -345.24,
+        "closed_form": -345.226,
+        "diff": -0.014
+       },
+       {
+        "amplitude": 0.1,
+        "N": 0,
+        "full_model": -345.31,
+        "closed_form": -345.3173,
+        "diff": 0.0073
+       },
+       {
+        "amplitude": 0.15,
+        "N": 0,
+        "full_model": -345.33,
+        "closed_form": -345.3173,
+        "diff": -0.0127
+       },
+       {
+        "amplitude": 0.2,
+        "N": 0,
+        "full_model": -345.2,
+        "closed_form": -345.226,
+        "diff": 0.026
+       },
+       {
+        "amplitude": 0.25,
+        "N": 0,
+        "full_model": -345.24,
+        "closed_form": -345.226,
+        "diff": -0.014
+       },
+       {
+        "amplitude": 0.3,
+        "N": 3,
+        "full_model": 29.76,
+        "closed_form": 29.774,
+        "diff": -0.014
+       },
+       {
+        "amplitude": 0.35,
+        "N": 3,
+        "full_model": 29.75,
+        "closed_form": 29.774,
+        "diff": -0.024
+       },
+       {
+        "amplitude": 0.4,
+        "N": 3,
+        "full_model": 29.68,
+        "closed_form": 29.6827,
+        "diff": -0.0027
+       },
+       {
+        "amplitude": 0.45,
+        "N": 3,
+        "full_model": 29.59,
+        "closed_form": 29.5915,
+        "diff": -0.0015
+       },
+       {
+        "amplitude": 0.5,
+        "N": 3,
+        "full_model": 29.67,
+        "closed_form": 29.6827,
+        "diff": -0.0127
+       },
+       {
+        "amplitude": 0.55,
+        "N": 3,
+        "full_model": 29.86,
+        "closed_form": 29.8653,
+        "diff": -0.0053
+       },
+       {
+        "amplitude": 0.6,
+        "N": 3,
+        "full_model": 29.77,
+        "closed_form": 29.774,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.65,
+        "N": 5,
+        "full_model": 279.79,
+        "closed_form": 279.774,
+        "diff": 0.016
+       },
+       {
+        "amplitude": 0.7,
+        "N": 5,
+        "full_model": 279.84,
+        "closed_form": 279.8653,
+        "diff": -0.0253
+       },
+       {
+        "amplitude": 0.75,
+        "N": 5,
+        "full_model": 279.78,
+        "closed_form": 279.774,
+        "diff": 0.006
+       },
+       {
+        "amplitude": 0.8,
+        "N": 6,
+        "full_model": 404.77,
+        "closed_form": 404.774,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.85,
+        "N": 7,
+        "full_model": 529.77,
+        "closed_form": 529.774,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.9,
+        "N": 7,
+        "full_model": 529.77,
+        "closed_form": 529.774,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.95,
+        "N": 7,
+        "full_model": 529.75,
+        "closed_form": 529.774,
+        "diff": -0.024
+       },
+       {
+        "amplitude": 1.0,
+        "N": 7,
+        "full_model": 529.93,
+        "closed_form": 529.9565,
+        "diff": -0.0265
+       },
+       {
+        "amplitude": 1.05,
+        "N": 7,
+        "full_model": 529.69,
+        "closed_form": 529.6827,
+        "diff": 0.0073
+       },
+       {
+        "amplitude": 1.1,
+        "N": 7,
+        "full_model": 529.68,
+        "closed_form": 529.6827,
+        "diff": -0.0027
+       },
+       {
+        "amplitude": 1.15,
+        "N": 7,
+        "full_model": 529.76,
+        "closed_form": 529.774,
+        "diff": -0.014
+       },
+       {
+        "amplitude": 1.2,
+        "N": 7,
+        "full_model": 529.88,
+        "closed_form": 529.8653,
+        "diff": 0.0147
+       },
+       {
+        "amplitude": 1.25,
+        "N": 7,
+        "full_model": 529.96,
+        "closed_form": 529.9565,
+        "diff": 0.0035
+       },
+       {
+        "amplitude": 1.3,
+        "N": 7,
+        "full_model": 529.97,
+        "closed_form": 529.9565,
+        "diff": 0.0135
+       },
+       {
+        "amplitude": 1.35,
+        "N": 7,
+        "full_model": 529.76,
+        "closed_form": 529.774,
+        "diff": -0.014
+       },
+       {
+        "amplitude": 1.4,
+        "N": 7,
+        "full_model": 529.87,
+        "closed_form": 529.8653,
+        "diff": 0.0047
+       },
+       {
+        "amplitude": 1.45,
+        "N": 7,
+        "full_model": 529.89,
+        "closed_form": 529.8653,
+        "diff": 0.0247
+       },
+       {
+        "amplitude": 1.5,
+        "N": 7,
+        "full_model": 529.89,
+        "closed_form": 529.8653,
+        "diff": 0.0247
+       }
+      ]
+     },
+     "first_plan_wins_if_N_at_most": 2
+    },
+    "sensitivity": {
+     "usage_bands_where_first_plan_costs_nothing_extra": [],
+     "usage_bands_where_first_plan_costs_nothing_extra_every_kwh": [],
+     "flat_year_gap_at_1100": 0.0,
+     "regret": {
+      "rows": [
+       {
+        "usage_change": -0.5,
+        "avg_kwh": 550.0,
+        "best_cost": 691.28,
+        "regret_chosen_at_1100": 12.38,
+        "regret_first_plan": 564.68,
+        "regret_median_plan": 204.36,
+        "regret_minimax_plan": 12.38
+       },
+       {
+        "usage_change": -0.25,
+        "avg_kwh": 825.0,
+        "best_cost": 1006.26,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 478.59,
+        "regret_median_plan": 301.02,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": -0.1,
+        "avg_kwh": 990.0,
+        "best_cost": 1187.78,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 409.3,
+        "regret_median_plan": 366.41,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.0,
+        "avg_kwh": 1100.0,
+        "best_cost": 1308.99,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 529.93,
+        "regret_median_plan": 410.05,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.1,
+        "avg_kwh": 1210.0,
+        "best_cost": 1429.73,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 150.14,
+        "regret_median_plan": 453.54,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.25,
+        "avg_kwh": 1375.0,
+        "best_cost": 1611.51,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 331.14,
+        "regret_median_plan": 519.06,
+        "regret_minimax_plan": 0.0
+       },
+       {
+        "usage_change": 0.5,
+        "avg_kwh": 1650.0,
+        "best_cost": 1913.94,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 257.22,
+        "regret_median_plan": 628.03,
+        "regret_minimax_plan": 0.0
+       }
+      ],
+      "chosen_id": "17283",
+      "chosen_name": "JUST ENERGY — Sustainable Living Bundle - 3",
+      "pick_id": "33364",
+      "pick_name": "AP GAS & ELECTRIC (TX) LLC — SimpleSaver 12",
+      "median_id": "33934",
+      "minimax_id": "17283",
+      "minimax_name": "JUST ENERGY — Sustainable Living Bundle - 3",
+      "minimax_worst_regret": 12.38,
+      "chosen_worst_regret": 12.38,
+      "pick_worst_regret": 564.68
+     },
+     "tornado": {
+      "base_gap": 529.93,
+      "rows": [
+       {
+        "input": "Season shape: flat label month / real year",
+        "low": 0.0,
+        "high": 529.93,
+        "swing": 529.93
+       },
+       {
+        "input": "Season swing ×0.5 / ×1.5",
+        "low": 29.67,
+        "high": 529.89,
+        "swing": 500.22
+       },
+       {
+        "input": "Only prices locked 12+ months / all",
+        "low": 253.85,
+        "high": 529.93,
+        "swing": 276.08
+       },
+       {
+        "input": "Every plan's energy price −10% / +10%",
+        "low": 409.46,
+        "high": 650.45,
+        "swing": 240.99
+       },
+       {
+        "input": "Average use 825 / 1,375 kWh (±25%)",
+        "low": 478.59,
+        "high": 331.14,
+        "swing": 147.45
+       },
+       {
+        "input": "Home type: ERCOT low-winter / high-winter profile",
+        "low": 404.78,
+        "high": 279.96,
+        "swing": 124.82
+       },
+       {
+        "input": "Delivery ¢/kWh −10% / +10%",
+        "low": 529.94,
+        "high": 529.96,
+        "swing": 0.02
+       },
+       {
+        "input": "Delivery $/month −10% / +10%",
+        "low": 529.97,
+        "high": 529.96,
+        "swing": 0.01
+       },
+       {
+        "input": "Autopay credits not counted / counted",
+        "low": 529.93,
+        "high": 529.93,
+        "swing": 0.0
+       },
+       {
+        "input": "Delivery normalized to one tariff / as printed",
+        "low": 529.93,
+        "high": 529.93,
+        "swing": 0.0
+       }
+      ]
+     },
+     "shapes": [
+      {
+       "shape": "houston_ercot_mix",
+       "peak_to_trough": 2.594,
+       "gap": 404.68,
+       "pick_rank": 66,
+       "best_id": "17283",
+       "best_cost": 1308.7,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "houston_low_winter",
+       "peak_to_trough": 3.021,
+       "gap": 404.77,
+       "pick_rank": 66,
+       "best_id": "17283",
+       "best_cost": 1308.79,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "houston_high_winter",
+       "peak_to_trough": 2.079,
+       "gap": 279.79,
+       "pick_rank": 28,
+       "best_id": "17283",
+       "best_cost": 1308.78,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "dallas_ercot_mix",
+       "peak_to_trough": 2.27,
+       "gap": 529.93,
+       "pick_rank": 105,
+       "best_id": "17283",
+       "best_cost": 1308.99,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "texas_eia861m",
+       "peak_to_trough": 2.047,
+       "gap": 404.78,
+       "pick_rank": 66,
+       "best_id": "17283",
+       "best_cost": 1308.79,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "flat",
+       "peak_to_trough": 1.0,
+       "gap": 0.0,
+       "pick_rank": 1,
+       "best_id": "33364",
+       "best_cost": 963.6,
+       "regret_of_base_choice": 345.24
+      }
+     ],
+     "plans_with_flat_month_error": 137,
+     "largest_flat_month_error": {
+      "plan_id": "36618",
+      "provider": "Express Energy",
+      "plan": "Flash Value 12",
+      "annual_seasonal": 1957.72,
+      "annual_flat": 1082.28,
+      "flat_shortcut_error": 875.44
+     },
+     "first_plan_flat_month_error": {
+      "plan_id": "33364",
+      "provider": "AP GAS & ELECTRIC (TX) LLC",
+      "plan": "SimpleSaver 12",
+      "annual_seasonal": 1838.92,
+      "annual_flat": 963.6,
+      "flat_shortcut_error": 875.32
+     },
+     "regret_every_kwh_within_25pct": {
+      "band": 0.25,
+      "levels": 551,
+      "first_plan_regret_min": {
+       "dollars": 110.89,
+       "avg_kwh": 1174
+      },
+      "first_plan_regret_max": {
+       "dollars": 552.58,
+       "avg_kwh": 1121
+      },
+      "chosen_at_1100_regret_max": 0.0,
+      "chosen_at_1100_regret_max_kwh": 825
+     },
+     "switching": {
+      "share_pays_with_1_left": 0.2132,
+      "share_pays_with_2_left": 0.2574,
+      "share_pays_with_3_left": 0.2941,
+      "share_pays_with_4_left": 0.375,
+      "share_pays_with_5_left": 0.4853,
+      "share_pays_with_6_left": 0.6838,
+      "share_pays_with_7_left": 0.7941,
+      "share_pays_with_8_left": 0.8603,
+      "share_pays_with_9_left": 0.8824,
+      "share_pays_with_10_left": 0.8971,
+      "share_pays_with_11_left": 0.8971,
+      "share_pays_with_12_left": 0.8971,
+      "plans": 136,
+      "best_id": "17283",
+      "never_pays_within_12": 14,
+      "plans_not_monotone": 6,
+      "median_first_paying_month_flat_fee": 6,
+      "start_month": 1
+     },
+     "switching_first_plan_by_start_month": {
+      "1": "4 5 6 7 8 9 10 11 12",
+      "2": "3 4 5 6 7 8 9 10 11 12",
+      "3": "3 4 5 6 7 8 9 10 11 12",
+      "4": "4 5 6 7 8 9 10 11 12",
+      "5": "6 7 8 9 10 11 12",
+      "6": "6 7 8 9 10 11 12",
+      "7": "5 6 7 8 9 10 11 12",
+      "8": "4 5 6 7 8 9 10 11 12",
+      "9": "4 5 6 7 8 9 10 11 12",
+      "10": "3 4 5 6 7 8 9 10 11 12",
+      "11": "4 5 6 7 8 9 10 11 12",
+      "12": "4 5 6 7 8 9 10 11 12"
+     },
+     "energy_margin_top5": [
+      {
+       "rank": 1,
+       "plan_id": "17283",
+       "provider": "JUST ENERGY",
+       "plan": "Sustainable Living Bundle - 3",
+       "annual": 1308.99,
+       "next_annual": 1322.19,
+       "energy_and_base_dollars": 303.65,
+       "rise_to_lose_rank_pct": 4.347
+      },
+      {
+       "rank": 2,
+       "plan_id": "22141",
+       "provider": "AMIGO ENERGY",
+       "plan": "Sustainable Lifestyle - 3",
+       "annual": 1322.19,
+       "next_annual": 1322.19,
+       "energy_and_base_dollars": 316.85,
+       "rise_to_lose_rank_pct": 0.0
+      },
+      {
+       "rank": 3,
+       "plan_id": "22159",
+       "provider": "TARA ENERGY",
+       "plan": "Sustainable Home Bundle - 3",
+       "annual": 1322.19,
+       "next_annual": 1322.7,
+       "energy_and_base_dollars": 316.85,
+       "rise_to_lose_rank_pct": 0.161
+      },
+      {
+       "rank": 4,
+       "plan_id": "37798",
+       "provider": "SMARTENERGY HOLDINGS LLC",
+       "plan": "SmartGreen 3",
+       "annual": 1322.7,
+       "next_annual": 1323.76,
+       "energy_and_base_dollars": 353.8,
+       "rise_to_lose_rank_pct": 0.3
+      },
+      {
+       "rank": 5,
+       "plan_id": "17263",
+       "provider": "TARA ENERGY",
+       "plan": "Balanced Days Bundle - 3",
+       "annual": 1323.76,
+       "next_annual": 1334.24,
+       "energy_and_base_dollars": 318.43,
+       "rise_to_lose_rank_pct": 3.291
+      }
+     ],
+     "tdu": {
+      "uniform_shift_keeps_order": true,
+      "shift_spread_dollars": 0.06,
+      "inversions_beyond_rounding": 0,
+      "modal_tdu": [
+       6.8673,
+       4.06
+      ],
+      "plans_on_other_tdu": 13,
+      "positions_changed_by_normalising": 42,
+      "best_unchanged": true,
+      "gap_label_tdu": 529.93,
+      "gap_normalised_tdu": 529.93
+     },
+     "snapshot_drift": {
+      "plans_in_both": 106,
+      "plans_price_changed": 75,
+      "plans_own_price_changed": 74,
+      "only_nov16": 19,
+      "only_dec22": 31,
+      "nov16_best_id": "17283",
+      "nov16_best_name": "JUST ENERGY — Sustainable Living Bundle - 3",
+      "nov16_best_rank_on_dec22": 1,
+      "regret_of_nov16_choice_on_dec22": 0.0,
+      "gap_nov16": 529.93,
+      "gap_dec22": 529.93,
+      "pick_nov16": "33631",
+      "pick_dec22": "33364"
+     }
+    }
+   },
+   "locked_12": {
+    "plans": 94,
+    "affine_plans": 82,
+    "pick": {
+     "id": "33364",
+     "name": "AP GAS & ELECTRIC (TX) LLC — SimpleSaver 12",
+     "cost": 1838.92,
+     "rank": 66,
+     "credit_threshold_kwh": 1000
+    },
+    "best": {
+     "id": "39370",
+     "name": "TRUE POWER — True Value 12",
+     "cost": 1585.07,
+     "term_months": 12
+    },
+    "gap_model": 253.85,
+    "median_cost": 1784.69,
+    "median_minus_first_plan": -54.23,
+    "home_mix": {
+     "homes": {
+      "RESLOWR_NCENT": 947346,
+      "RESHIWR_NCENT": 1745928
+     },
+     "total": 2693274,
+     "shares": {
+      "RESLOWR_NCENT": 0.351745,
+      "RESHIWR_NCENT": 0.648255
+     }
+    },
+    "annual_kwh": 13202,
+    "lower_envelope": [
+     {
+      "from_annual_kwh": 3600,
+      "to_annual_kwh": 11857.7,
+      "plan_id": "34904",
+      "provider": "Energy Texas",
+      "plan": "No Bull 12",
+      "fixed_per_year": -11.28,
+      "dollars_per_kwh": 0.121433
+     },
+     {
+      "from_annual_kwh": 11857.7,
+      "to_annual_kwh": 14713.5,
+      "plan_id": "39370",
+      "provider": "TRUE POWER",
+      "plan": "True Value 12",
+      "fixed_per_year": 48.72,
+      "dollars_per_kwh": 0.116373
+     },
+     {
+      "from_annual_kwh": 14713.5,
+      "to_annual_kwh": 36000,
+      "plan_id": "34727",
+      "provider": "CHARIOT ENERGY",
+      "plan": "Bright Nights 12",
+      "fixed_per_year": 168.12,
+      "dollars_per_kwh": 0.108258
+     }
+    ],
+    "first_place_ties": [
+     {
+      "id": "33364",
+      "name": "AP GAS & ELECTRIC (TX) LLC — SimpleSaver 12",
+      "k1000": 6.2,
+      "k500": 19.1,
+      "term_months": 12,
+      "gap_if_it_were_the_first_plan": 253.85
+     },
+     {
+      "id": "36373",
+      "name": "Budget Power — Prime 12",
+      "k1000": 6.2,
+      "k500": 19.1,
+      "term_months": 12,
+      "gap_if_it_were_the_first_plan": 258.53
+     }
+    ],
+    "ercot_average_home": {
+     "avg_kwh": 1356.3583,
+     "annual_kwh": 16276,
+     "months": [
+      1521,
+      1157,
+      913,
+      918,
+      1209,
+      1705,
+      1923,
+      2073,
+      1569,
+      1155,
+      940,
+      1193
+     ],
+     "months_under_threshold": 3,
+     "pick_id": "33364",
+     "pick_rank": 1,
+     "best_id": "33364",
+     "gap": 0.0
+    },
+    "weather_years": {
+     "rows": [
+      {
+       "weather_year": "2023",
+       "months": [
+        1003,
+        945,
+        761,
+        683,
+        933,
+        1377,
+        1688,
+        1821,
+        1384,
+        874,
+        787,
+        942
+       ],
+       "annual_kwh": 13198,
+       "months_under_threshold": 7,
+       "gap": 253.58,
+       "pick_rank": 66,
+       "best_id": "39370"
+      },
+      {
+       "weather_year": "2024",
+       "months": [
+        1364,
+        825,
+        743,
+        752,
+        1051,
+        1429,
+        1506,
+        1695,
+        1191,
+        988,
+        728,
+        927
+       ],
+       "annual_kwh": 13199,
+       "months_under_threshold": 6,
+       "gap": 128.65,
+       "pick_rank": 29,
+       "best_id": "39370"
+      },
+      {
+       "weather_year": "2025",
+       "months": [
+        1334,
+        1045,
+        718,
+        799,
+        957,
+        1342,
+        1486,
+        1526,
+        1241,
+        947,
+        771,
+        1034
+       ],
+       "annual_kwh": 13200,
+       "months_under_threshold": 5,
+       "gap": 3.72,
+       "pick_rank": 2,
+       "best_id": "39370"
+      },
+      {
+       "weather_year": "mean 2023-25 (the paper)",
+       "months": [
+        1234,
+        939,
+        741,
+        745,
+        980,
+        1383,
+        1560,
+        1681,
+        1272,
+        937,
+        762,
+        968
+       ],
+       "annual_kwh": 13202,
+       "months_under_threshold": 7,
+       "gap": 253.85,
+       "pick_rank": 66,
+       "best_id": "39370"
+      }
+     ],
+     "gap_min": 3.72,
+     "gap_max": 253.58,
+     "stored_shape_vs_mean_of_years_max_abs_diff": 5.3e-05
+    },
+    "home_types": {
+     "profiles": {
+      "RESLOWR_NCENT": {
+       "share": 0.351745,
+       "level_kwh": 1104.05,
+       "gap_at_1100": 128.72,
+       "months_under_at_1100": 6,
+       "gap_at_own_level": 131.95,
+       "months_under_at_own_level": 6,
+       "gap_at_900": 224.18,
+       "first_kwh_from_1100_where_first_plan_is_cheapest": null
+      },
+      "RESHIWR_NCENT": {
+       "share": 0.648255,
+       "level_kwh": 1097.8,
+       "gap_at_1100": 3.86,
+       "months_under_at_1100": 5,
+       "gap_at_own_level": 2.0,
+       "months_under_at_own_level": 5,
+       "gap_at_900": 224.3,
+       "first_kwh_from_1100_where_first_plan_is_cheapest": 1197
+      }
+     },
+     "gap_weighted_by_homes_at_own_levels": 47.71
+    },
+    "closed_form": {
+     "months_under_threshold": 7,
+     "gap_closed_form": 253.8571,
+     "gap_by_months_under": [
+      {
+       "N": 0,
+       "extra_cost": -621.14
+      },
+      {
+       "N": 1,
+       "extra_cost": -496.14
+      },
+      {
+       "N": 2,
+       "extra_cost": -371.14
+      },
+      {
+       "N": 3,
+       "extra_cost": -246.14
+      },
+      {
+       "N": 4,
+       "extra_cost": -121.14
+      },
+      {
+       "N": 5,
+       "extra_cost": 3.86
+      },
+      {
+       "N": 6,
+       "extra_cost": 128.86
+      },
+      {
+       "N": 7,
+       "extra_cost": 253.86
+      },
+      {
+       "N": 8,
+       "extra_cost": 378.86
+      },
+      {
+       "N": 9,
+       "extra_cost": 503.86
+      },
+      {
+       "N": 10,
+       "extra_cost": 628.86
+      },
+      {
+       "N": 11,
+       "extra_cost": 753.86
+      },
+      {
+       "N": 12,
+       "extra_cost": 878.86
+      }
+     ],
+     "crossing_amplitudes": [
+      {
+       "month": 3,
+       "amplitude": 0.2782
+      },
+      {
+       "month": 4,
+       "amplitude": 0.2815
+      },
+      {
+       "month": 11,
+       "amplitude": 0.296
+      },
+      {
+       "month": 10,
+       "amplitude": 0.6118
+      },
+      {
+       "month": 2,
+       "amplitude": 0.6193
+      },
+      {
+       "month": 12,
+       "amplitude": 0.7563
+      },
+      {
+       "month": 5,
+       "amplitude": 0.8363
+      }
+     ],
+     "gap_formula": {
+      "constant": -1500.0,
+      "per_kwh": 0.06657,
+      "per_month_under": 125,
+      "threshold_kwh": 1000,
+      "text": "gap = -1500.00 + 0.066570 x U + 125 x N; first plan costs no more iff N <= (1500.00 - 0.066570 x U) / 125",
+      "cutoff_by_yearly_kwh": [
+       {
+        "annual_kwh": 8000,
+        "first_plan_wins_if_N_at_most": 7
+       },
+       {
+        "annual_kwh": 9000,
+        "first_plan_wins_if_N_at_most": 7
+       },
+       {
+        "annual_kwh": 10000,
+        "first_plan_wins_if_N_at_most": 6
+       },
+       {
+        "annual_kwh": 11000,
+        "first_plan_wins_if_N_at_most": 6
+       },
+       {
+        "annual_kwh": 12000,
+        "first_plan_wins_if_N_at_most": 5
+       },
+       {
+        "annual_kwh": 13000,
+        "first_plan_wins_if_N_at_most": 5
+       },
+       {
+        "annual_kwh": 14000,
+        "first_plan_wins_if_N_at_most": 4
+       },
+       {
+        "annual_kwh": 15000,
+        "first_plan_wins_if_N_at_most": 4
+       },
+       {
+        "annual_kwh": 16000,
+        "first_plan_wins_if_N_at_most": 3
+       },
+       {
+        "annual_kwh": 17000,
+        "first_plan_wins_if_N_at_most": 2
+       },
+       {
+        "annual_kwh": 18000,
+        "first_plan_wins_if_N_at_most": 2
+       },
+       {
+        "annual_kwh": 19000,
+        "first_plan_wins_if_N_at_most": 1
+       },
+       {
+        "annual_kwh": 20000,
+        "first_plan_wins_if_N_at_most": 1
+       },
+       {
+        "annual_kwh": 21000,
+        "first_plan_wins_if_N_at_most": 0
+       },
+       {
+        "annual_kwh": 22000,
+        "first_plan_wins_if_N_at_most": 0
+       }
+      ]
+     },
+     "check_vs_full_model": {
+      "points": 31,
+      "max_abs_diff_dollars": 0.036,
+      "rows": [
+       {
+        "amplitude": 0.0,
+        "N": 0,
+        "full_model": -621.24,
+        "closed_form": -621.276,
+        "diff": 0.036
+       },
+       {
+        "amplitude": 0.05,
+        "N": 0,
+        "full_model": -621.31,
+        "closed_form": -621.276,
+        "diff": -0.034
+       },
+       {
+        "amplitude": 0.1,
+        "N": 0,
+        "full_model": -621.33,
+        "closed_form": -621.3426,
+        "diff": 0.0126
+       },
+       {
+        "amplitude": 0.15,
+        "N": 0,
+        "full_model": -621.36,
+        "closed_form": -621.3426,
+        "diff": -0.0174
+       },
+       {
+        "amplitude": 0.2,
+        "N": 0,
+        "full_model": -621.26,
+        "closed_form": -621.276,
+        "diff": 0.016
+       },
+       {
+        "amplitude": 0.25,
+        "N": 0,
+        "full_model": -621.26,
+        "closed_form": -621.276,
+        "diff": 0.016
+       },
+       {
+        "amplitude": 0.3,
+        "N": 3,
+        "full_model": -246.28,
+        "closed_form": -246.276,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.35,
+        "N": 3,
+        "full_model": -246.29,
+        "closed_form": -246.276,
+        "diff": -0.014
+       },
+       {
+        "amplitude": 0.4,
+        "N": 3,
+        "full_model": -246.34,
+        "closed_form": -246.3426,
+        "diff": 0.0026
+       },
+       {
+        "amplitude": 0.45,
+        "N": 3,
+        "full_model": -246.41,
+        "closed_form": -246.4091,
+        "diff": -0.0009
+       },
+       {
+        "amplitude": 0.5,
+        "N": 3,
+        "full_model": -246.36,
+        "closed_form": -246.3426,
+        "diff": -0.0174
+       },
+       {
+        "amplitude": 0.55,
+        "N": 3,
+        "full_model": -246.21,
+        "closed_form": -246.2094,
+        "diff": -0.0006
+       },
+       {
+        "amplitude": 0.6,
+        "N": 3,
+        "full_model": -246.28,
+        "closed_form": -246.276,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.65,
+        "N": 5,
+        "full_model": 3.75,
+        "closed_form": 3.724,
+        "diff": 0.026
+       },
+       {
+        "amplitude": 0.7,
+        "N": 5,
+        "full_model": 3.79,
+        "closed_form": 3.7906,
+        "diff": -0.0006
+       },
+       {
+        "amplitude": 0.75,
+        "N": 5,
+        "full_model": 3.7,
+        "closed_form": 3.724,
+        "diff": -0.024
+       },
+       {
+        "amplitude": 0.8,
+        "N": 6,
+        "full_model": 128.72,
+        "closed_form": 128.724,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.85,
+        "N": 7,
+        "full_model": 253.72,
+        "closed_form": 253.724,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.9,
+        "N": 7,
+        "full_model": 253.72,
+        "closed_form": 253.724,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 0.95,
+        "N": 7,
+        "full_model": 253.71,
+        "closed_form": 253.724,
+        "diff": -0.014
+       },
+       {
+        "amplitude": 1.0,
+        "N": 7,
+        "full_model": 253.85,
+        "closed_form": 253.8571,
+        "diff": -0.0071
+       },
+       {
+        "amplitude": 1.05,
+        "N": 7,
+        "full_model": 253.67,
+        "closed_form": 253.6574,
+        "diff": 0.0126
+       },
+       {
+        "amplitude": 1.1,
+        "N": 7,
+        "full_model": 253.65,
+        "closed_form": 253.6574,
+        "diff": -0.0074
+       },
+       {
+        "amplitude": 1.15,
+        "N": 7,
+        "full_model": 253.72,
+        "closed_form": 253.724,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 1.2,
+        "N": 7,
+        "full_model": 253.8,
+        "closed_form": 253.7906,
+        "diff": 0.0094
+       },
+       {
+        "amplitude": 1.25,
+        "N": 7,
+        "full_model": 253.87,
+        "closed_form": 253.8571,
+        "diff": 0.0129
+       },
+       {
+        "amplitude": 1.3,
+        "N": 7,
+        "full_model": 253.87,
+        "closed_form": 253.8571,
+        "diff": 0.0129
+       },
+       {
+        "amplitude": 1.35,
+        "N": 7,
+        "full_model": 253.72,
+        "closed_form": 253.724,
+        "diff": -0.004
+       },
+       {
+        "amplitude": 1.4,
+        "N": 7,
+        "full_model": 253.8,
+        "closed_form": 253.7906,
+        "diff": 0.0094
+       },
+       {
+        "amplitude": 1.45,
+        "N": 7,
+        "full_model": 253.78,
+        "closed_form": 253.7906,
+        "diff": -0.0106
+       },
+       {
+        "amplitude": 1.5,
+        "N": 7,
+        "full_model": 253.81,
+        "closed_form": 253.7906,
+        "diff": 0.0194
+       }
+      ]
+     },
+     "first_plan_wins_if_N_at_most": 4
+    },
+    "sensitivity": {
+     "usage_bands_where_first_plan_costs_nothing_extra": [
+      {
+       "from_kwh": 1175,
+       "to_kwh": 1375
+      },
+      {
+       "from_kwh": 1450,
+       "to_kwh": 1450
+      },
+      {
+       "from_kwh": 1500,
+       "to_kwh": 1800
+      }
+     ],
+     "usage_bands_where_first_plan_costs_nothing_extra_every_kwh": [
+      {
+       "from_kwh": 1172,
+       "to_kwh": 1172
+      },
+      {
+       "from_kwh": 1174,
+       "to_kwh": 1388
+      },
+      {
+       "from_kwh": 1443,
+       "to_kwh": 1474
+      },
+      {
+       "from_kwh": 1477,
+       "to_kwh": 1483
+      },
+      {
+       "from_kwh": 1485,
+       "to_kwh": 1806
+      }
+     ],
+     "flat_year_gap_at_1100": 0.0,
+     "regret": {
+      "rows": [
+       {
+        "usage_change": -0.5,
+        "avg_kwh": 550.0,
+        "best_cost": 790.05,
+        "regret_chosen_at_1100": 26.6,
+        "regret_first_plan": 465.91,
+        "regret_median_plan": 156.11,
+        "regret_minimax_plan": 92.47
+       },
+       {
+        "usage_change": -0.25,
+        "avg_kwh": 825.0,
+        "best_cost": 1190.93,
+        "regret_chosen_at_1100": 9.9,
+        "regret_first_plan": 293.92,
+        "regret_median_plan": 174.42,
+        "regret_minimax_plan": 48.94
+       },
+       {
+        "usage_change": -0.1,
+        "avg_kwh": 990.0,
+        "best_cost": 1431.22,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 165.86,
+        "regret_median_plan": 185.6,
+        "regret_minimax_plan": 22.99
+       },
+       {
+        "usage_change": 0.0,
+        "avg_kwh": 1100.0,
+        "best_cost": 1585.07,
+        "regret_chosen_at_1100": 0.0,
+        "regret_first_plan": 253.85,
+        "regret_median_plan": 199.62,
+        "regret_minimax_plan": 12.25
+       },
+       {
+        "usage_change": 0.1,
+        "avg_kwh": 1210.0,
+        "best_cost": 1579.87,
+        "regret_chosen_at_1100": 158.47,
+        "regret_first_plan": 0.0,
+        "regret_median_plan": 372.07,
+        "regret_minimax_plan": 160.04
+       },
+       {
+        "usage_change": 0.25,
+        "avg_kwh": 1375.0,
+        "best_cost": 1942.65,
+        "regret_chosen_at_1100": 26.45,
+        "regret_first_plan": 0.0,
+        "regret_median_plan": 261.11,
+        "regret_minimax_plan": 11.94
+       },
+       {
+        "usage_change": 0.5,
+        "avg_kwh": 1650.0,
+        "best_cost": 2171.16,
+        "regret_chosen_at_1100": 181.84,
+        "regret_first_plan": 0.0,
+        "regret_median_plan": 451.58,
+        "regret_minimax_plan": 140.58
+       }
+      ],
+      "chosen_id": "39370",
+      "chosen_name": "TRUE POWER — True Value 12",
+      "pick_id": "33364",
+      "pick_name": "AP GAS & ELECTRIC (TX) LLC — SimpleSaver 12",
+      "median_id": "27787",
+      "minimax_id": "34727",
+      "minimax_name": "CHARIOT ENERGY — Bright Nights 12",
+      "minimax_worst_regret": 160.04,
+      "chosen_worst_regret": 181.84,
+      "pick_worst_regret": 465.91
+     },
+     "tornado": {
+      "base_gap": 253.85,
+      "rows": [
+       {
+        "input": "Average use 825 / 1,375 kWh (±25%)",
+        "low": 293.92,
+        "high": 0.0,
+        "swing": 293.92
+       },
+       {
+        "input": "Season shape: flat label month / real year",
+        "low": 0.0,
+        "high": 253.85,
+        "swing": 253.85
+       },
+       {
+        "input": "Season swing ×0.5 / ×1.5",
+        "low": 0.0,
+        "high": 253.81,
+        "swing": 253.81
+       },
+       {
+        "input": "Every plan's energy price −10% / +10%",
+        "low": 165.98,
+        "high": 341.75,
+        "swing": 175.77
+       },
+       {
+        "input": "Home type: ERCOT low-winter / high-winter profile",
+        "low": 128.72,
+        "high": 3.86,
+        "swing": 124.86
+       },
+       {
+        "input": "Delivery ¢/kWh −10% / +10%",
+        "low": 253.85,
+        "high": 253.86,
+        "swing": 0.01
+       },
+       {
+        "input": "Delivery $/month −10% / +10%",
+        "low": 253.85,
+        "high": 253.86,
+        "swing": 0.01
+       },
+       {
+        "input": "Autopay credits not counted / counted",
+        "low": 253.85,
+        "high": 253.85,
+        "swing": 0.0
+       },
+       {
+        "input": "Delivery normalized to one tariff / as printed",
+        "low": 253.85,
+        "high": 253.85,
+        "swing": 0.0
+       }
+      ]
+     },
+     "shapes": [
+      {
+       "shape": "houston_ercot_mix",
+       "peak_to_trough": 2.594,
+       "gap": 128.67,
+       "pick_rank": 29,
+       "best_id": "39370",
+       "best_cost": 1584.71,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "houston_low_winter",
+       "peak_to_trough": 3.021,
+       "gap": 128.72,
+       "pick_rank": 29,
+       "best_id": "39370",
+       "best_cost": 1584.84,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "houston_high_winter",
+       "peak_to_trough": 2.079,
+       "gap": 3.72,
+       "pick_rank": 2,
+       "best_id": "39370",
+       "best_cost": 1584.85,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "dallas_ercot_mix",
+       "peak_to_trough": 2.27,
+       "gap": 253.85,
+       "pick_rank": 66,
+       "best_id": "39370",
+       "best_cost": 1585.07,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "texas_eia861m",
+       "peak_to_trough": 2.047,
+       "gap": 128.73,
+       "pick_rank": 29,
+       "best_id": "39370",
+       "best_cost": 1584.84,
+       "regret_of_base_choice": 0.0
+      },
+      {
+       "shape": "flat",
+       "peak_to_trough": 1.0,
+       "gap": 0.0,
+       "pick_rank": 1,
+       "best_id": "33364",
+       "best_cost": 963.6,
+       "regret_of_base_choice": 621.24
+      }
+     ],
+     "plans_with_flat_month_error": 94,
+     "largest_flat_month_error": {
+      "plan_id": "36618",
+      "provider": "Express Energy",
+      "plan": "Flash Value 12",
+      "annual_seasonal": 1957.72,
+      "annual_flat": 1082.28,
+      "flat_shortcut_error": 875.44
+     },
+     "first_plan_flat_month_error": {
+      "plan_id": "33364",
+      "provider": "AP GAS & ELECTRIC (TX) LLC",
+      "plan": "SimpleSaver 12",
+      "annual_seasonal": 1838.92,
+      "annual_flat": 963.6,
+      "flat_shortcut_error": 875.32
+     },
+     "regret_every_kwh_within_25pct": {
+      "band": 0.25,
+      "levels": 551,
+      "first_plan_regret_min": {
+       "dollars": 0.0,
+       "avg_kwh": 1172
+      },
+      "first_plan_regret_max": {
+       "dollars": 322.74,
+       "avg_kwh": 864
+      },
+      "chosen_at_1100_regret_max": 187.09,
+      "chosen_at_1100_regret_max_kwh": 1174
+     },
+     "switching": {
+      "share_pays_with_1_left": 0.1183,
+      "share_pays_with_2_left": 0.1075,
+      "share_pays_with_3_left": 0.129,
+      "share_pays_with_4_left": 0.1613,
+      "share_pays_with_5_left": 0.1828,
+      "share_pays_with_6_left": 0.2043,
+      "share_pays_with_7_left": 0.2366,
+      "share_pays_with_8_left": 0.3226,
+      "share_pays_with_9_left": 0.3333,
+      "share_pays_with_10_left": 0.4086,
+      "share_pays_with_11_left": 0.4731,
+      "share_pays_with_12_left": 0.4731,
+      "plans": 93,
+      "best_id": "39370",
+      "never_pays_within_12": 47,
+      "plans_not_monotone": 8,
+      "median_first_paying_month_flat_fee": 8,
+      "start_month": 1
+     },
+     "switching_first_plan_by_start_month": {
+      "1": "5 6 11 12",
+      "2": "3 4 5 6 7 9 10 11 12",
+      "3": "3 9 10 11 12",
+      "4": "9 11 12",
+      "5": "10 11 12",
+      "6": "11 12",
+      "7": "9 10 11 12",
+      "8": "8 9 10 11 12",
+      "9": "6 7 8 9 10 11 12",
+      "10": "3 5 6 7 8 9 10 11 12",
+      "11": "5 6 7 8 9 10 11 12",
+      "12": "5 6 7 8 9 11 12"
+     },
+     "energy_margin_top5": [
+      {
+       "rank": 1,
+       "plan_id": "39370",
+       "provider": "TRUE POWER",
+       "plan": "True Value 12",
+       "annual": 1585.07,
+       "next_annual": 1589.03,
+       "energy_and_base_dollars": 629.74,
+       "rise_to_lose_rank_pct": 0.629
+      },
+      {
+       "rank": 2,
+       "plan_id": "35926",
+       "provider": "VARSITY ENERGY LLC",
+       "plan": "TOUCHDOWN 12",
+       "annual": 1589.03,
+       "next_annual": 1591.88,
+       "energy_and_base_dollars": 633.7,
+       "rise_to_lose_rank_pct": 0.45
+      },
+      {
+       "rank": 3,
+       "plan_id": "34904",
+       "provider": "Energy Texas",
+       "plan": "No Bull 12",
+       "annual": 1591.88,
+       "next_annual": 1591.88,
+       "energy_and_base_dollars": 696.54,
+       "rise_to_lose_rank_pct": 0.0
+      },
+      {
+       "rank": 4,
+       "plan_id": "35061",
+       "provider": "RHYTHM",
+       "plan": "Digital Choice 12",
+       "annual": 1591.88,
+       "next_annual": 1592.95,
+       "energy_and_base_dollars": 696.54,
+       "rise_to_lose_rank_pct": 0.154
+      },
+      {
+       "rank": 5,
+       "plan_id": "21211",
+       "provider": "Express Energy",
+       "plan": "Speedy 12",
+       "annual": 1592.95,
+       "next_annual": 1592.95,
+       "energy_and_base_dollars": 637.62,
+       "rise_to_lose_rank_pct": 0.0
+      }
+     ],
+     "tdu": {
+      "uniform_shift_keeps_order": true,
+      "shift_spread_dollars": 0.06,
+      "inversions_beyond_rounding": 0,
+      "modal_tdu": [
+       6.8673,
+       4.06
+      ],
+      "plans_on_other_tdu": 9,
+      "positions_changed_by_normalising": 31,
+      "best_unchanged": true,
+      "gap_label_tdu": 253.85,
+      "gap_normalised_tdu": 253.85
+     },
+     "snapshot_drift": {
+      "plans_in_both": 74,
+      "plans_price_changed": 53,
+      "plans_own_price_changed": 53,
+      "only_nov16": 9,
+      "only_dec22": 20,
+      "nov16_best_id": "39370",
+      "nov16_best_name": "TRUE POWER — True Value 12",
+      "nov16_best_rank_on_dec22": 1,
+      "regret_of_nov16_choice_on_dec22": 0.0,
+      "gap_nov16": 312.35,
+      "gap_dec22": 253.85,
+      "pick_nov16": "36373",
+      "pick_dec22": "33364"
+     }
+    }
+   }
+  }
+ },
+ "headline": {
+  "number": 146.21,
+  "sentence": "A home using 1,100 kWh a month on average, with Houston's seasons (the mean of the 2023-2025 weather years), pays $146.21 more per year on the plan with the lowest printed 1,000 kWh price (the \"first plan\") than on the cheapest plan with a 12-month price lock; with every month at 1,100 kWh (the label's view) the gap is $0.00. One weather year at a time it is $271.34 (2023), $146.27 (2024), $146.35 (2025). For a home on ERCOT's own Houston mix (16,019 kWh a year) the gap is $212.67.",
+  "baseline": "the plan with the lowest printed 1,000 kWh price on Power to Choose's list",
+  "weather_years": {
+   "2023": 271.34,
+   "2024": 146.27,
+   "2025": 146.35,
+   "mean 2023-25 (the paper)": 146.21
+  },
+  "first_plan": {
+   "id": "36372",
+   "name": "Budget Power — Prime 12",
+   "cost": 1703.24,
+   "rank": 29,
+   "credit_threshold_kwh": 999
+  },
+  "cheapest": {
+   "id": "39763",
+   "name": "TRUE POWER — True Value 12",
+   "cost": 1557.03,
+   "term_months": 12
+  }
+ }
+}

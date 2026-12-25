@@ -1,0 +1,13 @@
+plan_id,threshold_kwh,credit_dollars,number_in_text,wording,same_as_model,model_one_kwh_early
+33631,1000,125,1000,inclusive,True,False
+33364,1000,125,1000,inclusive,True,False
+36373,999,125,999,strict,False,True
+36119,1000,125,1000,inclusive,True,False
+18418,1000,35,1000,inclusive,True,False
+18418,2000,50,2000,inclusive,True,False
+36172,1000,35,1000,inclusive,True,False
+36172,2000,50,2000,inclusive,True,False
+36618,1000,125,999,strict,True,False
+39519,1000,125,999,strict,True,False
+39910,1000,125,1000,inclusive,True,False
+37305,1000,100,1000,strict,False,True

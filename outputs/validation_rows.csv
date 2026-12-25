@@ -1,0 +1,949 @@
+area,plan_id,provider,status,rate_type,kwh,model_unrounded,model_rounded,printed_ai,printed_regex,ptc_list
+houston,40043,Abundance Energy,verified,Fixed,500,13.441999999999998,13.4,13.4,13.4,13.4
+houston,40043,Abundance Energy,verified,Fixed,1000,12.950999999999999,13.0,13,13.0,13
+houston,40043,Abundance Energy,verified,Fixed,2000,12.706000000000001,12.7,12.7,12.7,12.7
+houston,40041,Abundance Energy,verified,Fixed,500,12.092,12.1,12.1,12.1,12.1
+houston,40041,Abundance Energy,verified,Fixed,1000,11.601,11.6,11.6,11.6,11.6
+houston,40041,Abundance Energy,verified,Fixed,2000,11.356000000000002,11.4,11.4,11.4,11.4
+houston,40045,Abundance Energy,verified,Fixed,500,14.041999999999998,14.0,14,14.0,14
+houston,40045,Abundance Energy,verified,Fixed,1000,13.050999999999998,13.1,13.1,13.1,13.1
+houston,40045,Abundance Energy,verified,Fixed,2000,12.556000000000001,12.6,12.6,12.6,12.6
+houston,40047,Abundance Energy,verified,Fixed,500,14.512,14.5,14.5,14.5,14.5
+houston,40047,Abundance Energy,verified,Fixed,1000,13.520999999999999,13.5,13.5,13.5,13.5
+houston,40047,Abundance Energy,verified,Fixed,2000,13.025999999999998,13.0,13,13.0,13
+houston,40049,Abundance Energy,verified,Fixed,500,14.881999999999998,14.9,14.9,14.9,14.9
+houston,40049,Abundance Energy,verified,Fixed,1000,13.891,13.9,13.9,13.9,13.9
+houston,40049,Abundance Energy,verified,Fixed,2000,13.395999999999999,13.4,13.4,13.4,13.4
+houston,34634,AE TEXAS,verified,Fixed,500,14.831999999999997,14.8,14.8,14.8,14.8
+houston,34634,AE TEXAS,verified,Fixed,1000,14.341000000000001,14.3,14.3,14.3,14.3
+houston,34634,AE TEXAS,verified,Fixed,2000,14.096,14.1,14.1,14.1,14.1
+houston,35654,AE TEXAS,verified,Fixed,500,12.531999999999998,12.5,12.5,12.5,12.5
+houston,35654,AE TEXAS,verified,Fixed,1000,12.041,12.0,12,12.0,12
+houston,35654,AE TEXAS,verified,Fixed,2000,11.796,11.8,11.8,11.8,11.8
+houston,22143,AMIGO ENERGY,verified,Fixed,500,11.174,11.2,11.2,11.2,11.2
+houston,22143,AMIGO ENERGY,verified,Fixed,1000,10.268,10.3,10.3,10.3,10.3
+houston,22143,AMIGO ENERGY,verified,Fixed,2000,9.814499999999999,9.8,9.8,9.8,9.8
+houston,17330,AMIGO ENERGY,verified,Fixed,500,11.187999999999999,11.2,11.2,11.2,11.2
+houston,17330,AMIGO ENERGY,verified,Fixed,1000,10.282,10.3,10.3,10.3,10.3
+houston,17330,AMIGO ENERGY,verified,Fixed,2000,9.8285,9.8,9.8,9.8,9.8
+houston,33633,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,19.19,19.2,19.2,,19.2
+houston,33633,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,6.2,6.2,6.2,,6.2
+houston,33633,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,12.204999999999998,12.2,12.2,,12.2
+houston,33362,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,19.19,19.2,19.2,,19.2
+houston,33362,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,6.2,6.2,6.2,,6.2
+houston,33362,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,12.204999999999998,12.2,12.2,,12.2
+houston,33464,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,13.390000000000002,13.4,13.4,,13.5
+houston,33464,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,12.9,12.9,12.9,,13
+houston,33464,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,12.655,12.7,12.7,,12.8
+houston,33198,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,13.390000000000002,13.4,13.4,,13.4
+houston,33198,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,12.9,12.9,12.9,,12.9
+houston,33198,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,12.655,12.7,12.7,,12.7
+houston,33348,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,13.99,14.0,14,,14
+houston,33348,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,13.5,13.5,13.5,,13.5
+houston,33348,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,13.255,13.3,13.3,,13.3
+houston,36184,Atlantex Power,verified,Fixed,500,16.832,16.8,16.8,16.8,16.8
+houston,36184,Atlantex Power,verified,Fixed,1000,16.341,16.3,16.3,16.3,16.3
+houston,36184,Atlantex Power,verified,Fixed,2000,16.096000000000004,16.1,16.1,16.1,16.1
+houston,36178,Atlantex Power,verified,Fixed,500,14.532,14.5,14.5,14.5,14.5
+houston,36178,Atlantex Power,verified,Fixed,1000,14.041,14.0,14,14.0,14
+houston,36178,Atlantex Power,verified,Fixed,2000,13.796,13.8,13.8,13.8,13.8
+houston,29410,BKV Energy,verified,Fixed,500,13.888,13.9,13.9,13.9,13.9
+houston,29410,BKV Energy,verified,Fixed,1000,13.398,13.4,13.4,13.4,13.4
+houston,29410,BKV Energy,verified,Fixed,2000,13.153,13.2,13.2,13.2,13.2
+houston,34684,BKV Energy,verified,Fixed,500,13.888,13.9,13.9,13.9,13.9
+houston,34684,BKV Energy,verified,Fixed,1000,13.397,13.4,13.4,13.4,13.4
+houston,34684,BKV Energy,verified,Fixed,2000,13.152,13.2,13.2,13.2,13.2
+houston,34782,BKV Energy,verified,Fixed,500,13.758000000000001,13.8,13.8,13.8,13.8
+houston,34782,BKV Energy,verified,Fixed,1000,13.266999999999998,13.3,13.3,13.3,13.3
+houston,34782,BKV Energy,verified,Fixed,2000,13.022,13.0,13,13.0,13
+houston,29431,BKV Energy,verified,Fixed,500,14.084,14.1,14.1,14.1,14.1
+houston,29431,BKV Energy,verified,Fixed,1000,13.594000000000001,13.6,13.6,13.6,13.6
+houston,29431,BKV Energy,verified,Fixed,2000,13.349,13.3,13.3,13.3,13.3
+houston,35614,BKV Energy,verified,Fixed,500,12.552,12.6,12.6,12.6,12.6
+houston,35614,BKV Energy,verified,Fixed,1000,12.062000000000001,12.1,12.1,12.1,12.1
+houston,35614,BKV Energy,verified,Fixed,2000,11.817,11.8,11.8,11.8,11.8
+houston,34369,Budget Power,verified,Fixed,500,12.434000000000001,12.4,12.4,12.4,12.4
+houston,34369,Budget Power,verified,Fixed,1000,11.944,11.9,11.9,11.9,11.9
+houston,34369,Budget Power,verified,Fixed,2000,11.699,11.7,11.7,11.7,11.7
+houston,34389,Budget Power,verified,Fixed,500,12.434000000000001,12.4,12.4,12.4,12.4
+houston,34389,Budget Power,verified,Fixed,1000,11.944,11.9,11.9,11.9,11.9
+houston,34389,Budget Power,verified,Fixed,2000,11.699,11.7,11.7,11.7,11.7
+houston,34387,Budget Power,verified,Fixed,500,13.034,13.0,13,13.0,13
+houston,34387,Budget Power,verified,Fixed,1000,12.544,12.5,12.5,12.5,12.5
+houston,34387,Budget Power,verified,Fixed,2000,12.299,12.3,12.3,12.3,12.3
+houston,34388,Budget Power,verified,Fixed,500,13.434000000000001,13.4,13.4,13.4,13.4
+houston,34388,Budget Power,verified,Fixed,1000,12.943999999999999,12.9,12.9,12.9,12.9
+houston,34388,Budget Power,verified,Fixed,2000,12.699,12.7,12.7,12.7,12.7
+houston,36372,Budget Power,verified,Fixed,500,19.122,19.1,19.1,19.1,19.1
+houston,36372,Budget Power,verified,Fixed,1000,6.131,6.1,6.1,6.1,6.1
+houston,36372,Budget Power,verified,Fixed,2000,12.136,12.1,12.1,12.1,12.1
+houston,16509,CHAMPION ENERGY SERVICES LLC,verified,Fixed,500,14.542,14.5,14.5,14.5,14.5
+houston,16509,CHAMPION ENERGY SERVICES LLC,verified,Fixed,1000,14.051,14.1,14.1,14.1,14.1
+houston,16509,CHAMPION ENERGY SERVICES LLC,verified,Fixed,2000,13.806000000000001,13.8,13.8,13.8,13.8
+houston,16511,CHAMPION ENERGY SERVICES LLC,verified,Fixed,500,15.441999999999997,15.4,15.4,15.4,15.4
+houston,16511,CHAMPION ENERGY SERVICES LLC,verified,Fixed,1000,14.951,15.0,15,15.0,15
+houston,16511,CHAMPION ENERGY SERVICES LLC,verified,Fixed,2000,14.706,14.7,14.7,14.7,14.7
+houston,10615,CHAMPION ENERGY SERVICES LLC,verified,Fixed,500,15.591999999999997,15.6,15.6,15.6,15.6
+houston,10615,CHAMPION ENERGY SERVICES LLC,verified,Fixed,1000,15.100999999999997,15.1,15.1,15.1,15.1
+houston,10615,CHAMPION ENERGY SERVICES LLC,verified,Fixed,2000,14.856,14.9,14.9,14.9,14.9
+houston,34725,CHARIOT ENERGY,verified,Fixed,500,13.813999999999998,13.8,13.8,13.8,13.8
+houston,34725,CHARIOT ENERGY,verified,Fixed,1000,12.33,12.3,12.3,12.3,12.3
+houston,34725,CHARIOT ENERGY,verified,Fixed,2000,11.587,11.6,11.6,11.6,11.6
+houston,34735,CHARIOT ENERGY,verified,Fixed,500,14.411999999999999,14.4,14.4,14.4,14.4
+houston,34735,CHARIOT ENERGY,verified,Fixed,1000,12.928,12.9,12.9,12.9,12.9
+houston,34735,CHARIOT ENERGY,verified,Fixed,2000,12.185,12.2,12.2,12.2,12.2
+houston,34749,CHARIOT ENERGY,verified,Fixed,500,14.815999999999999,14.8,14.8,14.8,14.8
+houston,34749,CHARIOT ENERGY,verified,Fixed,1000,13.331000000000001,13.3,13.3,13.3,13.3
+houston,34749,CHARIOT ENERGY,verified,Fixed,2000,12.588,12.6,12.6,12.6,12.6
+houston,35752,CHARIOT ENERGY,verified,Fixed,500,13.112000000000002,13.1,13.1,13.1,13.1
+houston,35752,CHARIOT ENERGY,verified,Fixed,1000,11.628,11.6,11.6,11.6,11.6
+houston,35752,CHARIOT ENERGY,verified,Fixed,2000,10.884999999999998,10.9,10.9,10.9,10.9
+houston,24977,CHARIOT ENERGY,verified,Variable,500,18.162,18.2,18.2,18.2,18.2
+houston,24977,CHARIOT ENERGY,verified,Variable,1000,17.671,17.7,17.7,17.7,17.7
+houston,24977,CHARIOT ENERGY,verified,Variable,2000,17.426,17.4,17.4,17.4,17.4
+houston,36117,CHARIOT ENERGY,verified,Fixed,500,19.932,19.9,19.9,19.9,19.9
+houston,36117,CHARIOT ENERGY,verified,Fixed,1000,6.941,6.9,6.9,6.9,6.9
+houston,36117,CHARIOT ENERGY,verified,Fixed,2000,12.946000000000002,12.9,12.9,12.9,12.9
+houston,11680,CIRRO ENERGY,verified,Fixed,500,13.484000000000002,13.5,13.5,13.5,13.5
+houston,11680,CIRRO ENERGY,verified,Fixed,1000,12.994999999999997,13.0,13,13.0,13
+houston,11680,CIRRO ENERGY,verified,Fixed,2000,12.75,12.8,12.7,12.7,12.7
+houston,39422,CIRRO ENERGY,verified,Fixed,500,13.484000000000002,13.5,13.5,13.5,13.5
+houston,39422,CIRRO ENERGY,verified,Fixed,1000,12.994999999999997,13.0,13,13.0,13
+houston,39422,CIRRO ENERGY,verified,Fixed,2000,12.75,12.8,12.7,12.7,12.7
+houston,17379,CIRRO ENERGY,verified,Fixed,500,13.484000000000002,13.5,13.5,13.5,13.5
+houston,17379,CIRRO ENERGY,verified,Fixed,1000,12.994999999999997,13.0,13,13.0,13
+houston,17379,CIRRO ENERGY,verified,Fixed,2000,12.75,12.8,12.7,12.7,12.7
+houston,18368,CIRRO ENERGY,verified,Fixed,500,13.783999999999999,13.8,13.8,13.8,13.8
+houston,18368,CIRRO ENERGY,verified,Fixed,1000,13.294999999999998,13.3,13.3,13.3,13.3
+houston,18368,CIRRO ENERGY,verified,Fixed,2000,13.05,13.1,13,13.0,13
+houston,39663,CIRRO ENERGY,verified,Fixed,500,12.684000000000001,12.7,12.7,12.7,12.7
+houston,39663,CIRRO ENERGY,verified,Fixed,1000,12.195,12.2,12.2,12.2,12.2
+houston,39663,CIRRO ENERGY,verified,Fixed,2000,11.95,12.0,11.9,11.9,11.9
+houston,27821,CleanSky Energy,verified,Fixed,500,13.713999999999999,13.7,13.7,13.7,13.7
+houston,27821,CleanSky Energy,verified,Fixed,1000,13.222999999999999,13.2,13.2,13.2,13.2
+houston,27821,CleanSky Energy,verified,Fixed,2000,12.978499999999999,13.0,13,13.0,13
+houston,27823,CleanSky Energy,verified,Fixed,500,13.913999999999998,13.9,13.9,13.9,13.9
+houston,27823,CleanSky Energy,verified,Fixed,1000,13.422999999999998,13.4,13.4,13.4,13.4
+houston,27823,CleanSky Energy,verified,Fixed,2000,13.178499999999998,13.2,13.2,13.2,13.2
+houston,38163,CleanSky Energy,verified,Fixed,500,13.213999999999999,13.2,13.2,13.2,13.2
+houston,38163,CleanSky Energy,verified,Fixed,1000,12.723,12.7,12.7,12.7,12.7
+houston,38163,CleanSky Energy,verified,Fixed,2000,12.478499999999999,12.5,12.5,12.5,12.5
+houston,35777,Companion Energy,verified,Fixed,500,12.931999999999999,12.9,12.9,12.9,12.9
+houston,35777,Companion Energy,verified,Fixed,1000,12.440999999999999,12.4,12.4,12.4,12.4
+houston,35777,Companion Energy,verified,Fixed,2000,12.196,12.2,12.2,12.2,12.2
+houston,35944,Companion Energy,verified,Fixed,500,11.232,11.2,11.2,11.2,11.2
+houston,35944,Companion Energy,verified,Fixed,1000,10.741,10.7,10.7,10.7,10.7
+houston,35944,Companion Energy,verified,Fixed,2000,10.496,10.5,10.5,10.5,10.5
+houston,37962,Companion Energy,verified,Fixed,500,10.732,10.7,10.7,10.7,10.7
+houston,37962,Companion Energy,verified,Fixed,1000,10.241,10.2,10.2,10.2,10.2
+houston,37962,Companion Energy,verified,Fixed,2000,9.995999999999999,10.0,10,10.0,10
+houston,18423,CONSTELLATION NEWENERGY INC,verified,Fixed,500,19.381999999999998,19.4,19.4,19.4,19.4
+houston,18423,CONSTELLATION NEWENERGY INC,verified,Fixed,1000,15.390999999999998,15.4,15.4,15.4,15.4
+houston,18423,CONSTELLATION NEWENERGY INC,verified,Fixed,2000,16.146,16.1,16.2,16.2,16.2
+houston,35104,CONSTELLATION NEWENERGY INC,verified,Fixed,500,15.781999999999998,15.8,15.8,15.8,15.8
+houston,35104,CONSTELLATION NEWENERGY INC,verified,Fixed,1000,11.791,11.8,11.8,11.8,11.8
+houston,35104,CONSTELLATION NEWENERGY INC,verified,Fixed,2000,12.546,12.5,12.6,12.6,12.6
+houston,36171,CONSTELLATION NEWENERGY INC,verified,Fixed,500,17.482,17.5,17.5,17.5,17.5
+houston,36171,CONSTELLATION NEWENERGY INC,verified,Fixed,1000,13.491,13.5,13.5,13.5,13.5
+houston,36171,CONSTELLATION NEWENERGY INC,verified,Fixed,2000,14.246,14.2,14.3,14.3,14.3
+houston,24734,CONSTELLATION NEWENERGY INC,verified,Fixed,500,13.882,13.9,13.9,13.9,13.9
+houston,24734,CONSTELLATION NEWENERGY INC,verified,Fixed,1000,13.391,13.4,13.4,13.4,13.4
+houston,24734,CONSTELLATION NEWENERGY INC,verified,Fixed,2000,13.146000000000003,13.1,13.2,13.2,13.2
+houston,26357,CONSTELLATION NEWENERGY INC,verified,Fixed,500,12.882,12.9,12.9,12.9,12.9
+houston,26357,CONSTELLATION NEWENERGY INC,verified,Fixed,1000,12.391,12.4,12.4,12.4,12.4
+houston,26357,CONSTELLATION NEWENERGY INC,verified,Fixed,2000,12.145999999999999,12.1,12.2,12.2,12.2
+houston,27785,DIRECT ENERGY,verified,Fixed,500,14.427999999999999,14.4,14.4,14.4,14.4
+houston,27785,DIRECT ENERGY,verified,Fixed,1000,13.441999999999998,13.4,13.4,13.4,13.4
+houston,27785,DIRECT ENERGY,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+houston,38504,DIRECT ENERGY,verified,Fixed,500,14.427999999999999,14.4,14.4,14.4,14.4
+houston,38504,DIRECT ENERGY,verified,Fixed,1000,13.441999999999998,13.4,13.4,13.4,13.4
+houston,38504,DIRECT ENERGY,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+houston,26029,DIRECT ENERGY,verified,Fixed,500,14.427999999999999,14.4,14.4,14.4,14.4
+houston,26029,DIRECT ENERGY,verified,Fixed,1000,13.441999999999998,13.4,13.4,13.4,13.4
+houston,26029,DIRECT ENERGY,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+houston,26872,DIRECT ENERGY,verified,Fixed,500,14.728,14.7,14.7,14.7,14.7
+houston,26872,DIRECT ENERGY,verified,Fixed,1000,13.741999999999999,13.7,13.7,13.7,13.7
+houston,26872,DIRECT ENERGY,verified,Fixed,2000,13.25,13.3,13.2,13.2,13.2
+houston,39564,DIRECT ENERGY,verified,Fixed,500,13.528,13.5,13.5,13.5,13.5
+houston,39564,DIRECT ENERGY,verified,Fixed,1000,12.542,12.5,12.5,12.5,12.5
+houston,39564,DIRECT ENERGY,verified,Fixed,2000,12.049999999999999,12.0,12,12.0,12
+houston,16205,Discount Power,verified,Fixed,500,13.484000000000002,13.5,13.5,13.5,13.5
+houston,16205,Discount Power,verified,Fixed,1000,12.994999999999997,13.0,13,13.0,13
+houston,16205,Discount Power,verified,Fixed,2000,12.75,12.8,12.7,12.7,12.7
+houston,39468,Discount Power,verified,Fixed,500,13.484000000000002,13.5,13.5,13.5,13.5
+houston,39468,Discount Power,verified,Fixed,1000,12.994999999999997,13.0,13,13.0,13
+houston,39468,Discount Power,verified,Fixed,2000,12.75,12.8,12.7,12.7,12.7
+houston,26355,Discount Power,verified,Fixed,500,13.484000000000002,13.5,13.5,13.5,13.5
+houston,26355,Discount Power,verified,Fixed,1000,12.994999999999997,13.0,13,13.0,13
+houston,26355,Discount Power,verified,Fixed,2000,12.75,12.8,12.7,12.7,12.7
+houston,21784,Discount Power,verified,Fixed,500,13.783999999999999,13.8,13.8,13.8,13.8
+houston,21784,Discount Power,verified,Fixed,1000,13.294999999999998,13.3,13.3,13.3,13.3
+houston,21784,Discount Power,verified,Fixed,2000,13.05,13.1,13,13.0,13
+houston,39651,Discount Power,verified,Fixed,500,12.684000000000001,12.7,12.7,12.7,12.7
+houston,39651,Discount Power,verified,Fixed,1000,12.195,12.2,12.2,12.2,12.2
+houston,39651,Discount Power,verified,Fixed,2000,11.95,12.0,11.9,11.9,11.9
+houston,34902,Energy Texas,verified,Fixed,500,11.84,11.8,11.8,11.8,11.8
+houston,34902,Energy Texas,verified,Fixed,1000,11.849,11.8,11.8,11.8,11.8
+houston,34902,Energy Texas,verified,Fixed,2000,11.854000000000001,11.9,11.9,11.9,11.9
+houston,34912,Energy Texas,verified,Fixed,500,13.340000000000002,13.3,13.3,13.3,13.3
+houston,34912,Energy Texas,verified,Fixed,1000,13.349,13.3,13.3,13.3,13.3
+houston,34912,Energy Texas,verified,Fixed,2000,13.354,13.4,13.4,13.4,13.4
+houston,38331,Energy Texas,verified,Fixed,500,10.440000000000001,10.4,10.4,10.4,10.4
+houston,38331,Energy Texas,verified,Fixed,1000,10.449,10.4,10.4,10.4,10.4
+houston,38331,Energy Texas,verified,Fixed,2000,10.454,10.5,10.5,10.5,10.5
+houston,34922,Energy Texas,verified,Fixed,500,14.154,14.2,14.2,14.2,14.2
+houston,34922,Energy Texas,verified,Fixed,1000,14.163999999999998,14.2,14.2,14.2,14.2
+houston,34922,Energy Texas,verified,Fixed,2000,14.169,14.2,14.2,14.2,14.2
+houston,38341,Energy Texas,verified,Fixed,500,10.64,10.6,10.6,10.6,10.6
+houston,38341,Energy Texas,verified,Fixed,1000,10.649000000000001,10.6,10.6,10.6,10.6
+houston,38341,Energy Texas,verified,Fixed,2000,10.654000000000002,10.7,10.7,10.7,10.7
+houston,36619,Express Energy,verified,Fixed,500,19.99,20.0,20,20.0,20
+houston,36619,Express Energy,verified,Fixed,1000,7.000000000000001,7.0,7,7.0,7
+houston,36619,Express Energy,verified,Fixed,2000,13.004999999999999,13.0,13,13.0,13
+houston,39531,Express Energy,verified,Fixed,500,19.99,20.0,20,20.0,20
+houston,39531,Express Energy,verified,Fixed,1000,7.000000000000001,7.0,7,7.0,7
+houston,39531,Express Energy,verified,Fixed,2000,13.004999999999999,13.0,13,13.0,13
+houston,21212,Express Energy,verified,Fixed,500,12.462000000000002,12.5,12.5,12.5,12.5
+houston,21212,Express Energy,verified,Fixed,1000,11.973,12.0,12,12.0,12
+houston,21212,Express Energy,verified,Fixed,2000,11.728,11.7,11.7,11.7,11.7
+houston,38979,Express Energy,verified,Fixed,500,12.736,12.7,12.7,12.7,12.7
+houston,38979,Express Energy,verified,Fixed,1000,12.245000000000001,12.2,12.2,12.2,12.2
+houston,38979,Express Energy,verified,Fixed,2000,12.0,12.0,12,12.0,12
+houston,35884,FRONTIER UTILITIES,verified,Fixed,500,12.931999999999999,12.9,12.9,12.9,12.9
+houston,35884,FRONTIER UTILITIES,verified,Fixed,1000,12.440999999999999,12.4,12.4,12.4,12.4
+houston,35884,FRONTIER UTILITIES,verified,Fixed,2000,12.196,12.2,12.2,12.2,12.2
+houston,37974,FRONTIER UTILITIES,verified,Fixed,500,10.732,10.7,10.7,10.7,10.7
+houston,37974,FRONTIER UTILITIES,verified,Fixed,1000,10.241,10.2,10.2,10.2,10.2
+houston,37974,FRONTIER UTILITIES,verified,Fixed,2000,9.995999999999999,10.0,10,10.0,10
+houston,35897,FRONTIER UTILITIES,verified,Fixed,500,11.232,11.2,11.2,11.2,11.2
+houston,35897,FRONTIER UTILITIES,verified,Fixed,1000,10.741,10.7,10.7,10.7,10.7
+houston,35897,FRONTIER UTILITIES,verified,Fixed,2000,10.496,10.5,10.5,10.5,10.5
+houston,39912,GEXA ENERGY,verified,Fixed,500,19.332,19.3,19.3,19.3,19.3
+houston,39912,GEXA ENERGY,verified,Fixed,1000,6.340999999999999,6.3,6.3,6.3,6.3
+houston,39912,GEXA ENERGY,verified,Fixed,2000,12.346,12.3,12.3,12.3,12.3
+houston,31716,GEXA ENERGY,verified,Fixed,500,12.931999999999999,12.9,12.9,12.9,12.9
+houston,31716,GEXA ENERGY,verified,Fixed,1000,12.440999999999999,12.4,12.4,12.4,12.4
+houston,31716,GEXA ENERGY,verified,Fixed,2000,12.196,12.2,12.2,12.2,12.2
+houston,28048,GEXA ENERGY,verified,Fixed,500,10.732,10.7,10.7,10.7,10.7
+houston,28048,GEXA ENERGY,verified,Fixed,1000,10.241,10.2,10.2,10.2,10.2
+houston,28048,GEXA ENERGY,verified,Fixed,2000,9.995999999999999,10.0,10,10.0,10
+houston,35920,GEXA ENERGY,verified,Fixed,500,11.232,11.2,11.2,11.2,11.2
+houston,35920,GEXA ENERGY,verified,Fixed,1000,10.741,10.7,10.7,10.7,10.7
+houston,35920,GEXA ENERGY,verified,Fixed,2000,10.496,10.5,10.5,10.5,10.5
+houston,33933,INFUSE ENERGY,verified,Fixed,500,13.892,13.9,13.9,13.9,13.9
+houston,33933,INFUSE ENERGY,verified,Fixed,1000,13.200999999999999,13.2,13.2,13.2,13.2
+houston,33933,INFUSE ENERGY,verified,Fixed,2000,12.856000000000002,12.9,12.9,12.9,12.9
+houston,34024,INFUSE ENERGY,verified,Fixed,500,14.37,14.4,14.4,14.4,14.4
+houston,34024,INFUSE ENERGY,verified,Fixed,1000,13.68,13.7,13.7,13.7,13.7
+houston,34024,INFUSE ENERGY,verified,Fixed,2000,13.334999999999999,13.3,13.3,13.3,13.3
+houston,33813,INFUSE ENERGY,verified,Fixed,500,12.293999999999999,12.3,12.3,12.3,12.3
+houston,33813,INFUSE ENERGY,verified,Fixed,1000,11.603,11.6,11.6,11.6,11.6
+houston,33813,INFUSE ENERGY,verified,Fixed,2000,11.258,11.3,11.3,11.3,11.3
+houston,34107,INFUSE ENERGY,verified,Fixed,500,14.684,14.7,14.7,14.7,14.7
+houston,34107,INFUSE ENERGY,verified,Fixed,1000,13.994000000000002,14.0,14,14.0,14
+houston,34107,INFUSE ENERGY,verified,Fixed,2000,13.649000000000001,13.6,13.6,13.6,13.6
+houston,33853,INFUSE ENERGY,verified,Fixed,500,12.969999999999999,13.0,13,13.0,13
+houston,33853,INFUSE ENERGY,verified,Fixed,1000,12.28,12.3,12.3,12.3,12.3
+houston,33853,INFUSE ENERGY,verified,Fixed,2000,11.935,11.9,11.9,11.9,11.9
+houston,33783,INFUSE ENERGY,verified,Variable,500,11.206000000000001,11.2,11.2,11.2,11.2
+houston,33783,INFUSE ENERGY,verified,Variable,1000,10.515,10.5,10.5,10.5,10.5
+houston,33783,INFUSE ENERGY,verified,Variable,2000,10.17,10.2,10.2,10.2,10.2
+houston,33788,INFUSE ENERGY,verified,Variable,500,11.296,11.3,11.3,11.3,11.3
+houston,33788,INFUSE ENERGY,verified,Variable,1000,10.606,10.6,10.6,10.6,10.6
+houston,33788,INFUSE ENERGY,verified,Variable,2000,10.261,10.3,10.3,10.3,10.3
+houston,33793,INFUSE ENERGY,verified,Variable,500,11.596,11.6,11.6,11.6,11.6
+houston,33793,INFUSE ENERGY,verified,Variable,1000,10.606,10.6,10.6,10.6,10.6
+houston,33793,INFUSE ENERGY,verified,Variable,2000,10.111,10.1,10.1,10.1,10.1
+houston,33798,INFUSE ENERGY,verified,Variable,500,11.506,11.5,11.5,11.5,11.5
+houston,33798,INFUSE ENERGY,verified,Variable,1000,10.515,10.5,10.5,10.5,10.5
+houston,33798,INFUSE ENERGY,verified,Variable,2000,10.02,10.0,10,10.0,10
+houston,33608,JUST ENERGY,verified,Fixed,500,15.941999999999998,15.9,15.9,15.9,15.9
+houston,33608,JUST ENERGY,verified,Fixed,1000,15.450999999999999,15.5,15.5,15.5,15.5
+houston,33608,JUST ENERGY,verified,Fixed,2000,15.206,15.2,15.2,15.2,15.2
+houston,24638,JUST ENERGY,verified,Fixed,500,11.122,11.1,11.1,11.1,11.1
+houston,24638,JUST ENERGY,verified,Fixed,1000,10.215,10.2,10.2,10.2,10.2
+houston,24638,JUST ENERGY,verified,Fixed,2000,9.7615,9.8,9.8,9.8,9.8
+houston,17287,JUST ENERGY,verified,Fixed,500,11.074,11.1,11.1,11.1,11.1
+houston,17287,JUST ENERGY,verified,Fixed,1000,10.168000000000001,10.2,10.2,10.2,10.2
+houston,17287,JUST ENERGY,verified,Fixed,2000,9.7145,9.7,9.7,9.7,9.7
+houston,619,NEC Co-op Energy,verified,Variable,500,16.22,16.2,16.2,16.2,16.2
+houston,619,NEC Co-op Energy,verified,Variable,1000,14.980000000000002,15.0,15,15.0,15
+houston,619,NEC Co-op Energy,verified,Variable,2000,14.360000000000001,14.4,14.4,14.4,14.4
+houston,26302,Octopus Energy,verified,Fixed,500,11.86,11.9,11.9,11.9,11.9
+houston,26302,Octopus Energy,verified,Fixed,1000,11.87,11.9,11.9,11.9,11.9
+houston,26302,Octopus Energy,verified,Fixed,2000,11.8755,11.9,11.9,11.9,11.9
+houston,35724,Octopus Energy,verified,Fixed,500,11.932,11.9,11.9,11.9,11.9
+houston,35724,Octopus Energy,verified,Fixed,1000,11.942,11.9,11.9,11.9,11.9
+houston,35724,Octopus Energy,verified,Fixed,2000,11.9465,11.9,11.9,11.9,11.9
+houston,35736,Octopus Energy,verified,Fixed,500,13.484000000000002,13.5,13.5,13.5,13.5
+houston,35736,Octopus Energy,verified,Fixed,1000,13.494,13.5,13.5,13.5,13.5
+houston,35736,Octopus Energy,verified,Fixed,2000,13.498500000000002,13.5,13.5,13.5,13.5
+houston,35859,Octopus Energy,verified,Fixed,500,10.322,10.3,10.3,10.3,10.3
+houston,35859,Octopus Energy,verified,Fixed,1000,10.331999999999999,10.3,10.3,10.3,10.3
+houston,35859,Octopus Energy,verified,Fixed,2000,10.3365,10.3,10.3,10.3,10.3
+houston,37239,Octopus Energy,verified,Fixed,500,10.937999999999999,10.9,10.9,10.9,10.9
+houston,37239,Octopus Energy,verified,Fixed,1000,10.948,10.9,10.9,10.9,10.9
+houston,37239,Octopus Energy,verified,Fixed,2000,10.953,11.0,11,11.0,11
+houston,31818,PAYLESS POWER,verified,Fixed,500,15.242,15.2,15.2,15.2,15.2
+houston,31818,PAYLESS POWER,verified,Fixed,1000,14.751,14.8,14.8,14.8,14.8
+houston,31818,PAYLESS POWER,verified,Fixed,2000,14.506,14.5,14.5,14.5,14.5
+houston,20183,PAYLESS POWER,verified,Fixed,500,17.842,17.8,17.8,17.8,17.8
+houston,20183,PAYLESS POWER,verified,Fixed,1000,17.351,17.4,17.4,17.4,17.4
+houston,20183,PAYLESS POWER,verified,Fixed,2000,17.105999999999998,17.1,17.1,17.1,17.1
+houston,31823,PAYLESS POWER,verified,Fixed,500,11.642,11.6,11.6,11.6,11.6
+houston,31823,PAYLESS POWER,verified,Fixed,1000,11.151000000000002,11.2,11.2,11.2,11.2
+houston,31823,PAYLESS POWER,verified,Fixed,2000,10.906,10.9,10.9,10.9,10.9
+houston,31820,PAYLESS POWER,verified,Fixed,500,14.642,14.6,14.6,14.6,14.6
+houston,31820,PAYLESS POWER,verified,Fixed,1000,14.151,14.2,14.2,14.2,14.2
+houston,31820,PAYLESS POWER,verified,Fixed,2000,13.905999999999999,13.9,13.9,13.9,13.9
+houston,20182,PAYLESS POWER,verified,Fixed,500,17.241999999999997,17.2,17.2,17.2,17.2
+houston,20182,PAYLESS POWER,verified,Fixed,1000,16.750999999999998,16.8,16.8,16.8,16.8
+houston,20182,PAYLESS POWER,verified,Fixed,2000,16.506,16.5,16.5,16.5,16.5
+houston,33670,PRONTO POWER,mismatch,Variable,500,15.9,15.9,17.6,15.9,17.6
+houston,33670,PRONTO POWER,mismatch,Variable,1000,15.9,15.9,15.9,17.6,15.9
+houston,33670,PRONTO POWER,mismatch,Variable,2000,15.9,15.9,15.1,15.9,15.1
+houston,36760,PRONTO POWER,verified,Fixed,500,18.159999999999997,18.2,18.2,,18.5
+houston,36760,PRONTO POWER,verified,Fixed,1000,16.5,16.5,16.5,,16.5
+houston,36760,PRONTO POWER,verified,Fixed,2000,15.669999999999998,15.7,15.7,,15.7
+houston,36326,PRONTO POWER,mismatch,Variable,500,18.0,18.0,17.43,,20.9
+houston,36326,PRONTO POWER,mismatch,Variable,1000,18.0,18.0,19.8,,19.8
+houston,36326,PRONTO POWER,mismatch,Variable,2000,18.0,18.0,18.6,,19.2
+houston,29288,Ranchero Power,verified,Variable,500,10.734,10.7,10.7,,10.7
+houston,29288,Ranchero Power,verified,Variable,1000,9.75,9.8,9.7,,9.7
+houston,29288,Ranchero Power,verified,Variable,2000,9.257,9.3,9.3,,9.3
+houston,29273,Ranchero Power,verified,Fixed,500,12.488,12.5,12.5,,12.5
+houston,29273,Ranchero Power,verified,Fixed,1000,11.504,11.5,11.5,,11.5
+houston,29273,Ranchero Power,verified,Fixed,2000,11.011,11.0,11,,11
+houston,29255,Ranchero Power,verified,Fixed,500,16.588,16.6,16.6,,16.6
+houston,29255,Ranchero Power,verified,Fixed,1000,15.602000000000002,15.6,15.6,,15.6
+houston,29255,Ranchero Power,verified,Fixed,2000,15.1095,15.1,15.1,,15.1
+houston,29268,Ranchero Power,verified,Fixed,500,12.212,12.2,12.2,,12.2
+houston,29268,Ranchero Power,verified,Fixed,1000,11.228,11.2,11.2,,11.2
+houston,29268,Ranchero Power,verified,Fixed,2000,10.7355,10.7,10.7,,10.7
+houston,29278,Ranchero Power,verified,Fixed,500,13.312000000000001,13.3,13.3,,13.3
+houston,29278,Ranchero Power,verified,Fixed,1000,12.328,12.3,12.3,,12.3
+houston,29278,Ranchero Power,verified,Fixed,2000,11.8355,11.8,11.8,,11.8
+houston,29283,Ranchero Power,verified,Fixed,500,15.452000000000002,15.5,15.4,,15.4
+houston,29283,Ranchero Power,verified,Fixed,1000,14.468,14.5,14.4,,14.4
+houston,29283,Ranchero Power,verified,Fixed,2000,13.975000000000001,14.0,13.9,,13.9
+houston,25236,RELIANT,verified,Fixed,500,14.434,14.4,14.4,14.4,14.4
+houston,25236,RELIANT,verified,Fixed,1000,13.444999999999999,13.4,13.4,13.4,13.4
+houston,25236,RELIANT,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+houston,38516,RELIANT,verified,Fixed,500,14.434,14.4,14.4,14.4,14.4
+houston,38516,RELIANT,verified,Fixed,1000,13.444999999999999,13.4,13.4,13.4,13.4
+houston,38516,RELIANT,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+houston,28112,RELIANT,verified,Fixed,500,14.434,14.4,14.4,14.4,14.4
+houston,28112,RELIANT,verified,Fixed,1000,13.444999999999999,13.4,13.4,13.4,13.4
+houston,28112,RELIANT,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+houston,24816,RELIANT,verified,Fixed,500,14.734,14.7,14.7,14.7,14.7
+houston,24816,RELIANT,verified,Fixed,1000,13.745,13.7,13.7,13.7,13.7
+houston,24816,RELIANT,verified,Fixed,2000,13.25,13.3,13.2,13.2,13.2
+houston,39576,RELIANT,verified,Fixed,500,13.534000000000002,13.5,13.5,13.5,13.5
+houston,39576,RELIANT,verified,Fixed,1000,12.545,12.5,12.5,12.5,12.5
+houston,39576,RELIANT,verified,Fixed,2000,12.049999999999999,12.0,12,12.0,12
+houston,31143,REVOLUTION ENERGY LLC,verified,Variable,500,11.296,11.3,11.3,11.3,11.3
+houston,31143,REVOLUTION ENERGY LLC,verified,Variable,1000,10.51,10.5,10.5,10.5,10.5
+houston,31143,REVOLUTION ENERGY LLC,verified,Variable,2000,10.1175,10.1,10.1,10.1,10.1
+houston,31151,REVOLUTION ENERGY LLC,verified,Variable,500,11.386000000000001,11.4,11.4,11.4,11.4
+houston,31151,REVOLUTION ENERGY LLC,verified,Variable,1000,10.601,10.6,10.6,10.6,10.6
+houston,31151,REVOLUTION ENERGY LLC,verified,Variable,2000,10.208499999999999,10.2,10.2,10.2,10.2
+houston,30389,REVOLUTION ENERGY LLC,verified,Fixed,500,14.091999999999999,14.1,14.1,14.1,14.1
+houston,30389,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.200999999999999,13.2,13.2,13.2,13.2
+houston,30389,REVOLUTION ENERGY LLC,verified,Fixed,2000,12.756,12.8,12.8,12.8,12.8
+houston,30429,REVOLUTION ENERGY LLC,verified,Fixed,500,14.35,14.4,14.4,14.4,14.4
+houston,30429,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.459999999999999,13.5,13.5,13.5,13.5
+houston,30429,REVOLUTION ENERGY LLC,verified,Fixed,2000,13.015000000000002,13.0,13,13.0,13
+houston,30506,REVOLUTION ENERGY LLC,verified,Fixed,500,14.57,14.6,14.6,14.6,14.6
+houston,30506,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.68,13.7,13.7,13.7,13.7
+houston,30506,REVOLUTION ENERGY LLC,verified,Fixed,2000,13.235,13.2,13.2,13.2,13.2
+houston,30598,REVOLUTION ENERGY LLC,verified,Fixed,500,14.884,14.9,14.9,14.9,14.9
+houston,30598,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.994000000000002,14.0,14,14.0,14
+houston,30598,REVOLUTION ENERGY LLC,verified,Fixed,2000,13.549,13.5,13.5,13.5,13.5
+houston,30349,REVOLUTION ENERGY LLC,verified,Fixed,500,14.424000000000001,14.4,14.4,14.4,14.4
+houston,30349,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.534000000000002,13.5,13.5,13.5,13.5
+houston,30349,REVOLUTION ENERGY LLC,verified,Fixed,2000,13.088999999999999,13.1,13.1,13.1,13.1
+houston,30171,REVOLUTION ENERGY LLC,verified,Variable,500,11.406,11.4,11.4,11.4,11.4
+houston,30171,REVOLUTION ENERGY LLC,verified,Variable,1000,10.515,10.5,10.5,10.5,10.5
+houston,30171,REVOLUTION ENERGY LLC,verified,Variable,2000,10.07,10.1,10.1,10.1,10.1
+houston,30181,REVOLUTION ENERGY LLC,verified,Variable,500,11.495999999999999,11.5,11.5,11.5,11.5
+houston,30181,REVOLUTION ENERGY LLC,verified,Variable,1000,10.606,10.6,10.6,10.6,10.6
+houston,30181,REVOLUTION ENERGY LLC,verified,Variable,2000,10.161000000000001,10.2,10.2,10.2,10.2
+houston,35059,RHYTHM,verified,Fixed,500,11.84,11.8,11.8,11.8,11.8
+houston,35059,RHYTHM,verified,Fixed,1000,11.849,11.8,11.8,11.8,11.8
+houston,35059,RHYTHM,verified,Fixed,2000,11.854000000000001,11.9,11.9,11.9,11.9
+houston,35813,RHYTHM,verified,Fixed,500,13.340000000000002,13.3,13.3,13.3,13.3
+houston,35813,RHYTHM,verified,Fixed,1000,13.349,13.3,13.3,13.3,13.3
+houston,35813,RHYTHM,verified,Fixed,2000,13.354,13.4,13.4,13.4,13.4
+houston,38311,RHYTHM,verified,Fixed,500,10.440000000000001,10.4,10.4,10.4,10.4
+houston,38311,RHYTHM,verified,Fixed,1000,10.449,10.4,10.4,10.4,10.4
+houston,38311,RHYTHM,verified,Fixed,2000,10.454,10.5,10.5,10.5,10.5
+houston,35818,RHYTHM,verified,Fixed,500,14.154,14.2,14.2,14.2,14.2
+houston,35818,RHYTHM,verified,Fixed,1000,14.163999999999998,14.2,14.2,14.2,14.2
+houston,35818,RHYTHM,verified,Fixed,2000,14.169,14.2,14.2,14.2,14.2
+houston,38321,RHYTHM,verified,Fixed,500,10.64,10.6,10.6,10.6,10.6
+houston,38321,RHYTHM,verified,Fixed,1000,10.649000000000001,10.6,10.6,10.6,10.6
+houston,38321,RHYTHM,verified,Fixed,2000,10.654000000000002,10.7,10.7,10.7,10.7
+houston,36341,SMARTENERGY HOLDINGS LLC,verified,Fixed,500,14.831999999999997,14.8,14.8,14.8,14.8
+houston,36341,SMARTENERGY HOLDINGS LLC,verified,Fixed,1000,13.846,13.8,13.8,13.8,13.8
+houston,36341,SMARTENERGY HOLDINGS LLC,verified,Fixed,2000,13.353499999999999,13.4,13.4,13.4,13.4
+houston,36342,SMARTENERGY HOLDINGS LLC,verified,Fixed,500,15.131999999999998,15.1,15.1,15.1,15.1
+houston,36342,SMARTENERGY HOLDINGS LLC,verified,Fixed,1000,14.146,14.1,14.1,14.1,14.1
+houston,36342,SMARTENERGY HOLDINGS LLC,verified,Fixed,2000,13.6535,13.7,13.7,13.7,13.7
+houston,37797,SMARTENERGY HOLDINGS LLC,verified,Fixed,500,11.212000000000002,11.2,11.2,11.2,11.2
+houston,37797,SMARTENERGY HOLDINGS LLC,verified,Fixed,1000,10.226,10.2,10.2,10.2,10.2
+houston,37797,SMARTENERGY HOLDINGS LLC,verified,Fixed,2000,9.7335,9.7,9.7,9.7,9.7
+houston,36340,SMARTENERGY HOLDINGS LLC,verified,Fixed,500,14.732000000000001,14.7,14.7,14.7,14.7
+houston,36340,SMARTENERGY HOLDINGS LLC,verified,Fixed,1000,13.746,13.7,13.7,13.7,13.7
+houston,36340,SMARTENERGY HOLDINGS LLC,verified,Fixed,2000,13.253499999999999,13.3,13.3,13.3,13.3
+houston,29306,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,13.962,14.0,13.9,,13.9
+houston,29306,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,12.977,13.0,12.9,,12.9
+houston,29306,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,12.485,12.5,12.5,,12.5
+houston,29342,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,15.452000000000002,15.5,15.4,,15.4
+houston,29342,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,14.468,14.5,14.4,,14.4
+houston,29342,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,13.975000000000001,14.0,13.9,,13.9
+houston,29296,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,12.518,12.5,12.5,,12.5
+houston,29296,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,12.028,12.0,12,,12
+houston,29296,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,11.783000000000001,11.8,11.8,,11.8
+houston,36267,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,12.212,12.2,12.2,,12.2
+houston,36267,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,11.228,11.2,11.2,,11.2
+houston,36267,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,10.7355,10.7,10.7,,10.7
+houston,29320,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,12.488,12.5,12.5,,12.5
+houston,29320,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,11.504,11.5,11.5,,11.5
+houston,29320,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,11.011,11.0,11,,11
+houston,29362,SOUTHERN FEDERAL POWER LLC,verified,Variable,500,10.734,10.7,10.7,,10.7
+houston,29362,SOUTHERN FEDERAL POWER LLC,verified,Variable,1000,9.75,9.8,9.7,,9.7
+houston,29362,SOUTHERN FEDERAL POWER LLC,verified,Variable,2000,9.257,9.3,9.3,,9.3
+houston,26309,SPARK ENERGY LLC,verified,Fixed,500,13.431999999999999,13.4,13.4,13.4,13.6
+houston,26309,SPARK ENERGY LLC,verified,Fixed,1000,12.940999999999999,12.9,12.9,12.9,13.1
+houston,26309,SPARK ENERGY LLC,verified,Fixed,2000,12.696,12.7,12.7,12.7,12.9
+houston,26323,SPARK ENERGY LLC,verified,Fixed,500,13.832,13.8,13.8,13.8,13.8
+houston,26323,SPARK ENERGY LLC,verified,Fixed,1000,13.341,13.3,13.3,13.3,13.3
+houston,26323,SPARK ENERGY LLC,verified,Fixed,2000,13.096000000000002,13.1,13.1,13.1,13.1
+houston,29208,SPARK ENERGY LLC,verified,Fixed,500,12.831999999999999,12.8,12.8,12.8,12.8
+houston,29208,SPARK ENERGY LLC,verified,Fixed,1000,12.341,12.3,12.3,12.3,12.3
+houston,29208,SPARK ENERGY LLC,verified,Fixed,2000,12.096,12.1,12.1,12.1,12.1
+houston,37300,SPARK ENERGY LLC,verified,Fixed,500,18.732,18.7,18.7,18.7,18.7
+houston,37300,SPARK ENERGY LLC,verified,Fixed,1000,8.241,8.2,8.2,8.2,8.2
+houston,37300,SPARK ENERGY LLC,verified,Fixed,2000,12.996000000000002,13.0,13,13.0,13
+houston,17267,TARA ENERGY,verified,Fixed,500,11.187999999999999,11.2,11.2,11.2,11.2
+houston,17267,TARA ENERGY,verified,Fixed,1000,10.282,10.3,10.3,10.3,10.3
+houston,17267,TARA ENERGY,verified,Fixed,2000,9.8285,9.8,9.8,9.8,9.8
+houston,22161,TARA ENERGY,verified,Fixed,500,11.174,11.2,11.2,11.2,11.2
+houston,22161,TARA ENERGY,verified,Fixed,1000,10.268,10.3,10.3,10.3,10.3
+houston,22161,TARA ENERGY,verified,Fixed,2000,9.814499999999999,9.8,9.8,9.8,9.8
+houston,35956,Texans Choice Power LLC,verified,Fixed,500,13.331999999999999,13.3,13.3,13.3,13.5
+houston,35956,Texans Choice Power LLC,verified,Fixed,1000,12.841,12.8,12.8,12.8,13
+houston,35956,Texans Choice Power LLC,verified,Fixed,2000,12.595999999999998,12.6,12.6,12.6,12.8
+houston,35986,Texans Choice Power LLC,verified,Fixed,500,12.732,12.7,12.7,12.7,12.7
+houston,35986,Texans Choice Power LLC,verified,Fixed,1000,12.241,12.2,12.2,12.2,12.2
+houston,35986,Texans Choice Power LLC,verified,Fixed,2000,11.996,12.0,12,12.0,12
+houston,35975,Texans Choice Power LLC,verified,Fixed,500,27.0,27.0,27,27.0,27
+houston,35975,Texans Choice Power LLC,verified,Fixed,1000,13.5,13.5,13.5,13.5,13.5
+houston,35975,Texans Choice Power LLC,verified,Fixed,2000,13.750000000000002,13.8,13.8,13.8,13.8
+houston,34446,Think Energy,verified,Fixed,500,11.532,11.5,11.5,11.5,11.5
+houston,34446,Think Energy,verified,Fixed,1000,10.546,10.5,10.5,10.5,10.5
+houston,34446,Think Energy,verified,Fixed,2000,10.0535,10.1,10.1,10.1,10.1
+houston,34473,Think Energy,verified,Fixed,500,15.272,15.3,15.3,15.3,15.3
+houston,34473,Think Energy,verified,Fixed,1000,14.286000000000001,14.3,14.3,14.3,14.3
+houston,34473,Think Energy,verified,Fixed,2000,13.7935,13.8,13.8,13.8,13.8
+houston,34489,Think Energy,verified,Fixed,500,15.891999999999998,15.9,15.9,15.9,15.9
+houston,34489,Think Energy,verified,Fixed,1000,14.906,14.9,14.9,14.9,14.9
+houston,34489,Think Energy,verified,Fixed,2000,14.413499999999999,14.4,14.4,14.4,14.4
+houston,31495,TRIEAGLE ENERGY LP,verified,Fixed,500,14.69,14.7,14.7,14.7,14.7
+houston,31495,TRIEAGLE ENERGY LP,verified,Fixed,1000,14.194999999999999,14.2,14.2,14.2,14.2
+houston,31495,TRIEAGLE ENERGY LP,verified,Fixed,2000,13.947499999999998,13.9,13.9,13.9,13.9
+houston,39763,TRUE POWER,verified,Fixed,500,12.332,12.3,12.3,12.3,12.3
+houston,39763,TRUE POWER,verified,Fixed,1000,11.841,11.8,11.8,11.8,11.8
+houston,39763,TRUE POWER,verified,Fixed,2000,11.596,11.6,11.6,11.6,11.6
+houston,40085,TRUE POWER,verified,Fixed,500,12.882,12.9,12.9,12.9,12.9
+houston,40085,TRUE POWER,verified,Fixed,1000,12.391,12.4,12.4,12.4,12.4
+houston,40085,TRUE POWER,verified,Fixed,2000,12.145999999999999,12.1,12.1,12.1,12.1
+houston,40087,TRUE POWER,verified,Fixed,500,13.262000000000002,13.3,13.3,13.3,13.3
+houston,40087,TRUE POWER,verified,Fixed,1000,12.770999999999999,12.8,12.8,12.8,12.8
+houston,40087,TRUE POWER,verified,Fixed,2000,12.526000000000002,12.5,12.5,12.5,12.5
+houston,36599,TXU ENERGY,verified,Fixed,500,15.431999999999999,15.4,15.4,15.4,15.4
+houston,36599,TXU ENERGY,verified,Fixed,1000,13.946,13.9,13.9,13.9,13.9
+houston,36599,TXU ENERGY,verified,Fixed,2000,13.203499999999998,13.2,13.2,13.2,13.2
+houston,35928,VARSITY ENERGY LLC,verified,Fixed,500,12.542,12.5,12.5,12.5,12.5
+houston,35928,VARSITY ENERGY LLC,verified,Fixed,1000,12.051,12.1,12.1,12.1,12.1
+houston,35928,VARSITY ENERGY LLC,verified,Fixed,2000,11.806,11.8,11.8,11.8,11.8
+houston,38015,VARSITY ENERGY LLC,verified,Fixed,500,13.041999999999998,13.0,13,13.0,13
+houston,38015,VARSITY ENERGY LLC,verified,Fixed,1000,12.551000000000002,12.6,12.6,12.6,12.6
+houston,38015,VARSITY ENERGY LLC,verified,Fixed,2000,12.306000000000001,12.3,12.3,12.3,12.3
+houston,38991,Veteran Energy,verified,Fixed,500,12.736,12.7,12.7,12.7,12.7
+houston,38991,Veteran Energy,verified,Fixed,1000,12.245000000000001,12.2,12.2,12.2,12.2
+houston,38991,Veteran Energy,verified,Fixed,2000,12.0,12.0,12,12.0,12
+houston,36630,Veteran Energy,verified,Fixed,500,12.462000000000002,12.5,12.5,12.5,12.5
+houston,36630,Veteran Energy,verified,Fixed,1000,11.973,12.0,12,12.0,12
+houston,36630,Veteran Energy,verified,Fixed,2000,11.728,11.7,11.7,11.7,11.7
+dallas,40063,Abundance Energy,verified,Fixed,500,13.340000000000002,13.3,13.3,13.3,13.3
+dallas,40063,Abundance Energy,verified,Fixed,1000,12.933,12.9,12.9,12.9,12.9
+dallas,40063,Abundance Energy,verified,Fixed,2000,12.7305,12.7,12.7,12.7,12.7
+dallas,40061,Abundance Energy,verified,Fixed,500,12.21,12.2,12.2,12.2,12.2
+dallas,40061,Abundance Energy,verified,Fixed,1000,11.802999999999999,11.8,11.8,11.8,11.8
+dallas,40061,Abundance Energy,verified,Fixed,2000,11.6005,11.6,11.6,11.6,11.6
+dallas,40065,Abundance Energy,verified,Fixed,500,13.94,13.9,13.9,13.9,13.9
+dallas,40065,Abundance Energy,verified,Fixed,1000,13.033,13.0,13,13.0,13
+dallas,40065,Abundance Energy,verified,Fixed,2000,12.5805,12.6,12.6,12.6,12.6
+dallas,40067,Abundance Energy,verified,Fixed,500,14.44,14.4,14.4,14.4,14.4
+dallas,40067,Abundance Energy,verified,Fixed,1000,13.533000000000001,13.5,13.5,13.5,13.5
+dallas,40067,Abundance Energy,verified,Fixed,2000,13.0805,13.1,13.1,13.1,13.1
+dallas,40069,Abundance Energy,verified,Fixed,500,14.82,14.8,14.8,14.8,14.8
+dallas,40069,Abundance Energy,verified,Fixed,1000,13.913,13.9,13.9,13.9,13.9
+dallas,40069,Abundance Energy,verified,Fixed,2000,13.4605,13.5,13.5,13.5,13.5
+dallas,34636,AE TEXAS,verified,Fixed,500,14.77,14.8,14.8,14.8,14.8
+dallas,34636,AE TEXAS,verified,Fixed,1000,14.363000000000001,14.4,14.4,14.4,14.4
+dallas,34636,AE TEXAS,verified,Fixed,2000,14.160499999999999,14.2,14.2,14.2,14.2
+dallas,35658,AE TEXAS,verified,Fixed,500,12.47,12.5,12.5,12.5,12.5
+dallas,35658,AE TEXAS,verified,Fixed,1000,12.063,12.1,12.1,12.1,12.1
+dallas,35658,AE TEXAS,verified,Fixed,2000,11.8605,11.9,11.9,11.9,11.9
+dallas,22141,AMIGO ENERGY,verified,Fixed,500,10.912,10.9,10.9,10.9,10.9
+dallas,22141,AMIGO ENERGY,verified,Fixed,1000,10.09,10.1,10.1,10.1,10.1
+dallas,22141,AMIGO ENERGY,verified,Fixed,2000,9.6785,9.7,9.7,9.7,9.7
+dallas,17326,AMIGO ENERGY,mismatch,Fixed,500,8.512,8.5,10.9,10.9,10.9
+dallas,17326,AMIGO ENERGY,mismatch,Fixed,1000,7.690000000000001,7.7,10.1,10.1,10.1
+dallas,17326,AMIGO ENERGY,mismatch,Fixed,2000,7.2785,7.3,9.7,9.7,9.7
+dallas,33631,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,19.106,19.1,19.1,,19.1
+dallas,33631,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,6.2,6.2,6.2,,6.2
+dallas,33631,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,12.2475,12.2,12.2,,12.2
+dallas,33364,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,19.106,19.1,19.1,,19.1
+dallas,33364,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,6.2,6.2,6.2,,6.2
+dallas,33364,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,12.2475,12.2,12.2,,12.2
+dallas,33453,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,13.406,13.4,13.4,,13.4
+dallas,33453,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,13.0,13.0,13,,13
+dallas,33453,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,12.797500000000001,12.8,12.8,,12.8
+dallas,33210,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,13.106000000000002,13.1,13.1,,13.3
+dallas,33210,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,12.7,12.7,12.7,,12.9
+dallas,33210,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,12.497499999999999,12.5,12.5,,12.7
+dallas,33352,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,500,13.905999999999999,13.9,13.9,,13.9
+dallas,33352,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,1000,13.5,13.5,13.5,,13.5
+dallas,33352,AP GAS & ELECTRIC (TX) LLC,verified,Fixed,2000,13.297499999999998,13.3,13.3,,13.3
+dallas,36186,Atlantex Power,verified,Fixed,500,16.77,16.8,16.8,16.8,16.8
+dallas,36186,Atlantex Power,verified,Fixed,1000,16.363,16.4,16.4,16.4,16.4
+dallas,36186,Atlantex Power,verified,Fixed,2000,16.1605,16.2,16.2,16.2,16.2
+dallas,36180,Atlantex Power,verified,Fixed,500,14.469999999999999,14.5,14.5,14.5,14.5
+dallas,36180,Atlantex Power,verified,Fixed,1000,14.063,14.1,14.1,14.1,14.1
+dallas,36180,Atlantex Power,verified,Fixed,2000,13.860499999999998,13.9,13.9,13.9,13.9
+dallas,29439,BKV Energy,verified,Fixed,500,14.033999999999999,14.0,14,14.0,14
+dallas,29439,BKV Energy,verified,Fixed,1000,13.627,13.6,13.6,13.6,13.6
+dallas,29439,BKV Energy,verified,Fixed,2000,13.424,13.4,13.4,13.4,13.4
+dallas,34683,BKV Energy,verified,Fixed,500,14.05,14.1,14,14.0,14
+dallas,34683,BKV Energy,verified,Fixed,1000,13.642999999999999,13.6,13.6,13.6,13.6
+dallas,34683,BKV Energy,verified,Fixed,2000,13.440000000000001,13.4,13.4,13.4,13.4
+dallas,34783,BKV Energy,verified,Fixed,500,14.066,14.1,14.1,14.1,14.1
+dallas,34783,BKV Energy,verified,Fixed,1000,13.659000000000002,13.7,13.7,13.7,13.7
+dallas,34783,BKV Energy,verified,Fixed,2000,13.456000000000001,13.5,13.5,13.5,13.5
+dallas,29443,BKV Energy,verified,Fixed,500,14.498,14.5,14.5,14.5,14.5
+dallas,29443,BKV Energy,verified,Fixed,1000,14.091999999999999,14.1,14.1,14.1,14.1
+dallas,29443,BKV Energy,verified,Fixed,2000,13.889,13.9,13.9,13.9,13.9
+dallas,35902,BKV Energy,verified,Fixed,500,12.902000000000003,12.9,12.9,12.9,12.9
+dallas,35902,BKV Energy,verified,Fixed,1000,12.495999999999999,12.5,12.5,12.5,12.5
+dallas,35902,BKV Energy,verified,Fixed,2000,12.293000000000001,12.3,12.3,12.3,12.3
+dallas,34399,Budget Power,verified,Fixed,500,12.55,12.6,12.6,12.6,12.6
+dallas,34399,Budget Power,verified,Fixed,1000,12.143999999999998,12.1,12.1,12.1,12.1
+dallas,34399,Budget Power,verified,Fixed,2000,11.941500000000001,11.9,11.9,11.9,11.9
+dallas,34396,Budget Power,verified,Fixed,500,12.55,12.6,12.6,12.6,12.6
+dallas,34396,Budget Power,verified,Fixed,1000,12.143999999999998,12.1,12.1,12.1,12.1
+dallas,34396,Budget Power,verified,Fixed,2000,11.941500000000001,11.9,11.9,11.9,11.9
+dallas,34398,Budget Power,verified,Fixed,500,13.144,13.1,13.1,13.1,13.1
+dallas,34398,Budget Power,verified,Fixed,1000,12.737000000000002,12.7,12.7,12.7,12.7
+dallas,34398,Budget Power,verified,Fixed,2000,12.534500000000001,12.5,12.5,12.5,12.5
+dallas,34397,Budget Power,verified,Fixed,500,13.444,13.4,13.4,13.4,13.4
+dallas,34397,Budget Power,verified,Fixed,1000,13.037,13.0,13,13.0,13
+dallas,34397,Budget Power,verified,Fixed,2000,12.834499999999998,12.8,12.8,12.8,12.8
+dallas,36373,Budget Power,verified,Fixed,500,19.142,19.1,19.1,19.1,19.1
+dallas,36373,Budget Power,verified,Fixed,1000,6.236,6.2,6.2,6.2,6.2
+dallas,36373,Budget Power,verified,Fixed,2000,12.2825,12.3,12.3,12.3,12.3
+dallas,16515,CHAMPION ENERGY SERVICES LLC,verified,Fixed,500,14.38,14.4,14.4,14.4,14.4
+dallas,16515,CHAMPION ENERGY SERVICES LLC,verified,Fixed,1000,13.972999999999999,14.0,14,14.0,14
+dallas,16515,CHAMPION ENERGY SERVICES LLC,verified,Fixed,2000,13.770500000000002,13.8,13.8,13.8,13.8
+dallas,16517,CHAMPION ENERGY SERVICES LLC,verified,Fixed,500,15.480000000000002,15.5,15.5,15.5,15.5
+dallas,16517,CHAMPION ENERGY SERVICES LLC,verified,Fixed,1000,15.073,15.1,15.1,15.1,15.1
+dallas,16517,CHAMPION ENERGY SERVICES LLC,verified,Fixed,2000,14.8705,14.9,14.9,14.9,14.9
+dallas,34727,CHARIOT ENERGY,verified,Fixed,500,13.628000000000002,13.6,13.6,13.6,13.6
+dallas,34727,CHARIOT ENERGY,verified,Fixed,1000,12.226999999999999,12.2,12.2,12.2,12.2
+dallas,34727,CHARIOT ENERGY,verified,Fixed,2000,11.5265,11.5,11.5,11.5,11.5
+dallas,35755,CHARIOT ENERGY,verified,Fixed,500,12.931999999999999,12.9,12.9,12.9,12.9
+dallas,35755,CHARIOT ENERGY,verified,Fixed,1000,11.530999999999999,11.5,11.5,11.5,11.5
+dallas,35755,CHARIOT ENERGY,verified,Fixed,2000,10.831,10.8,10.8,10.8,10.8
+dallas,21694,CHARIOT ENERGY,verified,Fixed,500,13.55,13.6,13.5,13.5,13.5
+dallas,21694,CHARIOT ENERGY,verified,Fixed,1000,13.143000000000002,13.1,13.1,13.1,13.1
+dallas,21694,CHARIOT ENERGY,verified,Fixed,2000,12.9405,12.9,12.9,12.9,12.9
+dallas,21502,CHARIOT ENERGY,verified,Fixed,500,13.950000000000001,14.0,13.9,13.9,13.9
+dallas,21502,CHARIOT ENERGY,verified,Fixed,1000,13.543,13.5,13.5,13.5,13.5
+dallas,21502,CHARIOT ENERGY,verified,Fixed,2000,13.340499999999999,13.3,13.3,13.3,13.3
+dallas,24982,CHARIOT ENERGY,verified,Variable,500,17.849999999999998,17.8,17.8,17.8,17.8
+dallas,24982,CHARIOT ENERGY,verified,Variable,1000,17.443,17.4,17.4,17.4,17.4
+dallas,24982,CHARIOT ENERGY,verified,Variable,2000,17.2405,17.2,17.2,17.2,17.2
+dallas,36119,CHARIOT ENERGY,verified,Fixed,500,19.950000000000003,20.0,19.9,19.9,19.9
+dallas,36119,CHARIOT ENERGY,verified,Fixed,1000,7.043000000000001,7.0,7,7.0,7
+dallas,36119,CHARIOT ENERGY,verified,Fixed,2000,13.090499999999999,13.1,13.1,13.1,13.1
+dallas,18367,CIRRO ENERGY,verified,Fixed,500,13.558,13.6,13.6,13.6,13.6
+dallas,18367,CIRRO ENERGY,verified,Fixed,1000,13.153,13.2,13.2,13.2,13.2
+dallas,18367,CIRRO ENERGY,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+dallas,39418,CIRRO ENERGY,verified,Fixed,500,13.458,13.5,13.5,13.5,13.5
+dallas,39418,CIRRO ENERGY,verified,Fixed,1000,13.053,13.1,13.1,13.1,13.1
+dallas,39418,CIRRO ENERGY,verified,Fixed,2000,12.85,12.9,12.8,12.8,12.8
+dallas,17380,CIRRO ENERGY,verified,Fixed,500,13.558,13.6,13.6,13.6,13.6
+dallas,17380,CIRRO ENERGY,verified,Fixed,1000,13.153,13.2,13.2,13.2,13.2
+dallas,17380,CIRRO ENERGY,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+dallas,18366,CIRRO ENERGY,verified,Fixed,500,13.858,13.9,13.9,13.9,13.9
+dallas,18366,CIRRO ENERGY,verified,Fixed,1000,13.453000000000001,13.5,13.5,13.5,13.5
+dallas,18366,CIRRO ENERGY,verified,Fixed,2000,13.25,13.3,13.2,13.2,13.2
+dallas,39661,CIRRO ENERGY,verified,Fixed,500,12.758,12.8,12.8,12.8,12.8
+dallas,39661,CIRRO ENERGY,verified,Fixed,1000,12.353,12.4,12.4,12.4,12.4
+dallas,39661,CIRRO ENERGY,verified,Fixed,2000,12.15,12.2,12.1,12.1,12.1
+dallas,27829,CleanSky Energy,verified,Fixed,500,13.68,13.7,13.7,13.7,13.7
+dallas,27829,CleanSky Energy,verified,Fixed,1000,13.272999999999998,13.3,13.3,13.3,13.3
+dallas,27829,CleanSky Energy,verified,Fixed,2000,13.070500000000001,13.1,13.1,13.1,13.1
+dallas,27831,CleanSky Energy,verified,Fixed,500,14.08,14.1,14.1,14.1,14.1
+dallas,27831,CleanSky Energy,verified,Fixed,1000,13.672999999999998,13.7,13.7,13.7,13.7
+dallas,27831,CleanSky Energy,verified,Fixed,2000,13.470500000000001,13.5,13.5,13.5,13.5
+dallas,38164,CleanSky Energy,verified,Fixed,500,13.38,13.4,13.4,13.4,13.4
+dallas,38164,CleanSky Energy,verified,Fixed,1000,12.972999999999999,13.0,13,13.0,13
+dallas,38164,CleanSky Energy,verified,Fixed,2000,12.770499999999998,12.8,12.8,12.8,12.8
+dallas,35775,Companion Energy,verified,Fixed,500,12.75,12.8,12.7,12.7,12.7
+dallas,35775,Companion Energy,verified,Fixed,1000,12.343000000000002,12.3,12.3,12.3,12.3
+dallas,35775,Companion Energy,verified,Fixed,2000,12.1405,12.1,12.1,12.1,12.1
+dallas,35942,Companion Energy,verified,Fixed,500,11.450000000000001,11.5,11.4,11.4,11.4
+dallas,35942,Companion Energy,verified,Fixed,1000,11.043,11.0,11,11.0,11
+dallas,35942,Companion Energy,verified,Fixed,2000,10.8405,10.8,10.8,10.8,10.8
+dallas,37960,Companion Energy,verified,Fixed,500,10.549999999999999,10.5,10.5,10.5,10.5
+dallas,37960,Companion Energy,verified,Fixed,1000,10.143,10.1,10.1,10.1,10.1
+dallas,37960,Companion Energy,verified,Fixed,2000,9.9405,9.9,9.9,9.9,9.9
+dallas,18418,CONSTELLATION NEWENERGY INC,verified,Fixed,500,19.7,19.7,19.7,19.7,19.7
+dallas,18418,CONSTELLATION NEWENERGY INC,verified,Fixed,1000,15.793000000000001,15.8,15.8,15.8,15.8
+dallas,18418,CONSTELLATION NEWENERGY INC,verified,Fixed,2000,16.5905,16.6,16.6,16.6,16.6
+dallas,36172,CONSTELLATION NEWENERGY INC,verified,Fixed,500,17.9,17.9,17.9,17.9,17.9
+dallas,36172,CONSTELLATION NEWENERGY INC,verified,Fixed,1000,13.993,14.0,14,14.0,14
+dallas,36172,CONSTELLATION NEWENERGY INC,verified,Fixed,2000,14.790500000000002,14.8,14.8,14.8,14.8
+dallas,26358,CONSTELLATION NEWENERGY INC,verified,Fixed,500,13.5,13.5,13.5,13.5,13.5
+dallas,26358,CONSTELLATION NEWENERGY INC,verified,Fixed,1000,13.093000000000002,13.1,13.1,13.1,13.1
+dallas,26358,CONSTELLATION NEWENERGY INC,verified,Fixed,2000,12.8905,12.9,12.9,12.9,12.9
+dallas,27787,DIRECT ENERGY,verified,Fixed,500,14.502,14.5,14.5,14.5,14.5
+dallas,27787,DIRECT ENERGY,verified,Fixed,1000,13.600000000000001,13.6,13.6,13.6,13.6
+dallas,27787,DIRECT ENERGY,verified,Fixed,2000,13.15,13.2,13.1,13.1,13.1
+dallas,38506,DIRECT ENERGY,verified,Fixed,500,14.502,14.5,14.5,14.5,14.5
+dallas,38506,DIRECT ENERGY,verified,Fixed,1000,13.600000000000001,13.6,13.6,13.6,13.6
+dallas,38506,DIRECT ENERGY,verified,Fixed,2000,13.15,13.2,13.1,13.1,13.1
+dallas,26031,DIRECT ENERGY,verified,Fixed,500,14.502,14.5,14.5,14.5,14.5
+dallas,26031,DIRECT ENERGY,verified,Fixed,1000,13.600000000000001,13.6,13.6,13.6,13.6
+dallas,26031,DIRECT ENERGY,verified,Fixed,2000,13.15,13.2,13.1,13.1,13.1
+dallas,26874,DIRECT ENERGY,verified,Fixed,500,14.802000000000001,14.8,14.8,14.8,14.8
+dallas,26874,DIRECT ENERGY,verified,Fixed,1000,13.900000000000002,13.9,13.9,13.9,13.9
+dallas,26874,DIRECT ENERGY,verified,Fixed,2000,13.450000000000001,13.5,13.4,13.4,13.4
+dallas,39570,DIRECT ENERGY,verified,Fixed,500,13.702,13.7,13.7,13.7,13.7
+dallas,39570,DIRECT ENERGY,verified,Fixed,1000,12.8,12.8,12.8,12.8,12.8
+dallas,39570,DIRECT ENERGY,verified,Fixed,2000,12.35,12.4,12.3,12.3,12.3
+dallas,21516,Discount Power,verified,Fixed,500,13.558,13.6,13.6,13.6,13.6
+dallas,21516,Discount Power,verified,Fixed,1000,13.153,13.2,13.2,13.2,13.2
+dallas,21516,Discount Power,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+dallas,39466,Discount Power,verified,Fixed,500,13.458,13.5,13.5,13.5,13.5
+dallas,39466,Discount Power,verified,Fixed,1000,13.053,13.1,13.1,13.1,13.1
+dallas,39466,Discount Power,verified,Fixed,2000,12.85,12.9,12.8,12.8,12.8
+dallas,16206,Discount Power,verified,Fixed,500,13.558,13.6,13.6,13.6,13.6
+dallas,16206,Discount Power,verified,Fixed,1000,13.153,13.2,13.2,13.2,13.2
+dallas,16206,Discount Power,verified,Fixed,2000,12.950000000000001,13.0,12.9,12.9,12.9
+dallas,21786,Discount Power,verified,Fixed,500,13.858,13.9,13.9,13.9,13.9
+dallas,21786,Discount Power,verified,Fixed,1000,13.453000000000001,13.5,13.5,13.5,13.5
+dallas,21786,Discount Power,verified,Fixed,2000,13.25,13.3,13.2,13.2,13.2
+dallas,39649,Discount Power,verified,Fixed,500,12.758,12.8,12.8,12.8,12.8
+dallas,39649,Discount Power,verified,Fixed,1000,12.353,12.4,12.4,12.4,12.4
+dallas,39649,Discount Power,verified,Fixed,2000,12.15,12.2,12.1,12.1,12.1
+dallas,34904,Energy Texas,verified,Fixed,500,11.956,12.0,12,12.0,12
+dallas,34904,Energy Texas,verified,Fixed,1000,12.049,12.0,12,12.0,12
+dallas,34904,Energy Texas,verified,Fixed,2000,12.0965,12.1,12.1,12.1,12.1
+dallas,34914,Energy Texas,verified,Fixed,500,13.556000000000001,13.6,13.6,13.6,13.6
+dallas,34914,Energy Texas,verified,Fixed,1000,13.649000000000001,13.6,13.6,13.6,13.6
+dallas,34914,Energy Texas,verified,Fixed,2000,13.6965,13.7,13.7,13.7,13.7
+dallas,38333,Energy Texas,verified,Fixed,500,10.956000000000001,11.0,11,11.0,11
+dallas,38333,Energy Texas,verified,Fixed,1000,11.049,11.0,11,11.0,11
+dallas,38333,Energy Texas,verified,Fixed,2000,11.0965,11.1,11.1,11.1,11.1
+dallas,34924,Energy Texas,verified,Fixed,500,14.456,14.5,14.5,14.5,14.5
+dallas,34924,Energy Texas,verified,Fixed,1000,14.549000000000001,14.5,14.5,14.5,14.5
+dallas,34924,Energy Texas,verified,Fixed,2000,14.5965,14.6,14.6,14.6,14.6
+dallas,38343,Energy Texas,verified,Fixed,500,10.856,10.9,10.9,10.9,10.9
+dallas,38343,Energy Texas,verified,Fixed,1000,10.949,10.9,10.9,10.9,10.9
+dallas,38343,Energy Texas,verified,Fixed,2000,10.996500000000001,11.0,11,11.0,11
+dallas,36618,Express Energy,verified,Fixed,500,20.006,20.0,20,20.0,20
+dallas,36618,Express Energy,verified,Fixed,1000,7.1,7.1,7.1,7.1,7.1
+dallas,36618,Express Energy,verified,Fixed,2000,13.147,13.1,13.1,13.1,13.1
+dallas,39519,Express Energy,verified,Fixed,500,20.006,20.0,20,20.0,20
+dallas,39519,Express Energy,verified,Fixed,1000,7.1,7.1,7.1,7.1,7.1
+dallas,39519,Express Energy,verified,Fixed,2000,13.147,13.1,13.1,13.1,13.1
+dallas,21211,Express Energy,verified,Fixed,500,12.509999999999998,12.5,12.5,12.5,12.5
+dallas,21211,Express Energy,verified,Fixed,1000,12.103,12.1,12.1,12.1,12.1
+dallas,21211,Express Energy,verified,Fixed,2000,11.899999999999999,11.9,11.9,11.9,11.9
+dallas,38982,Express Energy,verified,Fixed,500,12.709999999999999,12.7,12.7,12.7,12.7
+dallas,38982,Express Energy,verified,Fixed,1000,12.303,12.3,12.3,12.3,12.3
+dallas,38982,Express Energy,verified,Fixed,2000,12.1,12.1,12.1,12.1,12.1
+dallas,35882,FRONTIER UTILITIES,verified,Fixed,500,12.75,12.8,12.7,12.7,12.7
+dallas,35882,FRONTIER UTILITIES,verified,Fixed,1000,12.343000000000002,12.3,12.3,12.3,12.3
+dallas,35882,FRONTIER UTILITIES,verified,Fixed,2000,12.1405,12.1,12.1,12.1,12.1
+dallas,37972,FRONTIER UTILITIES,verified,Fixed,500,10.549999999999999,10.5,10.5,10.5,10.5
+dallas,37972,FRONTIER UTILITIES,verified,Fixed,1000,10.143,10.1,10.1,10.1,10.1
+dallas,37972,FRONTIER UTILITIES,verified,Fixed,2000,9.9405,9.9,9.9,9.9,9.9
+dallas,35895,FRONTIER UTILITIES,verified,Fixed,500,11.450000000000001,11.5,11.4,11.4,11.4
+dallas,35895,FRONTIER UTILITIES,verified,Fixed,1000,11.043,11.0,11,11.0,11
+dallas,35895,FRONTIER UTILITIES,verified,Fixed,2000,10.8405,10.8,10.8,10.8,10.8
+dallas,39910,GEXA ENERGY,verified,Fixed,500,19.25,19.3,19.2,19.2,19.2
+dallas,39910,GEXA ENERGY,verified,Fixed,1000,6.343,6.3,6.3,6.3,6.3
+dallas,39910,GEXA ENERGY,verified,Fixed,2000,12.3905,12.4,12.4,12.4,12.4
+dallas,31714,GEXA ENERGY,verified,Fixed,500,12.75,12.8,12.7,12.7,12.7
+dallas,31714,GEXA ENERGY,verified,Fixed,1000,12.343000000000002,12.3,12.3,12.3,12.3
+dallas,31714,GEXA ENERGY,verified,Fixed,2000,12.1405,12.1,12.1,12.1,12.1
+dallas,28046,GEXA ENERGY,verified,Fixed,500,10.549999999999999,10.5,10.5,10.5,10.5
+dallas,28046,GEXA ENERGY,verified,Fixed,1000,10.143,10.1,10.1,10.1,10.1
+dallas,28046,GEXA ENERGY,verified,Fixed,2000,9.9405,9.9,9.9,9.9,9.9
+dallas,35918,GEXA ENERGY,verified,Fixed,500,11.450000000000001,11.5,11.4,11.4,11.4
+dallas,35918,GEXA ENERGY,verified,Fixed,1000,11.043,11.0,11,11.0,11
+dallas,35918,GEXA ENERGY,verified,Fixed,2000,10.8405,10.8,10.8,10.8,10.8
+dallas,33934,INFUSE ENERGY,verified,Fixed,500,13.682,13.7,13.7,13.7,13.7
+dallas,33934,INFUSE ENERGY,verified,Fixed,1000,13.075999999999999,13.1,13.1,13.1,13.1
+dallas,33934,INFUSE ENERGY,verified,Fixed,2000,12.773499999999999,12.8,12.8,12.8,12.8
+dallas,34026,INFUSE ENERGY,verified,Fixed,500,14.27,14.3,14.3,14.3,14.3
+dallas,34026,INFUSE ENERGY,verified,Fixed,1000,13.663999999999998,13.7,13.7,13.7,13.7
+dallas,34026,INFUSE ENERGY,verified,Fixed,2000,13.361500000000001,13.4,13.4,13.4,13.4
+dallas,33814,INFUSE ENERGY,verified,Fixed,500,13.28,13.3,13.3,13.3,13.3
+dallas,33814,INFUSE ENERGY,verified,Fixed,1000,12.674,12.7,12.7,12.7,12.7
+dallas,33814,INFUSE ENERGY,verified,Fixed,2000,12.371500000000001,12.4,12.4,12.4,12.4
+dallas,34109,INFUSE ENERGY,verified,Fixed,500,14.62,14.6,14.6,14.6,14.6
+dallas,34109,INFUSE ENERGY,verified,Fixed,1000,14.014,14.0,14,14.0,14
+dallas,34109,INFUSE ENERGY,verified,Fixed,2000,13.711500000000001,13.7,13.7,13.7,13.7
+dallas,33854,INFUSE ENERGY,verified,Fixed,500,13.102,13.1,13.1,13.1,13.1
+dallas,33854,INFUSE ENERGY,verified,Fixed,1000,12.495999999999999,12.5,12.5,12.5,12.5
+dallas,33854,INFUSE ENERGY,verified,Fixed,2000,12.1935,12.2,12.2,12.2,12.2
+dallas,33784,INFUSE ENERGY,verified,Variable,500,11.434,11.4,11.4,11.4,11.4
+dallas,33784,INFUSE ENERGY,verified,Variable,1000,10.828,10.8,10.8,10.8,10.8
+dallas,33784,INFUSE ENERGY,verified,Variable,2000,10.525500000000001,10.5,10.5,10.5,10.5
+dallas,33789,INFUSE ENERGY,verified,Variable,500,11.526,11.5,11.5,11.5,11.5
+dallas,33789,INFUSE ENERGY,verified,Variable,1000,10.918999999999999,10.9,10.9,10.9,10.9
+dallas,33789,INFUSE ENERGY,verified,Variable,2000,10.6165,10.6,10.6,10.6,10.6
+dallas,33794,INFUSE ENERGY,verified,Variable,500,11.826,11.8,11.8,11.8,11.8
+dallas,33794,INFUSE ENERGY,verified,Variable,1000,10.918999999999999,10.9,10.9,10.9,10.9
+dallas,33794,INFUSE ENERGY,verified,Variable,2000,10.4665,10.5,10.5,10.5,10.5
+dallas,33799,INFUSE ENERGY,verified,Variable,500,11.734,11.7,11.7,11.7,11.7
+dallas,33799,INFUSE ENERGY,verified,Variable,1000,10.828,10.8,10.8,10.8,10.8
+dallas,33799,INFUSE ENERGY,verified,Variable,2000,10.3755,10.4,10.4,10.4,10.4
+dallas,33606,JUST ENERGY,verified,Fixed,500,15.880000000000003,15.9,15.9,15.9,15.9
+dallas,33606,JUST ENERGY,verified,Fixed,1000,15.472999999999997,15.5,15.5,15.5,15.5
+dallas,33606,JUST ENERGY,verified,Fixed,2000,15.2705,15.3,15.3,15.3,15.3
+dallas,24636,JUST ENERGY,mismatch,Fixed,500,7.390000000000001,7.4,10.8,10.8,10.8
+dallas,24636,JUST ENERGY,mismatch,Fixed,1000,6.5680000000000005,6.6,10,10.0,10
+dallas,24636,JUST ENERGY,mismatch,Fixed,2000,6.156499999999999,6.2,9.6,9.6,9.6
+dallas,17283,JUST ENERGY,verified,Fixed,500,10.812000000000001,10.8,10.8,10.8,10.8
+dallas,17283,JUST ENERGY,verified,Fixed,1000,9.99,10.0,10,10.0,10
+dallas,17283,JUST ENERGY,verified,Fixed,2000,9.5785,9.6,9.6,9.6,9.6
+dallas,31423,NEC Co-op Energy,verified,Variable,500,16.36,16.4,16.4,16.4,16.4
+dallas,31423,NEC Co-op Energy,verified,Variable,1000,15.203,15.2,15.2,15.2,15.2
+dallas,31423,NEC Co-op Energy,verified,Variable,2000,14.625499999999999,14.6,14.6,14.6,14.6
+dallas,31355,Octopus Energy,verified,Fixed,500,12.094,12.1,12.1,12.1,12.1
+dallas,31355,Octopus Energy,verified,Fixed,1000,12.188,12.2,12.2,12.2,12.2
+dallas,31355,Octopus Energy,verified,Fixed,2000,12.234499999999999,12.2,12.2,12.2,12.2
+dallas,35727,Octopus Energy,verified,Fixed,500,12.128,12.1,12.1,12.1,12.1
+dallas,35727,Octopus Energy,verified,Fixed,1000,12.222,12.2,12.2,12.2,12.2
+dallas,35727,Octopus Energy,verified,Fixed,2000,12.269,12.3,12.3,12.3,12.3
+dallas,35740,Octopus Energy,verified,Fixed,500,13.613999999999999,13.6,13.6,13.6,13.6
+dallas,35740,Octopus Energy,verified,Fixed,1000,13.708,13.7,13.7,13.7,13.7
+dallas,35740,Octopus Energy,verified,Fixed,2000,13.755,13.8,13.8,13.8,13.8
+dallas,35861,Octopus Energy,mismatch,Fixed,500,12.16,12.2,11.2,11.2,11.2
+dallas,35861,Octopus Energy,mismatch,Fixed,1000,11.754000000000001,11.8,11.3,11.3,11.3
+dallas,35861,Octopus Energy,mismatch,Fixed,2000,11.551,11.6,11.3,11.3,11.3
+dallas,37292,Octopus Energy,verified,Fixed,500,11.32,11.3,11.3,11.3,11.3
+dallas,37292,Octopus Energy,verified,Fixed,1000,11.414,11.4,11.4,11.4,11.4
+dallas,37292,Octopus Energy,verified,Fixed,2000,11.461,11.5,11.5,11.5,11.5
+dallas,31825,PAYLESS POWER,verified,Fixed,500,15.180000000000001,15.2,15.2,15.2,15.2
+dallas,31825,PAYLESS POWER,verified,Fixed,1000,14.773,14.8,14.8,14.8,14.8
+dallas,31825,PAYLESS POWER,verified,Fixed,2000,14.570500000000001,14.6,14.6,14.6,14.6
+dallas,20187,PAYLESS POWER,verified,Fixed,500,17.68,17.7,17.7,17.7,17.7
+dallas,20187,PAYLESS POWER,verified,Fixed,1000,17.273,17.3,17.3,17.3,17.3
+dallas,20187,PAYLESS POWER,verified,Fixed,2000,17.070500000000003,17.1,17.1,17.1,17.1
+dallas,31829,PAYLESS POWER,verified,Fixed,500,12.079999999999998,12.1,12.1,12.1,12.1
+dallas,31829,PAYLESS POWER,verified,Fixed,1000,11.673,11.7,11.7,11.7,11.7
+dallas,31829,PAYLESS POWER,verified,Fixed,2000,11.4705,11.5,11.5,11.5,11.5
+dallas,31827,PAYLESS POWER,verified,Fixed,500,14.780000000000001,14.8,14.8,14.8,14.8
+dallas,31827,PAYLESS POWER,verified,Fixed,1000,14.373,14.4,14.4,14.4,14.4
+dallas,31827,PAYLESS POWER,verified,Fixed,2000,14.170500000000002,14.2,14.2,14.2,14.2
+dallas,20186,PAYLESS POWER,verified,Fixed,500,17.28,17.3,17.3,17.3,17.3
+dallas,20186,PAYLESS POWER,verified,Fixed,1000,16.872999999999998,16.9,16.9,16.9,16.9
+dallas,20186,PAYLESS POWER,verified,Fixed,2000,16.6705,16.7,16.7,16.7,16.7
+dallas,33671,PRONTO POWER,mismatch,Variable,500,17.0,17.0,17,,18.5
+dallas,33671,PRONTO POWER,mismatch,Variable,1000,17.0,17.0,18.6,,16.9
+dallas,33671,PRONTO POWER,mismatch,Variable,2000,17.0,17.0,17,,16.1
+dallas,36762,PRONTO POWER,mismatch,Fixed,500,18.94,18.9,18.2,,18.1
+dallas,36762,PRONTO POWER,mismatch,Fixed,1000,17.77,17.8,16.6,,16.5
+dallas,36762,PRONTO POWER,mismatch,Fixed,2000,17.185,17.2,15.8,,15.7
+dallas,36329,PRONTO POWER,verified,Variable,500,20.97,21.0,21,18.63,22.2
+dallas,36329,PRONTO POWER,verified,Variable,1000,19.8,19.8,19.8,21.0,21
+dallas,36329,PRONTO POWER,verified,Variable,2000,19.215,19.2,19.2,19.8,20.4
+dallas,29287,Ranchero Power,verified,Variable,500,10.85,10.9,10.9,,10.9
+dallas,29287,Ranchero Power,verified,Variable,1000,9.950000000000001,10.0,9.9,,9.9
+dallas,29287,Ranchero Power,verified,Variable,2000,9.498999999999999,9.5,9.5,,9.5
+dallas,29272,Ranchero Power,verified,Fixed,500,12.897999999999998,12.9,12.9,,12.9
+dallas,29272,Ranchero Power,verified,Fixed,1000,11.997,12.0,12,,12
+dallas,29272,Ranchero Power,verified,Fixed,2000,11.5465,11.5,11.5,,11.5
+dallas,29230,Ranchero Power,verified,Fixed,500,16.676,16.7,16.7,,16.7
+dallas,29230,Ranchero Power,verified,Fixed,1000,15.775,15.8,15.8,,15.8
+dallas,29230,Ranchero Power,verified,Fixed,2000,15.324000000000002,15.3,15.3,,15.3
+dallas,29265,Ranchero Power,verified,Fixed,500,12.402,12.4,12.4,,12.4
+dallas,29265,Ranchero Power,verified,Fixed,1000,11.5,11.5,11.5,,11.5
+dallas,29265,Ranchero Power,verified,Fixed,2000,11.049500000000002,11.0,11,,11
+dallas,29277,Ranchero Power,verified,Fixed,500,13.324,13.3,13.3,,13.3
+dallas,29277,Ranchero Power,verified,Fixed,1000,12.423,12.4,12.4,,12.4
+dallas,29277,Ranchero Power,verified,Fixed,2000,11.9725,12.0,12,,12
+dallas,29282,Ranchero Power,verified,Fixed,500,15.225999999999997,15.2,15.2,,15.2
+dallas,29282,Ranchero Power,verified,Fixed,1000,14.325,14.3,14.3,,14.3
+dallas,29282,Ranchero Power,verified,Fixed,2000,13.874,13.9,13.9,,13.9
+dallas,25238,RELIANT,verified,Fixed,500,14.508000000000001,14.5,14.5,14.5,14.5
+dallas,25238,RELIANT,verified,Fixed,1000,13.603000000000002,13.6,13.6,13.6,13.6
+dallas,25238,RELIANT,verified,Fixed,2000,13.15,13.2,13.1,13.1,13.1
+dallas,38518,RELIANT,verified,Fixed,500,14.508000000000001,14.5,14.5,14.5,14.5
+dallas,38518,RELIANT,verified,Fixed,1000,13.603000000000002,13.6,13.6,13.6,13.6
+dallas,38518,RELIANT,verified,Fixed,2000,13.15,13.2,13.1,13.1,13.1
+dallas,28114,RELIANT,verified,Fixed,500,14.508000000000001,14.5,14.5,14.5,14.5
+dallas,28114,RELIANT,verified,Fixed,1000,13.603000000000002,13.6,13.6,13.6,13.6
+dallas,28114,RELIANT,verified,Fixed,2000,13.15,13.2,13.1,13.1,13.1
+dallas,24818,RELIANT,verified,Fixed,500,14.808000000000002,14.8,14.8,14.8,14.8
+dallas,24818,RELIANT,verified,Fixed,1000,13.903000000000002,13.9,13.9,13.9,13.9
+dallas,24818,RELIANT,verified,Fixed,2000,13.450000000000001,13.5,13.4,13.4,13.4
+dallas,39574,RELIANT,verified,Fixed,500,13.708,13.7,13.7,13.7,13.7
+dallas,39574,RELIANT,verified,Fixed,1000,12.803,12.8,12.8,12.8,12.8
+dallas,39574,RELIANT,verified,Fixed,2000,12.35,12.4,12.3,12.3,12.3
+dallas,31144,REVOLUTION ENERGY LLC,verified,Variable,500,11.524,11.5,11.5,11.5,11.5
+dallas,31144,REVOLUTION ENERGY LLC,verified,Variable,1000,10.823,10.8,10.8,10.8,10.8
+dallas,31144,REVOLUTION ENERGY LLC,verified,Variable,2000,10.473,10.5,10.5,10.5,10.5
+dallas,31153,REVOLUTION ENERGY LLC,verified,Variable,500,11.616,11.6,11.6,11.6,11.6
+dallas,31153,REVOLUTION ENERGY LLC,verified,Variable,1000,10.914,10.9,10.9,10.9,10.9
+dallas,31153,REVOLUTION ENERGY LLC,verified,Variable,2000,10.564,10.6,10.6,10.6,10.6
+dallas,30390,REVOLUTION ENERGY LLC,verified,Fixed,500,13.882,13.9,13.9,13.9,13.9
+dallas,30390,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.075999999999999,13.1,13.1,13.1,13.1
+dallas,30390,REVOLUTION ENERGY LLC,verified,Fixed,2000,12.673499999999999,12.7,12.7,12.7,12.7
+dallas,30430,REVOLUTION ENERGY LLC,verified,Fixed,500,14.324,14.3,14.3,14.3,14.3
+dallas,30430,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.517999999999999,13.5,13.5,13.5,13.5
+dallas,30430,REVOLUTION ENERGY LLC,verified,Fixed,2000,13.115499999999999,13.1,13.1,13.1,13.1
+dallas,30509,REVOLUTION ENERGY LLC,verified,Fixed,500,14.469999999999999,14.5,14.5,14.5,14.5
+dallas,30509,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.663999999999998,13.7,13.7,13.7,13.7
+dallas,30509,REVOLUTION ENERGY LLC,verified,Fixed,2000,13.261500000000002,13.3,13.3,13.3,13.3
+dallas,30600,REVOLUTION ENERGY LLC,verified,Fixed,500,14.82,14.8,14.8,14.8,14.8
+dallas,30600,REVOLUTION ENERGY LLC,verified,Fixed,1000,14.014,14.0,14,14.0,14
+dallas,30600,REVOLUTION ENERGY LLC,verified,Fixed,2000,13.611500000000001,13.6,13.6,13.6,13.6
+dallas,30350,REVOLUTION ENERGY LLC,verified,Fixed,500,14.283999999999999,14.3,14.3,14.3,14.3
+dallas,30350,REVOLUTION ENERGY LLC,verified,Fixed,1000,13.477,13.5,13.5,13.5,13.5
+dallas,30350,REVOLUTION ENERGY LLC,verified,Fixed,2000,13.0745,13.1,13.1,13.1,13.1
+dallas,30173,REVOLUTION ENERGY LLC,verified,Variable,500,11.634,11.6,11.6,11.6,11.6
+dallas,30173,REVOLUTION ENERGY LLC,verified,Variable,1000,10.828,10.8,10.8,10.8,10.8
+dallas,30173,REVOLUTION ENERGY LLC,verified,Variable,2000,10.4255,10.4,10.4,10.4,10.4
+dallas,30183,REVOLUTION ENERGY LLC,verified,Variable,500,11.726,11.7,11.7,11.7,11.7
+dallas,30183,REVOLUTION ENERGY LLC,verified,Variable,1000,10.918999999999999,10.9,10.9,10.9,10.9
+dallas,30183,REVOLUTION ENERGY LLC,verified,Variable,2000,10.5165,10.5,10.5,10.5,10.5
+dallas,35061,RHYTHM,verified,Fixed,500,11.956,12.0,12,12.0,12
+dallas,35061,RHYTHM,verified,Fixed,1000,12.049,12.0,12,12.0,12
+dallas,35061,RHYTHM,verified,Fixed,2000,12.0965,12.1,12.1,12.1,12.1
+dallas,35815,RHYTHM,verified,Fixed,500,13.556000000000001,13.6,13.6,13.6,13.6
+dallas,35815,RHYTHM,verified,Fixed,1000,13.649000000000001,13.6,13.6,13.6,13.6
+dallas,35815,RHYTHM,verified,Fixed,2000,13.6965,13.7,13.7,13.7,13.7
+dallas,38313,RHYTHM,verified,Fixed,500,10.956000000000001,11.0,11,11.0,11
+dallas,38313,RHYTHM,verified,Fixed,1000,11.049,11.0,11,11.0,11
+dallas,38313,RHYTHM,verified,Fixed,2000,11.0965,11.1,11.1,11.1,11.1
+dallas,35820,RHYTHM,verified,Fixed,500,14.456,14.5,14.5,14.5,14.5
+dallas,35820,RHYTHM,verified,Fixed,1000,14.549000000000001,14.5,14.5,14.5,14.5
+dallas,35820,RHYTHM,verified,Fixed,2000,14.5965,14.6,14.6,14.6,14.6
+dallas,38323,RHYTHM,verified,Fixed,500,10.856,10.9,10.9,10.9,10.9
+dallas,38323,RHYTHM,verified,Fixed,1000,10.949,10.9,10.9,10.9,10.9
+dallas,38323,RHYTHM,verified,Fixed,2000,10.996500000000001,11.0,11,11.0,11
+dallas,36344,SMARTENERGY HOLDINGS LLC,verified,Fixed,500,15.272,15.3,15.3,15.3,15.3
+dallas,36344,SMARTENERGY HOLDINGS LLC,verified,Fixed,1000,14.371,14.4,14.4,14.4,14.4
+dallas,36344,SMARTENERGY HOLDINGS LLC,verified,Fixed,2000,13.920500000000002,13.9,13.9,13.9,13.9
+dallas,36345,SMARTENERGY HOLDINGS LLC,verified,Fixed,500,15.772,15.8,15.8,15.8,15.8
+dallas,36345,SMARTENERGY HOLDINGS LLC,verified,Fixed,1000,14.871,14.9,14.9,14.9,14.9
+dallas,36345,SMARTENERGY HOLDINGS LLC,verified,Fixed,2000,14.4205,14.4,14.4,14.4,14.4
+dallas,37798,SMARTENERGY HOLDINGS LLC,verified,Fixed,500,11.001999999999999,11.0,11,11.0,11
+dallas,37798,SMARTENERGY HOLDINGS LLC,verified,Fixed,1000,10.101,10.1,10.1,10.1,10.1
+dallas,37798,SMARTENERGY HOLDINGS LLC,verified,Fixed,2000,9.6505,9.7,9.7,9.7,9.7
+dallas,36343,SMARTENERGY HOLDINGS LLC,verified,Fixed,500,15.171999999999999,15.2,15.2,15.2,15.2
+dallas,36343,SMARTENERGY HOLDINGS LLC,verified,Fixed,1000,14.271,14.3,14.3,14.3,14.3
+dallas,36343,SMARTENERGY HOLDINGS LLC,verified,Fixed,2000,13.820500000000003,13.8,13.8,13.8,13.8
+dallas,29302,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,14.05,14.1,14.1,,14.1
+dallas,29302,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,13.15,13.2,13.1,,13.1
+dallas,29302,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,12.699,12.7,12.7,,12.7
+dallas,29339,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,15.225999999999997,15.2,15.2,,15.2
+dallas,29339,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,14.325,14.3,14.3,,14.3
+dallas,29339,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,13.874,13.9,13.9,,13.9
+dallas,29295,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,12.606,12.6,12.6,,12.6
+dallas,29295,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,12.2,12.2,12.2,,12.2
+dallas,29295,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,11.997,12.0,12,,12
+dallas,29354,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,12.402,12.4,12.4,,12.4
+dallas,29354,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,11.5,11.5,11.5,,11.5
+dallas,29354,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,11.049500000000002,11.0,11,,11
+dallas,29322,SOUTHERN FEDERAL POWER LLC,verified,Fixed,500,12.897999999999998,12.9,12.9,,12.9
+dallas,29322,SOUTHERN FEDERAL POWER LLC,verified,Fixed,1000,11.997,12.0,12,,12
+dallas,29322,SOUTHERN FEDERAL POWER LLC,verified,Fixed,2000,11.5465,11.5,11.5,,11.5
+dallas,29361,SOUTHERN FEDERAL POWER LLC,verified,Variable,500,10.85,10.9,10.9,,10.9
+dallas,29361,SOUTHERN FEDERAL POWER LLC,verified,Variable,1000,9.950000000000001,10.0,9.9,,9.9
+dallas,29361,SOUTHERN FEDERAL POWER LLC,verified,Variable,2000,9.498999999999999,9.5,9.5,,9.5
+dallas,26333,SPARK ENERGY LLC,verified,Fixed,500,13.37,13.4,13.4,13.4,13.6
+dallas,26333,SPARK ENERGY LLC,verified,Fixed,1000,12.963,13.0,13,13.0,13.2
+dallas,26333,SPARK ENERGY LLC,verified,Fixed,2000,12.7605,12.8,12.8,12.8,13
+dallas,26338,SPARK ENERGY LLC,verified,Fixed,500,13.569999999999999,13.6,13.6,13.6,13.8
+dallas,26338,SPARK ENERGY LLC,verified,Fixed,1000,13.163,13.2,13.2,13.2,13.4
+dallas,26338,SPARK ENERGY LLC,verified,Fixed,2000,12.9605,13.0,13,13.0,13.2
+dallas,35848,SPARK ENERGY LLC,verified,Fixed,500,11.469999999999999,11.5,11.5,11.5,11.5
+dallas,35848,SPARK ENERGY LLC,verified,Fixed,1000,11.062999999999999,11.1,11.1,11.1,11.1
+dallas,35848,SPARK ENERGY LLC,verified,Fixed,2000,10.8605,10.9,10.9,10.9,10.9
+dallas,29213,SPARK ENERGY LLC,verified,Fixed,500,12.770000000000001,12.8,12.8,12.8,12.8
+dallas,29213,SPARK ENERGY LLC,verified,Fixed,1000,12.363,12.4,12.4,12.4,12.4
+dallas,29213,SPARK ENERGY LLC,verified,Fixed,2000,12.1605,12.2,12.2,12.2,12.2
+dallas,37305,SPARK ENERGY LLC,verified,Fixed,500,17.97,18.0,18,18.0,18
+dallas,37305,SPARK ENERGY LLC,verified,Fixed,1000,7.562999999999999,7.6,7.6,7.6,7.6
+dallas,37305,SPARK ENERGY LLC,verified,Fixed,2000,12.3605,12.4,12.4,12.4,12.4
+dallas,17263,TARA ENERGY,verified,Fixed,500,10.924,10.9,10.9,10.9,10.9
+dallas,17263,TARA ENERGY,verified,Fixed,1000,10.102,10.1,10.1,10.1,10.1
+dallas,17263,TARA ENERGY,verified,Fixed,2000,9.6905,9.7,9.7,9.7,9.7
+dallas,22159,TARA ENERGY,verified,Fixed,500,10.912,10.9,10.9,10.9,10.9
+dallas,22159,TARA ENERGY,verified,Fixed,1000,10.09,10.1,10.1,10.1,10.1
+dallas,22159,TARA ENERGY,verified,Fixed,2000,9.6785,9.7,9.7,9.7,9.7
+dallas,35960,Texans Choice Power LLC,verified,Fixed,500,13.269999999999998,13.3,13.3,13.3,13.5
+dallas,35960,Texans Choice Power LLC,verified,Fixed,1000,12.863,12.9,12.9,12.9,13.1
+dallas,35960,Texans Choice Power LLC,verified,Fixed,2000,12.660499999999999,12.7,12.7,12.7,12.9
+dallas,35990,Texans Choice Power LLC,verified,Fixed,500,12.67,12.7,12.7,12.7,12.7
+dallas,35990,Texans Choice Power LLC,verified,Fixed,1000,12.262999999999998,12.3,12.3,12.3,12.3
+dallas,35990,Texans Choice Power LLC,verified,Fixed,2000,12.060500000000001,12.1,12.1,12.1,12.1
+dallas,35979,Texans Choice Power LLC,verified,Fixed,500,27.0,27.0,27,27.0,26
+dallas,35979,Texans Choice Power LLC,verified,Fixed,1000,13.5,13.5,13.5,13.5,13
+dallas,35979,Texans Choice Power LLC,verified,Fixed,2000,13.750000000000002,13.8,13.8,13.8,13.5
+dallas,34445,Think Energy,verified,Fixed,500,11.1,11.1,11.1,11.1,11.1
+dallas,34445,Think Energy,verified,Fixed,1000,10.198,10.2,10.2,10.2,10.2
+dallas,34445,Think Energy,verified,Fixed,2000,9.748,9.7,9.7,9.7,9.7
+dallas,34475,Think Energy,verified,Fixed,500,15.309999999999999,15.3,15.3,15.3,15.3
+dallas,34475,Think Energy,verified,Fixed,1000,14.408000000000001,14.4,14.4,14.4,14.4
+dallas,34475,Think Energy,verified,Fixed,2000,13.958,14.0,14,14.0,14
+dallas,34491,Think Energy,verified,Fixed,500,15.969999999999999,16.0,16,16.0,16
+dallas,34491,Think Energy,verified,Fixed,1000,15.068000000000001,15.1,15.1,15.1,15.1
+dallas,34491,Think Energy,verified,Fixed,2000,14.618,14.6,14.6,14.6,14.6
+dallas,31494,TRIEAGLE ENERGY LP,verified,Fixed,500,15.690000000000001,15.7,15.7,15.7,15.7
+dallas,31494,TRIEAGLE ENERGY LP,verified,Fixed,1000,15.195,15.2,15.2,15.2,15.2
+dallas,31494,TRIEAGLE ENERGY LP,verified,Fixed,2000,14.9475,14.9,14.9,14.9,14.9
+dallas,39370,TRUE POWER,verified,Fixed,500,12.45,12.5,12.4,12.4,12.4
+dallas,39370,TRUE POWER,verified,Fixed,1000,12.043000000000001,12.0,12,12.0,12
+dallas,39370,TRUE POWER,verified,Fixed,2000,11.8405,11.8,11.8,11.8,11.8
+dallas,40089,TRUE POWER,verified,Fixed,500,12.990000000000002,13.0,13,13.0,13
+dallas,40089,TRUE POWER,verified,Fixed,1000,12.583,12.6,12.6,12.6,12.6
+dallas,40089,TRUE POWER,verified,Fixed,2000,12.380500000000001,12.4,12.4,12.4,12.4
+dallas,40091,TRUE POWER,verified,Fixed,500,13.33,13.3,13.3,13.3,13.3
+dallas,40091,TRUE POWER,verified,Fixed,1000,12.922999999999998,12.9,12.9,12.9,12.9
+dallas,40091,TRUE POWER,verified,Fixed,2000,12.720499999999998,12.7,12.7,12.7,12.7
+dallas,36601,TXU ENERGY,verified,Fixed,500,15.869999999999997,15.9,15.9,15.9,15.9
+dallas,36601,TXU ENERGY,verified,Fixed,1000,14.468,14.5,14.5,14.5,14.5
+dallas,36601,TXU ENERGY,verified,Fixed,2000,13.767999999999999,13.8,13.8,13.8,13.8
+dallas,35926,VARSITY ENERGY LLC,verified,Fixed,500,12.479999999999999,12.5,12.5,12.5,12.5
+dallas,35926,VARSITY ENERGY LLC,verified,Fixed,1000,12.073,12.1,12.1,12.1,12.1
+dallas,35926,VARSITY ENERGY LLC,verified,Fixed,2000,11.8705,11.9,11.9,11.9,11.9
+dallas,38013,VARSITY ENERGY LLC,verified,Fixed,500,13.18,13.2,13.2,13.2,13.2
+dallas,38013,VARSITY ENERGY LLC,verified,Fixed,1000,12.773000000000001,12.8,12.8,12.8,12.8
+dallas,38013,VARSITY ENERGY LLC,verified,Fixed,2000,12.570500000000001,12.6,12.6,12.6,12.6
+dallas,38993,Veteran Energy,verified,Fixed,500,12.709999999999999,12.7,12.7,12.7,12.7
+dallas,38993,Veteran Energy,verified,Fixed,1000,12.303,12.3,12.3,12.3,12.3
+dallas,38993,Veteran Energy,verified,Fixed,2000,12.1,12.1,12.1,12.1,12.1
+dallas,36629,Veteran Energy,verified,Fixed,500,12.509999999999998,12.5,12.5,12.5,12.5
+dallas,36629,Veteran Energy,verified,Fixed,1000,12.103,12.1,12.1,12.1,12.1
+dallas,36629,Veteran Energy,verified,Fixed,2000,11.899999999999999,11.9,11.9,11.9,11.9
