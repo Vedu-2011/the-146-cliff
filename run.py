@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 from model import closed_form as cf
-from model import data, sensitivity as sens, validate
+from model import baseline, data, sensitivity as sens, validate
 from model.bill import annual_cost, flat_year, seasonal_year, to_cents
 from model.rank import reveal
 
@@ -47,6 +47,23 @@ def round_floats(x, places: int = 6):
     if isinstance(x, (list, tuple)):
         return [round_floats(v, places) for v in x]
     return x
+
+
+def first_plan_levels(recs: list[dict], shape: list[float], levels) -> list[int]:
+    """The average-use levels (kWh a month) where no plan costs less than the first plan. Same answer as asking
+    reveal() for a gap of zero, but it stops at the first cheaper plan (and tries the last one that won first)."""
+    pick = data.ptc_top_pick(recs)["pricing"]
+    others = [r["pricing"] for r in recs]
+    out = []
+    for kwh in levels:
+        months = seasonal_year(kwh, shape)
+        cost = annual_cost(pick, months)
+        cheaper = next((i for i, p in enumerate(others) if to_cents(cost - annual_cost(p, months)) > 0), None)
+        if cheaper is None:
+            out.append(kwh)
+        else:
+            others.insert(0, others.pop(cheaper))
+    return out
 
 
 def pick_threshold(pick: dict) -> float | None:
@@ -114,6 +131,7 @@ def validation_block() -> dict:
     out["pooled_verified_V1"] = validate.stats([r["model_unrounded"] - r["printed_ai"] for r in verified])
     out["pooled_verified_V2"] = validate.stats([r["model_unrounded"] - r["printed_regex"] for r in verified
                                                 if r["printed_regex"] is not None])
+    out["intervals_95"] = baseline.validation_intervals(all_rows)
     return out
 
 
@@ -169,8 +187,7 @@ def home_type_block(area: str, recs: list[dict], th: float | None) -> dict:
         at_base, at_own = seasonal_year(sens.BASE_KWH, shape), seasonal_year(level, shape)
         g_own = reveal(recs, at_own)["gap"]
         weighted += homes / total * g_own
-        band = [k for k in range(round(sens.BASE_KWH * 0.75), round(sens.BASE_KWH * 1.25) + 1)
-                if reveal(recs, seasonal_year(k, shape))["gap"] <= 0]
+        band = first_plan_levels(recs, shape, range(round(sens.BASE_KWH * 0.75), round(sens.BASE_KWH * 1.25) + 1))
         out[prof] = {"share": round(homes / total, 6), "level_kwh": round(level, 2),
                      "gap_at_1100": reveal(recs, at_base)["gap"],
                      "months_under_at_1100": cf.months_under(at_base, th) if th else None,
@@ -304,9 +321,7 @@ def free_bands_every_kwh(area: str, mt: int, lo: int = 300, hi: int = 3000) -> l
     levels where the first plan costs nothing extra (it is the cheapest plan)."""
     recs, shape = sens.plan_set("dec22", area, mt), data.default_shape(area)
     runs: list[dict] = []
-    for k in range(lo, hi + 1):
-        if reveal(recs, seasonal_year(k, shape))["gap"] > 1e-9:
-            continue
+    for k in first_plan_levels(recs, shape, range(lo, hi + 1)):
         if runs and runs[-1]["to_kwh"] == k - 1:
             runs[-1] = {**runs[-1], "to_kwh": k}
         else:
@@ -352,6 +367,13 @@ def main() -> int:
             write_csv(f"weather_years_{area}_{set_name}.csv",
                       [{**{k: v for k, v in r.items() if k != "months"}, **{f"m{i + 1}": q for i, q in enumerate(r["months"])}}
                        for r in block["weather_years"]["rows"]])
+    replies = baseline.read_replies()
+    if replies:
+        results["plain_ai_baseline"] = baseline.plain_ai_block(replies)
+        write_csv("plain_ai_answers.csv", baseline.plain_ai_rows(replies))
+    timed = OUT / "run_time.json"  # measured separately (warm-up, then 5 runs), copied here so every number is in one file
+    if timed.exists():
+        results["run_time"] = json.loads(timed.read_text(encoding="utf8"))
     results["headline"] = headline(results)
     with open(OUT / "results.json", "w", encoding="utf8") as f:
         json.dump(round_floats(results), f, indent=1, ensure_ascii=False)
@@ -370,6 +392,10 @@ def main() -> int:
         for prof, h in results["model"][area][PRIMARY[1]]["home_types"]["profiles"].items():
             print(f'  {prof}: {100 * h["share"]:.2f}% of homes, gap ${h["gap_at_1100"]:,.2f} at 1,100 kWh, '
                   f'${h["gap_at_own_level"]:,.2f} at its own {h["level_kwh"]:,.2f} kWh')
+
+    for name, a in results.get("plain_ai_baseline", {}).get("pooled", {}).items():
+        print(f'Yearly cost by {name}: {a["within_1pct"]["k"]}/{a["n"]} within 1%, {a["within_5pct"]["k"]}/{a["n"]} within 5%, '
+              f'{a["no_usable_answer"]} with no usable answer, median error ${a.get("median_abs_error_dollars", float("nan")):,.2f}')
 
     if not args.no_charts:
         try:

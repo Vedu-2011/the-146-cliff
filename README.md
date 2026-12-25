@@ -1,10 +1,11 @@
-# The $146 Cliff
+# The $146 Cliff: judge folder
 
 Everything needed to rerun the model from scratch. No network, no API keys, no accounts.
 
 **Earlier work and AI use.** The label data was read Dec 21, 2026 by my earlier app Wattch's AI label reader. The model,
 notebook, spreadsheet, paper and video are new for this event (Dec 20-27, 2026), written with Claude Code (AI). The
-paper's §8 and §9 say which part is which.
+paper's §8 and §9 say which part is which. An AI model (`claude-haiku-5-5`) is also the baseline the model is compared
+with: it was asked once about each of 190 labels, and its raw replies are in `data/plain_ai/`. The model doesn't use them.
 
 **Just want to look?** Open `the-146-cliff.html` in any browser (the notebook, already run, with every output and
 chart). Or open `the-146-cliff-model.xlsx` in Excel, Numbers or Google Sheets: the "Bill model" sheet rebuilds the
@@ -26,7 +27,7 @@ outputs back into it. Every step ends with an `assert`, so if any number differs
 an error. (Windows: use `.venv\Scripts\pip` and `.venv\Scripts\jupyter`.)
 
 Without Jupyter, the model alone: `python3 run.py` (needs only matplotlib), and the tests:
-`python3 -m unittest discover -s tests` (31 tests).
+`python3 -m unittest discover -s tests` (46 tests).
 
 ## What is here
 
@@ -37,10 +38,11 @@ Without Jupyter, the model alone: `python3 run.py` (needs only matplotlib), and 
 | `the-146-cliff-model.xlsx` | The model as a spreadsheet (live bill formulas, the cliff rule, the κ test, all output tables) |
 | `paper.md` | The paper |
 | `run.py`, `model/` | The model (Python standard library + matplotlib) |
-| `data/` | Frozen inputs: the Power to Choose plan list and label data read Dec 21, 2026 (Pacific), ERCOT load profiles. sha256 list in `data/README.md` |
+| `data/` | Frozen inputs: the Power to Choose plan list and label data read Dec 21, 2026 (Pacific), ERCOT load profiles, and the plain-AI prompt, rules and raw replies. sha256 list in `data/README.md` |
 | `crosscheck/wattch_reference.csv` | Bills computed by my earlier app's code, used for check V0 |
 | `outputs/`, `charts/` | Written by `run.py`: every number (`outputs/results.json`), the CSV tables, the six charts |
-| `tests/` | 31 unit tests |
+| `tests/` | 46 unit tests |
+| `tools/ask_plain_ai.py` | The script that asked the AI model. It needs a key and a network; nothing else here does, and you don't need to run it |
 
 ## Sources
 
@@ -54,4 +56,10 @@ Each link was opened Dec 23, 2026.
 - Texas average use: EIA-861M, https://www.eia.gov/electricity/data/eia861m/
 - Earlier work: RateKit, https://github.com/jacobsaenger/ratekit
 
-Source code: https://github.com/Vedu-2011/the-146-cliff
+Source code: https://github.com/Vedu-2011/the-146-cliff · earlier app: https://github.com/Vedu-2011/wattch
+
+## License
+
+The code is under the MIT license (see `LICENSE`). That license does not cover the data. The label text belongs to the power
+companies that wrote it, and the plan list, load profiles and usage numbers come from Power to Choose, ERCOT and EIA.
+`data/README.md` says where each file came from, so check those sources before you reuse it.

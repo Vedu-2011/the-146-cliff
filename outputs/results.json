@@ -565,6 +565,141 @@
    "max_abs": 2.34,
    "share_within_half_step": 0.990268,
    "share_within_tolerance": 0.99635
+  },
+  "intervals_95": {
+   "note": "all plans listed that day, so an interval is a guide to other labels like these; V1 passes its 0.11-cent rule by construction",
+   "by_check": {
+    "V1": {
+     "houston": {
+      "plans": 157,
+      "points": 471,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.027488,
+      "mae_low": 0.025812,
+      "mae_high": 0.029243,
+      "share_within_half_step": 0.972399,
+      "share_low": 0.949045,
+      "share_high": 0.991507
+     },
+     "dallas": {
+      "plans": 152,
+      "points": 456,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.026991,
+      "mae_low": 0.025069,
+      "mae_high": 0.028908,
+      "share_within_half_step": 1.0,
+      "share_low": 1.0,
+      "share_high": 1.0
+     },
+     "pooled": {
+      "plans": 309,
+      "points": 927,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.027244,
+      "mae_low": 0.025964,
+      "mae_high": 0.028541,
+      "share_within_half_step": 0.985976,
+      "share_low": 0.97411,
+      "share_high": 0.995685
+     }
+    },
+    "V2": {
+     "houston": {
+      "plans": 139,
+      "points": 417,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.027619,
+      "mae_low": 0.026059,
+      "mae_high": 0.029216,
+      "share_within_half_step": 0.98801,
+      "share_low": 0.976019,
+      "share_high": 0.997602
+     },
+     "dallas": {
+      "plans": 135,
+      "points": 405,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.038114,
+      "mae_low": 0.026646,
+      "mae_high": 0.059513,
+      "share_within_half_step": 0.992593,
+      "share_low": 0.977778,
+      "share_high": 1.0
+     },
+     "pooled": {
+      "plans": 274,
+      "points": 822,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.03279,
+      "mae_low": 0.026936,
+      "mae_high": 0.043442,
+      "share_within_half_step": 0.990268,
+      "share_low": 0.980535,
+      "share_high": 0.997567
+     }
+    },
+    "V3": {
+     "houston": {
+      "plans": 157,
+      "points": 471,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.03069,
+      "mae_low": 0.02748,
+      "mae_high": 0.034633,
+      "share_within_half_step": 0.951168,
+      "share_low": 0.919321,
+      "share_high": 0.978769
+     },
+     "dallas": {
+      "plans": 152,
+      "points": 456,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.043785,
+      "mae_low": 0.029883,
+      "mae_high": 0.064105,
+      "share_within_half_step": 0.960526,
+      "share_low": 0.927632,
+      "share_high": 0.986842
+     },
+     "pooled": {
+      "plans": 309,
+      "points": 927,
+      "draws": 10000,
+      "seed": 60,
+      "mae": 0.037132,
+      "mae_low": 0.029978,
+      "mae_high": 0.047072,
+      "share_within_half_step": 0.955771,
+      "share_low": 0.933118,
+      "share_high": 0.976268
+     }
+    }
+   },
+   "plans_passed_of_read": {
+    "houston": {
+     "k": 157,
+     "n": 159,
+     "share": 0.987421,
+     "low": 0.955302,
+     "high": 0.996544
+    },
+    "dallas": {
+     "k": 152,
+     "n": 157,
+     "share": 0.968153,
+     "low": 0.927622,
+     "high": 0.986322
+    }
+   }
   }
  },
  "model": {
@@ -4404,6 +4539,433 @@
     }
    }
   }
+ },
+ "plain_ai_baseline": {
+  "asked": 190,
+  "of": 190,
+  "models": [
+   "claude-haiku-5-5"
+  ],
+  "dollars": 0.139461,
+  "input_tokens": 262498,
+  "output_tokens": 226422,
+  "median_ms_per_label": 4304.5,
+  "stop_reasons": {
+   "end_turn": 190
+  },
+  "areas": {
+   "houston": {
+    "best_cost": 1557.03,
+    "plain_ai": {
+     "n": 96,
+     "no_usable_answer": 0,
+     "within_1pct": {
+      "k": 81,
+      "n": 96,
+      "share": 0.84375,
+      "low": 0.758085,
+      "high": 0.902963
+     },
+     "within_5pct": {
+      "k": 85,
+      "n": 96,
+      "share": 0.885417,
+      "low": 0.806374,
+      "high": 0.934801
+     },
+     "median_abs_error_dollars": 0.01,
+     "largest_abs_error_dollars": 924.82,
+     "too_low": 39,
+     "choice": {
+      "plan_id": "29296",
+      "provider": "SOUTHERN FEDERAL POWER LLC",
+      "plan": "SoFed Digital Saver Plus - 12",
+      "estimate": 776.75,
+      "model_cost": 1581.68,
+      "extra_cost_per_year": 24.65
+     }
+    },
+    "twelve_flat_months": {
+     "n": 96,
+     "no_usable_answer": 0,
+     "within_1pct": {
+      "k": 85,
+      "n": 96,
+      "share": 0.885417,
+      "low": 0.806374,
+      "high": 0.934801
+     },
+     "within_5pct": {
+      "k": 85,
+      "n": 96,
+      "share": 0.885417,
+      "low": 0.806374,
+      "high": 0.934801
+     },
+     "median_abs_error_dollars": 0.12,
+     "largest_abs_error_dollars": 749.85,
+     "too_low": 11,
+     "choice": {
+      "plan_id": "36372",
+      "provider": "Budget Power",
+      "plan": "Prime 12",
+      "estimate": 953.4,
+      "model_cost": 1703.24,
+      "extra_cost_per_year": 146.21
+     }
+    },
+    "lowest_advertised_price": {
+     "choice": {
+      "plan_id": "36372",
+      "model_cost": 1703.24,
+      "extra_cost_per_year": 146.21
+     }
+    }
+   },
+   "dallas": {
+    "best_cost": 1585.07,
+    "plain_ai": {
+     "n": 94,
+     "no_usable_answer": 0,
+     "within_1pct": {
+      "k": 82,
+      "n": 94,
+      "share": 0.87234,
+      "low": 0.790001,
+      "high": 0.925442
+     },
+     "within_5pct": {
+      "k": 83,
+      "n": 94,
+      "share": 0.882979,
+      "low": 0.802498,
+      "high": 0.933386
+     },
+     "median_abs_error_dollars": 0.01,
+     "largest_abs_error_dollars": 955.36,
+     "too_low": 28,
+     "choice": {
+      "plan_id": "29295",
+      "provider": "SOUTHERN FEDERAL POWER LLC",
+      "plan": "SoFed Digital Saver Plus - 12",
+      "estimate": 650.42,
+      "model_cost": 1605.78,
+      "extra_cost_per_year": 20.71
+     }
+    },
+    "twelve_flat_months": {
+     "n": 94,
+     "no_usable_answer": 0,
+     "within_1pct": {
+      "k": 84,
+      "n": 94,
+      "share": 0.893617,
+      "low": 0.815144,
+      "high": 0.941181
+     },
+     "within_5pct": {
+      "k": 84,
+      "n": 94,
+      "share": 0.893617,
+      "low": 0.815144,
+      "high": 0.941181
+     },
+     "median_abs_error_dollars": 0.26,
+     "largest_abs_error_dollars": 875.44,
+     "too_low": 94,
+     "choice": {
+      "plan_id": "33364",
+      "provider": "AP GAS & ELECTRIC (TX) LLC",
+      "plan": "SimpleSaver 12",
+      "estimate": 963.6,
+      "model_cost": 1838.92,
+      "extra_cost_per_year": 253.85
+     }
+    },
+    "lowest_advertised_price": {
+     "choice": {
+      "plan_id": "33364",
+      "model_cost": 1838.92,
+      "extra_cost_per_year": 253.85
+     }
+    }
+   }
+  },
+  "pooled": {
+   "plain_ai": {
+    "n": 190,
+    "no_usable_answer": 0,
+    "within_1pct": {
+     "k": 163,
+     "n": 190,
+     "share": 0.857895,
+     "low": 0.80114,
+     "high": 0.900464
+    },
+    "within_5pct": {
+     "k": 168,
+     "n": 190,
+     "share": 0.884211,
+     "low": 0.830913,
+     "high": 0.922279
+    },
+    "median_abs_error_dollars": 0.01,
+    "largest_abs_error_dollars": 955.36,
+    "too_low": 67
+   },
+   "twelve_flat_months": {
+    "n": 190,
+    "no_usable_answer": 0,
+    "within_1pct": {
+     "k": 169,
+     "n": 190,
+     "share": 0.889474,
+     "low": 0.836946,
+     "high": 0.926564
+    },
+    "within_5pct": {
+     "k": 169,
+     "n": 190,
+     "share": 0.889474,
+     "low": 0.836946,
+     "high": 0.926564
+    },
+    "median_abs_error_dollars": 0.2,
+    "largest_abs_error_dollars": 875.44,
+    "too_low": 105
+   },
+   "plain_ai_straight_line": {
+    "n": 159,
+    "no_usable_answer": 0,
+    "within_1pct": {
+     "k": 137,
+     "n": 159,
+     "share": 0.861635,
+     "low": 0.79939,
+     "high": 0.906818
+    },
+    "within_5pct": {
+     "k": 140,
+     "n": 159,
+     "share": 0.880503,
+     "low": 0.820904,
+     "high": 0.92215
+    },
+    "median_abs_error_dollars": 0.01,
+    "largest_abs_error_dollars": 955.36,
+    "too_low": 56
+   },
+   "twelve_flat_months_straight_line": {
+    "n": 159,
+    "no_usable_answer": 0,
+    "within_1pct": {
+     "k": 159,
+     "n": 159,
+     "share": 1.0,
+     "low": 0.97641,
+     "high": 1.0
+    },
+    "within_5pct": {
+     "k": 159,
+     "n": 159,
+     "share": 1.0,
+     "low": 0.97641,
+     "high": 1.0
+    },
+    "median_abs_error_dollars": 0.19,
+    "largest_abs_error_dollars": 0.31,
+    "too_low": 81
+   },
+   "plain_ai_with_steps": {
+    "n": 31,
+    "no_usable_answer": 0,
+    "within_1pct": {
+     "k": 26,
+     "n": 31,
+     "share": 0.83871,
+     "low": 0.673656,
+     "high": 0.929074
+    },
+    "within_5pct": {
+     "k": 28,
+     "n": 31,
+     "share": 0.903226,
+     "low": 0.751001,
+     "high": 0.966535
+    },
+    "median_abs_error_dollars": 0.01,
+    "largest_abs_error_dollars": 955.35,
+    "too_low": 11
+   },
+   "twelve_flat_months_with_steps": {
+    "n": 31,
+    "no_usable_answer": 0,
+    "within_1pct": {
+     "k": 10,
+     "n": 31,
+     "share": 0.322581,
+     "low": 0.185694,
+     "high": 0.49859
+    },
+    "within_5pct": {
+     "k": 10,
+     "n": 31,
+     "share": 0.322581,
+     "low": 0.185694,
+     "high": 0.49859
+    },
+    "median_abs_error_dollars": 245.37,
+    "largest_abs_error_dollars": 875.44,
+    "too_low": 24
+   }
+  },
+  "after_the_fact": {
+   "note": "added after reading the replies, not one of the scores fixed in PLAN.md",
+   "label_prints_delivery": {
+    "plain_ai": {
+     "n": 150,
+     "no_usable_answer": 0,
+     "within_1pct": {
+      "k": 145,
+      "n": 150,
+      "share": 0.966667,
+      "low": 0.924348,
+      "high": 0.98568
+     },
+     "within_5pct": {
+      "k": 149,
+      "n": 150,
+      "share": 0.993333,
+      "low": 0.963207,
+      "high": 0.998822
+     },
+     "median_abs_error_dollars": 0.01,
+     "largest_abs_error_dollars": 124.99,
+     "too_low": 32
+    },
+    "twelve_flat_months": {
+     "n": 150,
+     "no_usable_answer": 0,
+     "within_1pct": {
+      "k": 133,
+      "n": 150,
+      "share": 0.886667,
+      "low": 0.825997,
+      "high": 0.928026
+     },
+     "within_5pct": {
+      "k": 133,
+      "n": 150,
+      "share": 0.886667,
+      "low": 0.825997,
+      "high": 0.928026
+     },
+     "median_abs_error_dollars": 0.21,
+     "largest_abs_error_dollars": 875.4,
+     "too_low": 83
+    }
+   },
+   "label_leaves_it_out": {
+    "plain_ai": {
+     "n": 40,
+     "no_usable_answer": 0,
+     "within_1pct": {
+      "k": 18,
+      "n": 40,
+      "share": 0.45,
+      "low": 0.307053,
+      "high": 0.601709
+     },
+     "within_5pct": {
+      "k": 19,
+      "n": 40,
+      "share": 0.475,
+      "low": 0.329355,
+      "high": 0.625026
+     },
+     "median_abs_error_dollars": 744.93,
+     "largest_abs_error_dollars": 955.36,
+     "too_low": 35
+    },
+    "twelve_flat_months": {
+     "n": 40,
+     "no_usable_answer": 0,
+     "within_1pct": {
+      "k": 36,
+      "n": 40,
+      "share": 0.9,
+      "low": 0.769482,
+      "high": 0.96042
+     },
+     "within_5pct": {
+      "k": 36,
+      "n": 40,
+      "share": 0.9,
+      "low": 0.769482,
+      "high": 0.96042
+     },
+     "median_abs_error_dollars": 0.19,
+     "largest_abs_error_dollars": 875.44,
+     "too_low": 22
+    }
+   },
+   "choice_if_only_labels_that_print_it": {
+    "houston": {
+     "plan_id": "39763",
+     "provider": "TRUE POWER",
+     "plan": "True Value 12",
+     "estimate": 1557.03,
+     "model_cost": 1557.03,
+     "extra_cost_per_year": 0.0
+    },
+    "dallas": {
+     "plan_id": "39370",
+     "provider": "TRUE POWER",
+     "plan": "True Value 12",
+     "estimate": 1585.08,
+     "model_cost": 1585.07,
+     "extra_cost_per_year": 0.0
+    }
+   },
+   "delivery_charge_per_year": {
+    "houston": 924.8,
+    "dallas": 955.34
+   },
+   "misses_beyond_1pct": 27,
+   "misses_too_low_by_exactly_the_delivery_charge": 19
+  }
+ },
+ "run_time": {
+  "command": "python run.py (all numbers and the 6 charts)",
+  "chip": "Apple M1",
+  "python": "3.15.3",
+  "measured": "2026-12-25",
+  "warm_up_runs": 1,
+  "runs_seconds": [
+   25.8,
+   25.6,
+   26.9,
+   30.0,
+   48.9
+  ],
+  "median_seconds": 26.9,
+  "slowest_seconds": 48.9,
+  "processor_seconds": [
+   25.7,
+   25.5,
+   26.6,
+   28.1,
+   34.1
+  ],
+  "load_average_before_each_run": [
+   5.2,
+   5.4,
+   4.6,
+   4.4,
+   4.4,
+   6.0
+  ],
+  "note": "measured by hand on a shared Mac with other jobs running; run.py copies this file and does not time itself"
  },
  "headline": {
   "number": 146.21,

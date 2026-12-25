@@ -2,8 +2,8 @@
 
 *The cliff is a $125 monthly credit lost in any month at 999 kWh or less; $146 is the yearly cost at the base case.*
 
-GIL Math Modeling, Dec 2026. Everything below is reproduced by `python3 run.py` (README.md) and by the notebook in
-`release/`; the numbers are in `outputs/results.json` and the CSV files next to it. Data: Power to Choose plan list and 172 Houston + 170 Dallas Electricity Facts Labels, read
+GIL Math Modeling, Dec 2026. Everything below is reproduced by `python3 run.py` (README.md) and by the notebook
+(`the-146-cliff.ipynb`); the numbers are in `outputs/results.json` and the CSV files next to it. Data: Power to Choose plan list and 172 Houston + 170 Dallas Electricity Facts Labels, read
 Dec 21 2026 by my earlier app Wattch's AI label reader (earlier work, §8; AI use, §9; `data/README.md`).
 
 ## 1. Problem
@@ -134,28 +134,79 @@ computes: 948/948 label averages, 3,348/3,348 yearly costs, 24/24 gaps and best 
 **V1 – the label's own numbers.** For each plan the label prints $a(500), a(1000), a(2000)$. A perfect model,
 unrounded, lands within ±0.05¢ of each printed value.
 
-| Check (verified plans) | n | MAE ¢/kWh | max ¢ | within ±0.05¢ | within ±0.11¢ |
+| Check (verified plans) | n | MAE ¢/kWh [95%] | max ¢ | within ±0.05¢ [95%] | within ±0.11¢ |
 |---|---|---|---|---|---|
-| V1 Houston, printed value as read by the AI reader | 471 | 0.0275 | 0.077 | 97.2% | 100% |
-| V1 Dallas | 456 | 0.027 | 0.050 | 100% | 100% |
-| V1 pooled | 927 | **0.0272** | 0.077 | **98.6%** | 100% |
-| V2 Houston, printed value read by my regex (no AI) | 417 | 0.0276 | 0.054 | 98.8% | 100% |
-| V2 Dallas (one regex misread, plan 36329) | 405 | 0.038 | 2.34 | 99.3% | 99.3% |
-| V2 pooled | 822 | 0.0328 | 2.34 | 99.0% | 99.6% |
-| V3 Houston, the state site's own list (separate source) | 471 | 0.031 | 0.34 | 95.1% | 98.3% |
-| V3 Dallas | 456 | 0.044 | 1.23 | 96.1% | 96.1% |
+| V1 Houston, printed value as read by the AI reader | 471 | 0.0275 [0.0258–0.0292] | 0.077 | 97.2% [94.9–99.2] | 100% |
+| V1 Dallas | 456 | 0.0270 [0.0251–0.0289] | 0.050 | 100% | 100% |
+| V1 pooled | 927 | **0.0272** [0.0260–0.0285] | 0.077 | **98.6%** [97.4–99.6] | 100% |
+| V2 Houston, printed value read by my regex (no AI) | 417 | 0.0276 [0.0261–0.0292] | 0.054 | 98.8% [97.6–99.8] | 100% |
+| V2 Dallas (one regex misread, plan 36329) | 405 | 0.0381 [0.0266–0.0595] | 2.34 | 99.3% [97.8–100] | 99.3% |
+| V2 pooled | 822 | 0.0328 [0.0269–0.0434] | 2.34 | 99.0% [98.1–99.8] | 99.6% |
+| V3 Houston, the state site's own list (separate source) | 471 | 0.0307 [0.0275–0.0346] | 0.34 | 95.1% [91.9–97.9] | 98.3% |
+| V3 Dallas | 456 | 0.0438 [0.0299–0.0641] | 1.23 | 96.1% [92.8–98.7] | 96.1% |
+
+The intervals resample whole plans 10,000 times, because the three prices on one label share the same terms. These are
+all the plans listed that day, so an interval is a guide to other labels like these, and V1 still passes by
+construction. No number was fitted by regression, but the printed prices did guide the reading. When a first read did not
+give them back, the AI reader got one retry with the mismatch shown. For 61 of the 309 verified plans (31 Houston, 30
+Dallas), whose own delivery charge was missing, the code tried up to three charges printed on other labels and kept one
+that matched. One Dallas misread (plan 17263) was corrected by code and kept for the same reason. So the V1 and V2 errors are partly in-sample: they show the terms fit the printed prices, not how well a new
+label would be read.
 
 In dollars, the monthly bill is off by $0.33 on average (max $1.50 at 2,000 kWh); most of that is the label's own
 rounding (±0.05¢ at 2,000 kWh is ±$1.00). The regex agrees with the AI reader on all 417 Houston points it could read
-(139 of 157 plans); in Dallas it misread one 4-column label (36329). **Honest caveat:** "verified" is Wattch's pass
-rule (all three points within 0.11¢), so V1 cannot fail on verified plans by construction; V2 can, and misses on one
-Dallas plan (36329, the regex misread: 3 points, up to 2.34¢). Their value is the *size* of the residuals, and V2 shows
-the AI did not misread them. Only V3 is a different source. The 13 Houston points outside ±0.05¢ come
-from 8 plans: three SoFed/Ranchero plans whose labels don't print the delivery charge (model 0.05–0.08¢ high) and
-five Constellation plans at 2,000 kWh (−0.054¢). My guess, not confirmed: those labels used a different delivery
-tariff date. Plans that failed are never ranked: in Houston 2 plans (6 points, MAE 0.91¢) and 13 unread labels; in Dallas 5 plans
-(15 points, MAE 1.60¢, max 3.44¢) and 13 unread labels. Share of all read points that pass (within 0.11¢): Houston
-472 of 477 (98.95%), Dallas 458 of 471 (97.24%).
+(139 of 157 plans). **Honest caveat:** "verified" is Wattch's pass rule (all three points within 0.11¢), so V1 cannot
+fail on verified plans. V2 can, and its value is the *size* of the residuals: it shows the AI did not misread them.
+Only V3 is a different source, and not for every plan: on 24 SoFed and Ranchero form labels (12 per city) the code used the
+state list's three prices to find the numbers in the label text.
+
+| Where the model and a label differ | Plans (points) | Size | Why |
+|---|---|---|---|
+| V1 Houston, SoFed and Ranchero | 3 (8) | 0.05–0.08¢ high | These labels don't print the delivery charge |
+| V1 Houston, Constellation at 2,000 kWh | 5 (5) | 0.054¢ low | My guess, not confirmed: another delivery tariff date |
+| V2 Dallas, plan 36329 | 1 (3) | up to 2.34¢ | The regex misread a 4-column label |
+| Failed the check, Houston: never ranked | 2 (6) | MAE 0.91¢ | Label terms don't give back the printed prices |
+| Failed the check, Dallas: never ranked | 5 (15) | MAE 1.60¢, max 3.44¢ | Same |
+| Label not read: never ranked | 13 Houston, 13 Dallas | – | No terms to check |
+
+Of the plans that could be read, 157 of 159 passed in Houston (98.7%, 95% interval 95.5–99.7) and 152 of 157 in Dallas
+(96.8%, 92.8–98.6). By point it is 472 of 477 (98.95%) and 458 of 471 (97.24%) within 0.11¢.
+
+**Baseline: just ask an AI.** Would a shopper do as well by handing the label to an AI? I gave `claude-haiku-5-5` the full
+label text of all 190 plans with a 12-month lock (96 Houston, 94 Dallas), the base case's 12 monthly kWh and one plain
+question. The prompt and the scoring rules were saved before the first label was sent (`data/plain_ai/PLAN.md`). The reference
+is this model's yearly cost, which is checked against printed prices, not real bills.
+
+| Way to get a plan's yearly cost | Within 1% of the model [95%] | Within 5% | Median error | Extra yearly cost of the plan it calls cheapest, Houston / Dallas |
+|---|---|---|---|---|
+| Plain AI | 163 of 190, 85.8% [80.1–90.0] | 168, 88.4% [83.1–92.2] | $0.01 | **$24.65 / $20.71** |
+| 12 × the 1,100 kWh bill | 169 of 190, 88.9% [83.7–92.7] | 169, 88.9% [83.7–92.7] | $0.20 | $146.21 / $253.85 |
+| Lowest advertised 1,000 kWh price | names a plan, not a cost | – | – | $146.21 / $253.85 |
+| *Split fixed in advance:* plain AI, 31 plans with a credit, fee, tier or time-of-use hours | 26 of 31, 83.9% [67.4–92.9] | 28, 90.3% [75.1–96.7] | $0.01 | |
+| 12 × the 1,100 kWh bill, same 31 plans | 10 of 31, 32.3% [18.6–49.9] | 10, 32.3% [18.6–49.9] | $245.37 | |
+| Plain AI, the 159 straight-line plans | 137 of 159, 86.2% [79.9–90.7] | 140, 88.1% [82.1–92.2] | $0.01 | |
+| 12 × the 1,100 kWh bill, same 159 plans | 159 of 159, 100% [97.6–100] | 159, 100% [97.6–100] | $0.19 | |
+
+Every reply had a usable answer. **The plain AI does well** (within 1%: 81 of 96 in Houston, 82 of 94 in Dallas). It
+prices the year's total use and counts the months that earn the credit, so it gets Houston's first plan to the cent
+($1,703.24), and its pick costs far less than either simple rule's. Over all plans its share within 1% is close to that of 12
+flat months, but that hides the split: flat months are right on every straight-line plan and wrong on most plans with a
+credit, fee, tier or time-of-use hours, and the cliffs this paper is about are among those. The AI holds up on both.
+
+Of its 27 misses beyond 1%, 19 are too low by exactly the delivery charge ($924.80 a year in Houston, $955.34 in Dallas):
+40 of the 190 labels don't give that charge, and the reply left it out. Three count one credit month too few (all three
+skip October, 1,094 kWh). Two leave out a $5 monthly autopay credit that this model counts, which is a different
+assumption, not an error. Three misread labels whose text came out of the PDF garbled or incomplete. In both cities its
+"cheapest" plan is one of the 40, so it was chosen on a price that is too low (Houston: by $804.93).
+
+After reading the replies I split them by that charge. This split was not in the rules I fixed first. On the 150 labels
+that print the charge or build it into the price, the plain AI is within 1% on 145 (96.7% [92.4–98.6]; 12 flat months: 133,
+88.7%), and its cheapest plan is the model's cheapest in both cities. (Two of the 150, plans 31494 and 31495, name no charge; without
+them it is 143 of 148.) On the other 40 it is within 1% on 18 (45.0%); some of those replies worked the charge out from
+the printed averages. So for one complete label and one home, asking an AI is a good method. This model fills in the
+delivery charge where the label leaves it out, and adds what one answer can't give: the breakeven rule, every usage level and the switching
+rule. Limits: one AI model, one prompt, one run, so I did not measure how much its answers vary; it saw text taken from the
+PDFs, not the PDFs; and these labels were seen while this model was being built, so it is not a held-out test.
 
 **Curvature check (κ, §3.4).** Using printed numbers only:
 
@@ -278,7 +329,8 @@ with only one other shape source (EIA statewide gives $146.29, §5), not with an
 | | Closed forms §3.1–3.6 (envelope, cliff rule, staircase, κ test, delivery cancellation, switching rule) |
 | | Validation V1–V3 with error stats; κ test; no-AI threshold wording check; residual outliers |
 | | Sensitivity: tornado, usage regret, shapes, weather years, home profiles, drift, margin; breakeven and switching |
-| | 31 unit tests, `run.py`, CSV outputs, 6 charts, this paper, the notebook and spreadsheet in `release/` |
+| | Intervals by plan; the plain-AI baseline, with its prompt and rules saved before the first label was sent |
+| | 46 unit tests, `run.py`, CSV outputs, 6 charts, this paper, the notebook and the spreadsheet |
 
 The data copy and cross-check use Wattch as it stood at commit `5c88145` (Dec 22). Wattch is also being changed for a
 different event; none of that app work is claimed here.
@@ -286,11 +338,19 @@ different event; none of that app work is claimed here.
 ## 9. AI use and how it was checked
 
 I built this with Claude Code (an AI coding agent) writing the Python model, tests, charts, the notebook, the
-spreadsheet, the captions-only video, the Devpost text and a first draft of this paper; the earlier Wattch pipeline used an AI model (`claude-haiku-5-5`) to read label PDFs. Checks: 31 unit tests,
+spreadsheet, the captions-only video, the Devpost text and a first draft of this paper; the earlier Wattch pipeline used an AI model (`claude-haiku-5-5`) to read label PDFs.
+The same AI model is also the baseline in §4: it answered one question about each of 190 labels, in one run that cost
+$0.14. Claude Code wrote that prompt, the asking script and the scoring; every raw reply is in
+`data/plain_ai/replies.jsonl`, and none of its answers is used in the model. Checks: 46 unit tests,
 including bills worked by hand; every printed label number vs. the model (V1–V3), with V2 and the threshold check using
 no AI at all; closed forms vs. the full model; and every number here traced to `outputs/results.json` from one command.
+**Run time.** `python3 run.py` takes 26.9 seconds (median of 5 runs after a warm-up, slowest 48.9 while other jobs ran) on an Apple M1,
+with the six charts. It needs no network and no key; the saved replies are only scored.
+
 A second, separate AI agent re-ran the code and checked the paper; it found a wrong switching rule, a cutoff stated for
-one usage level only, and several overclaims. I fixed those in the code and text, and added tests for them.
+one usage level only, and several overclaims. I fixed those in the code and text, and added tests for them. A third one,
+also separate, recomputed the plain-AI numbers from the raw replies. The numbers matched, but it found a false sentence (that the
+printed prices were used only to check) and a planned split I had left out of the text; both are fixed in §4.
 
 ## 10. Sources
 

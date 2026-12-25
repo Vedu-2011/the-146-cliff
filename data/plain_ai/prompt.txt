@@ -1,0 +1,10 @@
+Here is the Electricity Facts Label for an electricity plan in Texas:
+
+<label>
+{label}
+</label>
+
+A home uses this much electricity in one year:
+{months}
+
+What would this home pay for the year? End with ANSWER: $<number>

@@ -1,12 +1,13 @@
 # Data: where every file came from
 
-Nothing here was typed in by hand or invented. Every file is a byte-for-byte copy of a file in the Wattch repo
-(my earlier app, https://github.com/Vedu-2011/wattch), read with `git show` and never edited.
+Nothing here was invented. Every file in `dec22/` and `nov16/` is a byte-for-byte copy of a file in the Wattch repo
+(my earlier app, https://github.com/Vedu-2011/wattch), read with `git show` and never edited. `plain_ai/` is new for this event.
 
 | Folder | Copied from Wattch commit | What it is |
 |---|---|---|
 | `dec22/` | `5c88145` (Dec 22 2026); the data itself landed in `ecddd3a` (Dec 21 2026, 22:10 PT) | The newest read of every Houston and Dallas electricity facts label |
 | `nov16/` | `eb0b642` (Nov 20 2026, branch `overnight`) | The first read, Nov 16 2026. Used only for the "do prices drift?" test |
+| `plain_ai/` | not from Wattch; made Dec 25 2026 | The plain-AI baseline (below) |
 
 "dec22" is the UTC date in `builtAt` (`2026-12-22T06:01:30Z` = Dec 21, 10:01 PM Pacific).
 
@@ -35,6 +36,17 @@ Nothing here was typed in by hand or invented. Every file is a byte-for-byte cop
 
 `delisted.json` lists plans the state site had removed at read time; they are never ranked.
 
+## Plain-AI baseline (`plain_ai/`)
+
+| File | What it is |
+|---|---|
+| `PLAN.md` | The rules: which plans, which AI model, how an answer is read and scored. Saved before the first label was sent and not changed since |
+| `prompt.txt` | The one prompt. `{label}` becomes the full saved label text and `{months}` the 12 monthly kWh |
+| `replies.jsonl` | One line per plan (96 Houston, 94 Dallas): the raw reply of `claude-haiku-5-5`, when it was asked, tokens, cost and the sha256 of the prompt sent |
+
+Asked once by `tools/ask_plain_ai.py` through the paid API ($0.14). `run.py` only reads the file. These answers are a
+comparison; nothing in the model uses them.
+
 ## Season shapes (how usage moves across the year)
 
 | File | Source | Years |
@@ -62,6 +74,9 @@ f6b6ad443259b0e9bf53be8efa1d3d1023087b7ade9da3fc88302194933fca0d  dec22/seasons-
 80dc74c77e7dd04f25bdfeb31f78f92e9460b7d69e95df8fd22e51d5e5af9525  nov16/delisted.json
 17b778b89cf8c650ed2cb3f4ee06686733926d0f90dc2fb1035ab8d54b55225d  nov16/plans-dallas.json
 09c94796a1da2bd1835fd67a1954b1b86661c688588376f47c3a2e28f21ac021  nov16/plans.json
+a59cc499ce3772d2b34b58605286dba95df9312c791679d58e64c45b0b5108cc  plain_ai/PLAN.md
+61e536c01b58a22dcbbfd355cd052d137c0a93b8a279e49b7dcf85d98e8a0253  plain_ai/prompt.txt
+572fa9f5082b80e4fec682299ea2b2475713c99dced3f259c19075784bc27ccb  plain_ai/replies.jsonl
 ```
 
-Check with `cd data && shasum -a 256 dec22/*.json nov16/*.json`.
+Check with `cd data && shasum -a 256 dec22/*.json nov16/*.json plain_ai/*`.

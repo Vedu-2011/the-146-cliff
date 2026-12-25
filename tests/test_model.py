@@ -3,12 +3,13 @@ from __future__ import annotations
 
 import copy
 import random
+import tempfile
 import unittest
 from pathlib import Path
 
 from model import closed_form as cf
-from model import data, sensitivity as sens, validate
-from model.bill import annual_cost, avg_cents, js_round, monthly_bill, monthly_bill_raw
+from model import baseline, data, sensitivity as sens, validate
+from model.bill import annual_cost, avg_cents, js_round, monthly_bill, monthly_bill_raw, seasonal_year
 from model.rank import reveal
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -295,6 +296,137 @@ class FullCheckFixes(unittest.TestCase):
         dal = sens.fine_usage_sweep("dallas", min_term=sens.LOCKED_TERM, recs=self.recs["dallas"])
         self.assertEqual(hou["chosen_at_1100_regret_max"], 9.72)
         self.assertEqual((dal["chosen_at_1100_regret_max"], dal["chosen_at_1100_regret_max_kwh"]), (187.09, 1174))
+
+
+class Intervals(unittest.TestCase):
+    def test_bootstrap_resamples_plans_by_hand(self):
+        # Two plans, three points each. A draw of two plans is AA (1/4), AB (1/2) or BB (1/4), so the 2.5% and 97.5%
+        # points are the AA and BB values: average error 0.02 to 0.06, share within 0.05 cents 0 to 1.
+        b = baseline.bootstrap_by_plan({"A": [0.02, -0.02, 0.02], "B": [-0.06, 0.06, 0.06]}, draws=2000)
+        self.assertEqual((b["plans"], b["points"]), (2, 6))
+        for key, want in (("mae", 0.04), ("mae_low", 0.02), ("mae_high", 0.06),
+                          ("share_within_half_step", 0.5), ("share_low", 0.0), ("share_high", 1.0)):
+            self.assertAlmostEqual(b[key], want, places=12, msg=key)
+
+    def test_bootstrap_weighs_points_not_plans(self):
+        # Three points at 0.02 and one at 0.06: (0.06 + 0.06) / 4 = 0.03, and 3 of 4 points are within 0.05 cents.
+        b = baseline.bootstrap_by_plan({"A": [0.02, 0.02, 0.02], "B": [0.06]}, draws=50)
+        self.assertAlmostEqual(b["mae"], 0.03, places=12)
+        self.assertAlmostEqual(b["share_within_half_step"], 0.75, places=12)
+
+    def test_wilson_by_hand(self):
+        # 8 of 10, z = 1.96: middle (0.8 + 0.19207) / 1.38415 = 0.71674, half-width 0.22659
+        w = baseline.wilson(8, 10)
+        self.assertAlmostEqual(w["low"], 0.4902, places=4)
+        self.assertAlmostEqual(w["high"], 0.9433, places=4)
+        # 10 of 10: the low end is 1 / (1 + z^2 / 10)
+        self.assertAlmostEqual(baseline.wilson(10, 10)["low"], 0.7225, places=4)
+        self.assertAlmostEqual(baseline.wilson(10, 10)["high"], 1.0, places=12)
+
+    def test_percentile_between_neighbours(self):
+        self.assertAlmostEqual(baseline.percentile([0.0, 10.0], 0.25), 2.5)
+
+    def test_fast_first_plan_search_matches_reveal(self):
+        import run
+        recs, shape = sens.plan_set("dec22", "houston", sens.LOCKED_TERM), data.default_shape("houston")
+        levels = range(1400, 1900, 7)
+        slow = [k for k in levels if reveal(recs, seasonal_year(k, shape))["gap"] <= 0]
+        self.assertTrue(slow)
+        self.assertEqual(run.first_plan_levels(recs, shape, levels), slow)
+
+
+class PlainAiBaseline(unittest.TestCase):
+    def test_prompt_is_label_months_question(self):
+        p = baseline.build_prompt("LABEL {months} TEXT", [779, 689, 738, 858, 1211, 1509, 1646, 1788, 1416, 1094, 755, 716])
+        self.assertIn("<label>\nLABEL {months} TEXT\n</label>", p)
+        self.assertIn("January: 779 kWh\nFebruary: 689 kWh\n", p)
+        self.assertIn("December: 716 kWh\n", p)
+        self.assertTrue(p.endswith("What would this home pay for the year? End with ANSWER: $<number>"))
+        self.assertNotIn("credit", p.lower())
+
+    def test_every_locked_plan_is_asked_once(self):
+        q = baseline.questions()
+        self.assertEqual([sum(x["area"] == a for x in q) for a in ("houston", "dallas")], [96, 94])
+        self.assertEqual(len({(x["area"], x["plan_id"]) for x in q}), 190)
+
+    def test_parse_answer(self):
+        for text, want in (("so\nANSWER: $1,234.56", 1234.56), ("**ANSWER: $987**", 987.0), ("ANSWER: **$1,500.10**", 1500.10),
+                           ("ANSWER: $100 no wait\nANSWER: $200", 200.0), ("answer: 1450.", 1450.0),
+                           ("It costs $1,234.", None), ("ANSWER: cannot tell", None), ("ANSWER: $-5", None), ("ANSWER: $0", None),
+                           ("", None)):
+            self.assertEqual(baseline.parse_answer(text), want, msg=text)
+
+    def test_accuracy_by_hand(self):
+        # Model cost $1,000 each: $1,005 is within 1%, $1,040 within 5%, $900 is out, no answer is a miss in both.
+        a = baseline.accuracy([(1005.0, 1000.0), (1040.0, 1000.0), (900.0, 1000.0), (None, 1000.0)])
+        self.assertEqual((a["n"], a["no_usable_answer"], a["within_1pct"]["k"], a["within_5pct"]["k"]), (4, 1, 1, 2))
+        self.assertEqual((a["median_abs_error_dollars"], a["largest_abs_error_dollars"], a["too_low"]), (40.0, 100.0, 1))
+
+    def test_choice_by_hand(self):
+        recs = [{"meta": {"id": i, "provider": p, "planName": i}} for i, p in (("1", "b"), ("2", "A"), ("3", "c"))]
+        costs = {"1": 1000.0, "2": 1100.0, "3": 900.0}
+        c = baseline.choice(recs, {"1": 950.0, "2": 950.0, "3": None}, costs)  # tie goes to provider A
+        self.assertEqual((c["plan_id"], c["extra_cost_per_year"]), ("2", 200.0))
+        self.assertEqual(baseline.choice(recs, {"1": None}, costs), {"plan_id": None})
+
+    def test_steps(self):
+        self.assertTrue(baseline.has_steps(toy_plan()))
+        plain = toy_plan(credits=[], usageFees=[], energyTiers=[{"fromKwh": 0, "cents": 10.0}])
+        self.assertFalse(baseline.has_steps(plain))
+        plain["credits"] = [{"minKwh": 0, "maxKwh": None, "dollars": 5.0, "label": "autopay", "conditional": True}]
+        self.assertFalse(baseline.has_steps(plain))
+
+    def test_collect_with_a_mocked_reply(self):
+        todo = [{"area": "toy", "plan_id": str(i), "prompt": f"made-up label {i}", "prompt_sha256": "x"} for i in range(5)]
+        calls = []
+
+        def ask(prompt):
+            calls.append(prompt)
+            if prompt.endswith("3") and len(calls) < 5:
+                raise ConnectionError("line dropped")
+            return {"text": "ANSWER: $1", "dollars": 0.25}
+
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "replies.jsonl"
+            with self.assertRaises(ConnectionError):  # what was saved before the break stays saved
+                baseline.collect(todo, ask, path, cap=2.0, worst_case=0.3, workers=1)
+            got = {r["plan_id"] for r in baseline.read_replies(path)}
+            self.assertTrue({"0", "1", "2"} <= got and "3" not in got)
+            done = baseline.collect(todo, ask, path, cap=2.0, worst_case=0.3, workers=2)
+            self.assertEqual((len(baseline.read_replies(path)), done["spent"], done["stopped_at_cap"]), (5, 1.25, False))
+            before = len(calls)
+            baseline.collect(todo, ask, path, cap=2.0, worst_case=0.3)  # nothing is asked twice
+            self.assertEqual(len(calls), before)
+
+    def test_collect_stops_before_the_cap(self):
+        todo = [{"area": "toy", "plan_id": str(i), "prompt": "p", "prompt_sha256": "x"} for i in range(10)]
+        with tempfile.TemporaryDirectory() as d:
+            got = baseline.collect(todo, lambda p: {"text": "", "dollars": 0.5}, Path(d) / "r.jsonl", cap=2.0, worst_case=0.5)
+        self.assertEqual((got["asked"], got["spent"], got["stopped_at_cap"]), (4, 2.0, True))
+
+    def test_saved_replies_score_as_reported(self):
+        # Recounts the paper's table from the raw reply text, without the scoring functions.
+        replies = baseline.read_replies()
+        block = baseline.plain_ai_block(replies)  # also checks that each saved prompt hash still matches
+        near = 0
+        for r in replies:
+            rec = next(x for x in sens.plan_set("dec22", r["area"], 12) if x["meta"]["id"] == r["plan_id"])
+            cost = annual_cost(rec["pricing"], sens.base_months(r["area"]))
+            said = float(r["text"].rsplit("ANSWER:", 1)[1].strip(" $*\n").replace(",", ""))
+            near += abs(said - cost) <= 0.01 * cost
+        self.assertEqual((len(replies), near, block["pooled"]["plain_ai"]["within_1pct"]["k"]), (190, 163, 163))
+        within = {k: (v["within_1pct"]["k"], v["n"]) for k, v in block["pooled"].items()}
+        self.assertEqual((within["plain_ai_with_steps"], within["twelve_flat_months_with_steps"]), ((26, 31), (10, 31)))
+        self.assertEqual((within["plain_ai_straight_line"], within["twelve_flat_months_straight_line"]), ((137, 159), (159, 159)))
+        self.assertEqual(block["areas"]["houston"]["plain_ai"]["choice"]["extra_cost_per_year"], 24.65)
+        self.assertEqual(block["areas"]["houston"]["lowest_advertised_price"]["choice"]["extra_cost_per_year"], 146.21)
+
+    def test_delivery_split(self):
+        split = baseline.after_the_fact(baseline.read_replies())
+        printed, missing = split["label_prints_delivery"]["plain_ai"], split["label_leaves_it_out"]["plain_ai"]
+        self.assertEqual((printed["n"], printed["within_1pct"]["k"]), (150, 145))
+        self.assertEqual((missing["n"], missing["within_1pct"]["k"]), (40, 18))
+        self.assertEqual((split["misses_beyond_1pct"], split["misses_too_low_by_exactly_the_delivery_charge"]), (27, 19))
 
 
 if __name__ == "__main__":
